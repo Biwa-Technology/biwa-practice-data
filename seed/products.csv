@@ -1,0 +1,61 @@
+product_code,product_name,category,list_price_usd
+P001,Basmati Rice 5kg Standard,Groceries,5.52
+P002,Olive Oil 1L Standard,Groceries,10.5
+P003,Ground Coffee 500g Standard,Groceries,4.19
+P004,Honey 350g Standard,Groceries,8.51
+P005,Pasta 1kg Standard,Groceries,9.69
+P006,Green Tea 100pk Standard,Groceries,16.66
+P007,Basmati Rice 5kg Premium,Groceries,9.2
+P008,Olive Oil 1L Premium,Groceries,9.13
+P009,Ground Coffee 500g Premium,Groceries,17.27
+P010,Honey 350g Premium,Groceries,11.02
+P011,Pasta 1kg Premium,Groceries,19.06
+P012,Green Tea 100pk Premium,Groceries,7.1
+P013,LED Lamp Standard,Home,32.43
+P014,Cotton Towel Set Standard,Home,19.18
+P015,Non-stick Pan Standard,Home,17.42
+P016,Storage Box Standard,Home,35.8
+P017,Cushion Cover Standard,Home,42.64
+P018,Wall Clock Standard,Home,39.72
+P019,LED Lamp Premium,Home,33.23
+P020,Cotton Towel Set Premium,Home,23.04
+P021,Non-stick Pan Premium,Home,49.22
+P022,Storage Box Premium,Home,28.69
+P023,Cushion Cover Premium,Home,29.13
+P024,Wall Clock Premium,Home,22.57
+P025,Bluetooth Speaker Standard,Electronics,47.4
+P026,USB-C Charger Standard,Electronics,24.79
+P027,Wireless Mouse Standard,Electronics,73.73
+P028,Power Bank Standard,Electronics,41.16
+P029,Headphones Standard,Electronics,69.46
+P030,Smart Plug Standard,Electronics,36.58
+P031,Bluetooth Speaker Premium,Electronics,108.81
+P032,USB-C Charger Premium,Electronics,100.84
+P033,Wireless Mouse Premium,Electronics,113.11
+P034,Power Bank Premium,Electronics,110.75
+P035,Headphones Premium,Electronics,23.55
+P036,Smart Plug Premium,Electronics,68.76
+P037,Shea Butter 250ml Standard,Beauty,14.55
+P038,Face Wash Standard,Beauty,9.02
+P039,Sunscreen SPF50 Standard,Beauty,24.94
+P040,Hair Oil Standard,Beauty,12.12
+P041,Body Lotion Standard,Beauty,15.5
+P042,Lip Balm Standard,Beauty,19.71
+P043,Shea Butter 250ml Premium,Beauty,12.6
+P044,Face Wash Premium,Beauty,6.43
+P045,Sunscreen SPF50 Premium,Beauty,28.93
+P046,Hair Oil Premium,Beauty,23.06
+P047,Body Lotion Premium,Beauty,27.22
+P048,Lip Balm Premium,Beauty,19.69
+P049,Yoga Mat Standard,Sports,8.32
+P050,Water Bottle Standard,Sports,13.81
+P051,Skipping Rope Standard,Sports,7.2
+P052,Football Standard,Sports,16.3
+P053,Resistance Band Standard,Sports,27.43
+P054,Gym Bag Standard,Sports,23.24
+P055,Yoga Mat Premium,Sports,12.69
+P056,Water Bottle Premium,Sports,9.74
+P057,Skipping Rope Premium,Sports,38.24
+P058,Football Premium,Sports,37.44
+P059,Resistance Band Premium,Sports,24.44
+P060,Gym Bag Premium,Sports,9.06
