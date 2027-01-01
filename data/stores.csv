@@ -1,0 +1,13 @@
+store_code,store_name,city,country,region_id,currency
+NG01,Lagos Ikeja,Lagos,Nigeria,1,NGN
+NG02,Lagos Lekki,Lagos,Nigeria,1,NGN
+NG03,Abuja Central,Abuja,Nigeria,1,NGN
+AE01,Dubai Marina,Dubai,United Arab Emirates,2,AED
+AE02,Dubai Deira,Dubai,United Arab Emirates,2,AED
+AE03,Abu Dhabi Corniche,Abu Dhabi,United Arab Emirates,2,AED
+CA01,Toronto Downtown,Toronto,Canada,3,CAD
+CA02,Vancouver West,Vancouver,Canada,3,CAD
+CA03,Calgary North,Calgary,Canada,3,CAD
+US01,New York Queens,New York,United States,3,USD
+US02,Houston Galleria,Houston,United States,3,USD
+US03,Chicago Loop,Chicago,United States,3,USD

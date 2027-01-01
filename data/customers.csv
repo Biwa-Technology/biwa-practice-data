@@ -1,0 +1,1249 @@
+customer_id,first_name,last_name,email,city,country,segment,created_at,modified_at
+C00001,Amaka,Bello,amaka.bello30@example.com,Ibadan,Nigeria,Loyalty,2025-10-05T11:26:00,2026-03-16T11:26:00
+C00002,Obinna,Ogunleye,obinna.ogunleye474@example.com,,Nigeria,Loyalty,2026-04-23T12:59:00,2026-08-19T12:59:00
+C00003,Amaka,Ogunleye,amaka.ogunleye718@example.net,Port Harcourt,Nigeria,Retail,2025-10-16T22:44:00,2026-03-15T22:44:00
+C00004,Segun,Adeyemi,segun.adeyemi804@example.com,Abuja,Nigeria,Business,2024-11-15T16:56:00,2025-03-04T16:56:00
+C00005,Ngozi,Balogun,ngozi.balogun728@example.org,Abuja,Nigeria,Loyalty,2025-03-14T09:14:00,2025-06-13T09:14:00
+C00006,Maria,Menon,maria.menon889@example.com,Dubai,United Arab Emirates,Business,2026-01-30T06:44:00,2026-05-28T06:44:00
+C00007,David,Garcia,david.garcia155@example.net,Chicago,United States,Retail,2025-08-27T10:21:00,2025-10-18T10:21:00
+C00008,Sophia,Lee,sophia.lee399@example.net,Houston,United States,Retail,2025-12-02T09:59:00,2026-02-09T09:59:00
+C00009,Bola,Ibrahim,bola.ibrahim89@example.com,Enugu,Nigeria,Retail,2025-04-22T01:22:00,2025-11-02T01:22:00
+C00010,Aisha,Balogun,aisha.balogun585@example.net,Enugu,Nigeria,Retail,2025-06-28T13:37:00,2025-07-29T13:37:00
+C00011,Saeed,Khan,saeed.khan900@example.com,Sharjah,United Arab Emirates,Loyalty,2026-04-17T06:46:00,2026-07-24T06:46:00
+C00012,Aisha,Bello,aisha.bello88@example.org,Kano,Nigeria,Loyalty,2024-06-23T22:23:00,2024-09-16T22:23:00
+C00013,Noah,Tremblay,noah.tremblay187@example.com,Montreal,Canada,Retail,2025-08-09T15:02:00,2026-02-07T15:02:00
+C00014,Ifeoma,Adeyemi,ifeoma.adeyemi215@example.net,Ibadan,Nigeria,Retail,2024-07-14T08:09:00,2024-08-01T08:09:00
+C00015,Chioma,Abubakar,chioma.abubakar150@example.org,Lagos,Nigeria,Loyalty,2025-06-16T04:23:00,2025-10-21T04:23:00
+C00016,Chidi,Ogunleye,chidi.ogunleye960@example.com,Abuja,Nigeria,Business,2024-06-23T15:36:00,2024-10-24T15:36:00
+C00017,Sophia,Lee,sophia.lee667@example.net,Houston,United States,Loyalty,2025-06-14T02:18:00,2025-08-10T02:18:00
+C00018,Liam,Smith,liam.smith396@example.org,Ottawa,Canada,Retail,2025-08-17T19:23:00,2025-10-30T19:23:00
+C00019,Lucas,Smith,lucas.smith581@example.org,Calgary,Canada,Retail,2024-07-14T09:01:00,2024-08-04T09:01:00
+C00020,Bola,Balogun,bola.balogun421@example.org,Abuja,Nigeria,Retail,2025-04-27T10:03:00,2025-05-31T10:03:00
+C00021,Tyler,Johnson,tyler.johnson60@example.com,Dallas,United States,Loyalty,2026-05-26T05:51:00,2026-11-21T05:51:00
+C00022,Ava,Jackson,ava.jackson817@example.com,Atlanta,United States,Retail,2024-09-16T16:58:00,2024-11-01T16:58:00
+C00023,Emma,Wong,emma.wong659@example.org,Ottawa,Canada,Retail,2024-07-06T10:08:00,2025-01-19T10:08:00
+C00024,Kemi,Balogun,kemi.balogun470@example.net,Enugu,Nigeria,Retail,2025-03-31T01:07:00,2025-06-24T01:07:00
+C00025,Aisha,Abubakar,aisha.abubakar468@example.org,Kano,Nigeria,Retail,2025-02-26T12:06:00,2025-06-30T12:06:00
+C00026,Chloe,Brown,chloe.brown121@example.org,Toronto,Canada,Loyalty,2024-03-30T01:17:00,2024-04-20T01:17:00
+C00027,Ava,Jackson,ava.jackson207@example.net,New York,United States,Retail,2026-02-18T16:28:00,2026-08-09T16:28:00
+C00028,Khalid,Khan,khalid.khan609@example.org,Abu Dhabi,United Arab Emirates,Retail,2026-02-19T09:19:00,2026-06-02T09:19:00
+C00029,Ava,Lopez,ava.lopez552@example.org,Atlanta,United States,Loyalty,2026-04-28T14:44:00,2026-07-25T14:44:00
+C00030,Liam,Smith,liam.smith944@example.net,Toronto,Canada,Retail,2024-12-28T22:31:00,2025-05-24T22:31:00
+C00031,Omar,Menon,omar.menon684@example.net,Sharjah,United Arab Emirates,Retail,2024-05-20T00:47:00,2024-06-14T00:47:00
+C00032,Khalid,Haddad,khalid.haddad534@example.com,Dubai,United Arab Emirates,Loyalty,2025-05-22T23:11:00,2025-10-29T23:11:00
+C00033,Layla,Santos,layla.santos611@example.com,Dubai,United Arab Emirates,Business,2025-01-26T17:07:00,2025-07-26T17:07:00
+C00034,Noura,Farouk,noura.farouk373@example.com,Dubai,United Arab Emirates,Loyalty,2025-05-04T20:45:00,2025-09-12T20:45:00
+C00035,Zainab,Adebayo,zainab.adebayo968@example.com,Port Harcourt,Nigeria,Loyalty,2024-02-01T15:49:00,2024-08-08T15:49:00
+C00036,Sofia,Singh,sofia.singh845@example.org,Ottawa,Canada,Loyalty,2024-07-15T19:33:00,2024-10-26T19:33:00
+C00037,Saeed,Santos,saeed.santos343@example.com,Dubai,United Arab Emirates,Business,2025-07-16T01:22:00,2025-08-25T01:22:00
+C00038,Lucas,Martin,lucas.martin246@example.org,Montreal,Canada,Loyalty,2024-02-25T13:40:00,2024-08-12T13:40:00
+C00039,Huda,Rahman,huda.rahman108@example.org,Dubai,United Arab Emirates,Loyalty,2025-12-05T20:43:00,2026-05-01T20:43:00
+C00040,Hannah,Miller,hannah.miller561@example.com,Dallas,United States,Retail,2025-06-12T00:11:00,2025-09-18T00:11:00
+C00041,Layla,Khan,layla.khan524@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-12-03T05:09:00,2025-06-15T05:09:00
+C00042,Ifeoma,Okonkwo,ifeoma.okonkwo80@example.com,Lagos,Nigeria,Retail,2026-05-09T12:44:00,2026-06-28T12:44:00
+C00043,Amaka,Ibrahim,amaka.ibrahim416@example.net,Ibadan,Nigeria,Retail,2025-01-17T13:22:00,2025-05-29T13:22:00
+C00044,Kwame,Lee,kwame.lee162@example.org,Chicago,United States,Loyalty,2026-02-01T14:35:00,2026-07-25T14:35:00
+C00045,Ifeoma,Okafor,ifeoma.okafor502@example.org,Abuja,Nigeria,Loyalty,2025-10-08T23:08:00,2026-01-30T23:08:00
+C00046,Noah,Chen,noah.chen296@example.com,Vancouver,Canada,Business,2024-05-18T19:59:00,2024-08-15T19:59:00
+C00047,Aisha,Adeyemi,aisha.adeyemi45@example.com,Ibadan,Nigeria,Business,2025-12-22T20:21:00,2026-02-22T20:21:00
+C00048,Yemi,Adeyemi,yemi.adeyemi57@example.org,Kano,Nigeria,Loyalty,2026-04-14T19:08:00,2026-05-19T19:08:00
+C00049,Musa,Okonkwo,musa.okonkwo545@example.org,Lagos,Nigeria,Retail,2025-01-04T16:41:00,2025-04-14T16:41:00
+C00050,Chioma,Ogunleye,chioma.ogunleye249@example.org,Ibadan,Nigeria,Retail,2025-04-24T20:15:00,2025-07-09T20:15:00
+C00051,Hannah,Wilson,hannah.wilson747@example.org,Chicago,United States,Business,2024-06-14T03:15:00,2024-09-22T03:15:00
+C00052,Saeed,Al Hashimi,saeed.alhashimi429@example.com,Sharjah,United Arab Emirates,Loyalty,2025-05-28T20:12:00,2025-11-29T20:12:00
+C00053,Sophia,Johnson,sophia.johnson332@example.com,Houston,United States,Retail,2024-04-03T02:15:00,2024-04-24T02:15:00
+C00054,Nia,Lee,nia.lee191@example.org,Atlanta,United States,Loyalty,2025-06-09T02:29:00,2025-06-17T02:29:00
+C00055,Tyler,Lopez,tyler.lopez79@example.com,Dallas,United States,Retail,2024-12-01T03:38:00,2025-06-18T03:38:00
+C00056,Chioma,Nwosu,chioma.nwosu897@example.com,Ibadan,Nigeria,Retail,2026-04-12T11:44:00,2026-09-29T11:44:00
+C00057,Tyler,Davis,tyler.davis419@example.com,New York,United States,Retail,2024-11-06T06:33:00,2025-04-12T06:33:00
+C00058,Sofia,Campbell,sofia.campbell608@example.net,Calgary,Canada,Retail,2026-01-31T07:43:00,2026-06-14T07:43:00
+C00059,Aisha,Ogunleye,aisha.ogunleye57@example.com,Kano,Nigeria,Retail,2026-01-25T03:45:00,2026-03-02T03:45:00
+C00060,Mariam,Nair,mariam.nair79@example.org,Dubai,United Arab Emirates,Business,2026-03-30T21:50:00,2026-06-12T21:50:00
+C00061,Lucas,Singh,lucas.singh320@example.org,Ottawa,Canada,Loyalty,2025-09-23T10:40:00,2026-03-19T10:40:00
+C00062,Priya,Khan,priya.khan847@example.net,Dubai,United Arab Emirates,Loyalty,2025-07-19T17:41:00,2025-12-30T17:41:00
+C00063,Priya,Nair,priya.nair272@example.org,Sharjah,United Arab Emirates,Business,2024-02-13T03:27:00,2024-07-01T03:27:00
+C00064,Sofia,Roy,sofia.roy11@example.com,Vancouver,Canada,Loyalty,2025-10-31T18:58:00,2026-01-08T18:58:00
+C00065,Chloe,Brown,chloe.brown424@example.org,Vancouver,Canada,Loyalty,2024-02-05T07:16:00,2024-04-27T07:16:00
+C00066,Nia,Wilson,nia.wilson76@example.org,Atlanta,United States,Retail,2024-09-29T15:09:00,2025-04-05T15:09:00
+C00067,Rashid,Reyes,rashid.reyes794@example.com,Sharjah,United Arab Emirates,,2025-06-24T19:57:00,2025-11-16T19:57:00
+C00068,Khalid,Khan,khalid.khan367@example.net,Abu Dhabi,United Arab Emirates,Retail,2024-07-03T12:29:00,2024-11-25T12:29:00
+C00069,Segun,Umeh,segun.umeh418@example.net,Abuja,Nigeria,Business,2024-06-26T15:20:00,2024-10-04T15:20:00
+C00070,Khalid,Nair,khalid.nair397@example.org,Dubai,United Arab Emirates,Retail,2025-01-21T08:36:00,2025-07-14T08:36:00
+C00071,Lucas,Brown,lucas.brown119@example.net,Montreal,Canada,Retail,2024-07-31T08:25:00,2025-01-13T08:25:00
+C00072,Chidi,Okonkwo,chidi.okonkwo590@example.com,Abuja,Nigeria,Retail,2026-02-08T22:03:00,2026-04-10T22:03:00
+C00073,Omar,Rahman,omar.rahman338@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2025-09-07T10:25:00,2025-12-26T10:25:00
+C00074,Yemi,Nwosu,yemi.nwosu533@example.net,Enugu,Nigeria,Retail,2024-12-18T20:35:00,2025-01-27T20:35:00
+C00075,Khalid,Khan,khalid.khan878@example.org,Dubai,United Arab Emirates,Retail,2025-07-06T12:56:00,2025-07-19T12:56:00
+C00076,Ethan,Singh,ethan.singh14@example.com,Montreal,Canada,Retail,2025-06-09T09:41:00,2025-08-16T09:41:00
+C00077,Priya,Khan,priya.khan276@example.net,Dubai,United Arab Emirates,Loyalty,2025-02-13T19:22:00,2025-07-06T19:22:00
+C00078,James,Miller,james.miller964@example.com,Chicago,United States,Retail,2024-01-09T12:13:00,2024-02-27T12:13:00
+C00079,Rashid,Nair,rashid.nair13@example.net,Dubai,United Arab Emirates,Retail,2024-03-02T18:05:00,2024-08-07T18:05:00
+C00080,Emma,Chen,emma.chen925@example.net,Montreal,Canada,Retail,2024-08-12T02:47:00,2024-08-21T02:47:00
+C00081,Sophia,Wilson,sophia.wilson200@example.net,Dallas,United States,Retail,2026-05-08T09:39:00,2026-05-16T09:39:00
+C00082,Kemi,Ogunleye,kemi.ogunleye270@example.com,Ibadan,Nigeria,Loyalty,2026-01-23T13:56:00,2026-06-27T13:56:00
+C00083,Mariam,Menon,mariam.menon386@example.net,Sharjah,United Arab Emirates,Retail,2025-04-04T23:23:00,2025-05-17T23:23:00
+C00084,Obinna,Nwosu,obinna.nwosu920@example.com,Enugu,Nigeria,Loyalty,2024-12-13T13:51:00,2025-02-23T13:51:00
+C00085,Kemi,Balogun,kemi.balogun296@example.org,Abuja,Nigeria,Retail,2026-05-30T10:48:00,2026-08-11T10:48:00
+C00086,Ava,Garcia,ava.garcia530@example.net,Houston,United States,Retail,2026-01-14T17:35:00,2026-02-08T17:35:00
+C00087,Ngozi,Ogunleye,ngozi.ogunleye152@example.com,Kano,Nigeria,Retail,2025-07-15T07:09:00,2025-07-17T07:09:00
+C00088,James,Lee,james.lee383@example.org,Atlanta,United States,Loyalty,2026-01-22T22:57:00,2026-06-29T22:57:00
+C00089,Zainab,Ogunleye,zainab.ogunleye800@example.net,Port Harcourt,Nigeria,Retail,2025-11-15T12:22:00,2026-02-18T12:22:00
+C00090,Kemi,Ogunleye,kemi.ogunleye627@example.org,Lagos,Nigeria,Loyalty,2025-12-07T07:17:00,2025-12-10T07:17:00
+C00091,Ifeoma,Adebayo,ifeoma.adebayo326@example.org,Kano,Nigeria,Loyalty,2025-02-21T05:29:00,2025-06-09T05:29:00
+C00092,Tunde,Okonkwo,tunde.okonkwo40@example.com,Lagos,Nigeria,Retail,2024-12-14T17:51:00,2025-06-29T17:51:00
+C00093,Kwame,Lee,kwame.lee152@example.com,Chicago,United States,Retail,2026-02-26T10:56:00,2026-06-12T10:56:00
+C00094,Obinna,Eze,obinna.eze998@example.org,Abuja,Nigeria,Business,2025-01-22T04:59:00,2025-05-08T04:59:00
+C00095,Ifeoma,Adeyemi,ifeoma.adeyemi200@example.com,Enugu,Nigeria,Retail,2025-08-09T12:53:00,2026-01-18T12:53:00
+C00096,Sophia,Johnson,sophia.johnson485@example.com,New York,United States,Retail,2025-10-29T08:30:00,2026-03-13T08:30:00
+C00097,Musa,Nwosu,musa.nwosu177@example.com,Enugu,Nigeria,Loyalty,2025-08-16T23:15:00,2025-10-07T23:15:00
+C00098,Chidi,Okonkwo,chidi.okonkwo804@example.com,Kano,Nigeria,Retail,2026-03-30T13:10:00,2026-06-25T13:10:00
+C00099,Yemi,Okonkwo,yemi.okonkwo574@example.net,Port Harcourt,Nigeria,Loyalty,2024-09-25T10:15:00,2025-03-14T10:15:00
+C00100,Michael,Williams,michael.williams982@example.com,Houston,United States,Business,2025-01-10T05:50:00,2025-01-22T05:50:00
+C00101,Ngozi,Bello,ngozi.bello646@example.net,Lagos,Nigeria,Retail,2024-10-21T11:25:00,2025-01-15T11:25:00
+C00102,Rashid,Menon,rashid.menon474@example.com,Dubai,United Arab Emirates,Retail,2025-07-22T14:44:00,2025-12-07T14:44:00
+C00103,Chidi,Abubakar,chidi.abubakar353@example.org,Port Harcourt,Nigeria,Retail,2026-04-30T04:09:00,2026-07-11T04:09:00
+C00104,Noura,Santos,noura.santos810@example.com,Abu Dhabi,United Arab Emirates,Retail,2025-03-11T16:50:00,2025-05-09T16:50:00
+C00105,Sophia,Wilson,sophia.wilson596@example.net,Houston,United States,Retail,2025-03-15T21:04:00,2025-09-17T21:04:00
+C00106,Jose,Haddad,jose.haddad562@example.net,Dubai,United Arab Emirates,Business,2025-10-10T21:23:00,2026-01-07T21:23:00
+C00107,Zainab,Adeyemi,zainab.adeyemi223@example.org,Lagos,Nigeria,Loyalty,2024-02-15T22:59:00,2024-06-12T22:59:00
+C00108,Zainab,Eze,zainab.eze655@example.com,Ibadan,Nigeria,Retail,2026-02-27T08:38:00,2026-07-07T08:38:00
+C00109,Noura,Menon,noura.menon569@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2025-12-23T10:26:00,2026-03-17T10:26:00
+C00110,Chidi,Balogun,chidi.balogun654@example.net,Kano,Nigeria,Retail,2024-08-15T00:14:00,2025-02-19T00:14:00
+C00111,Saeed,Al Mansoori,saeed.almansoori308@example.org,Abu Dhabi,United Arab Emirates,Retail,2024-10-31T03:39:00,2025-04-23T03:39:00
+C00112,Kwame,Jackson,kwame.jackson669@example.com,Houston,United States,Retail,2025-10-15T00:06:00,2026-03-13T00:06:00
+C00113,Ifeoma,Okonkwo,ifeoma.okonkwo139@example.com,Abuja,Nigeria,Retail,2026-01-14T05:21:00,2026-02-08T05:21:00
+C00114,Amaka,Nwosu,amaka.nwosu867@example.org,Abuja,Nigeria,Retail,2024-03-07T23:28:00,2024-05-19T23:28:00
+C00115,Priya,Nair,priya.nair432@example.com,Sharjah,United Arab Emirates,Loyalty,2024-06-03T21:32:00,2024-11-10T21:32:00
+C00116,Tunde,Ibrahim,tunde.ibrahim58@example.org,Kano,Nigeria,Business,2026-03-07T07:12:00,2026-04-01T07:12:00
+C00117,Ngozi,Nwosu,ngozi.nwosu318@example.org,Enugu,Nigeria,Retail,2024-09-17T21:46:00,2025-01-18T21:46:00
+C00118,David,Garcia,david.garcia746@example.org,Dallas,United States,Retail,2025-09-12T18:03:00,2026-02-10T18:03:00
+C00119,Arjun,Farouk,arjun.farouk669@example.net,Abu Dhabi,United Arab Emirates,Retail,2024-12-25T11:27:00,2025-05-07T11:27:00
+C00120,Adaeze,Singh,adaeze.singh554@example.net,Vancouver,Canada,Loyalty,2025-10-03T11:44:00,2026-02-23T11:44:00
+C00121,Carlos,Jackson,carlos.jackson766@example.org,Dallas,United States,Loyalty,2025-02-06T23:34:00,2025-06-23T23:34:00
+C00122,James,Williams,james.williams732@example.com,Dallas,United States,Retail,2025-04-05T08:31:00,2025-05-04T08:31:00
+C00123,Zainab,Balogun,zainab.balogun534@example.net,Ibadan,Nigeria,Business,2024-08-08T10:50:00,2024-11-03T10:50:00
+C00124,Ngozi,Ogunleye,ngozi.ogunleye610@example.org,Port Harcourt,Nigeria,Loyalty,2025-01-23T20:28:00,2025-02-21T20:28:00
+C00125,Wei,Campbell,wei.campbell807@example.com,Vancouver,Canada,Retail,2024-09-15T13:36:00,2024-12-26T13:36:00
+C00126,Amaka,Eze,amaka.eze303@example.org,Ibadan,Nigeria,Retail,2026-06-04T07:31:00,2026-12-11T07:31:00
+C00127,Obinna,Ogunleye,obinna.ogunleye774@example.com,Enugu,Nigeria,Loyalty,2026-01-19T13:28:00,2026-05-02T13:28:00
+C00128,Chidi,Bello,chidi.bello124@example.com,Ibadan,Nigeria,Retail,2025-06-27T05:56:00,2025-09-22T05:56:00
+C00129,Hannah,Jackson,hannah.jackson409@example.com,New York,United States,Retail,2024-02-17T22:58:00,2024-05-11T22:58:00
+C00130,Omar,Rahman,omar.rahman394@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2024-08-15T20:17:00,2024-08-20T20:17:00
+C00131,Layla,Reyes,layla.reyes474@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2025-05-20T09:25:00,2025-08-08T09:25:00
+C00132,Obinna,Ibrahim,obinna.ibrahim932@example.net,Kano,Nigeria,Loyalty,2025-10-29T06:53:00,2025-10-29T06:53:00
+C00133,David,Jackson,david.jackson241@example.net,Dallas,United States,Retail,2026-06-13T06:40:00,2026-10-12T06:40:00
+C00134,David,Davis,david.davis250@example.com,Atlanta,United States,Retail,2025-04-21T19:19:00,2025-04-26T19:19:00
+C00135,Fatima,Nwosu,fatima.nwosu688@example.org,Kano,Nigeria,Retail,2024-05-20T21:15:00,2024-11-12T21:15:00
+C00136,Emeka,Okonkwo,emeka.okonkwo928@example.org,Ibadan,Nigeria,Business,2026-05-04T01:14:00,2026-06-27T01:14:00
+C00137,Saeed,Al Hashimi,saeed.alhashimi425@example.org,Abu Dhabi,United Arab Emirates,Retail,2025-08-28T01:04:00,2026-01-10T01:04:00
+C00138,Ava,Moore,ava.moore24@example.net,,United States,Loyalty,2025-07-01T01:30:00,2025-07-09T01:30:00
+C00139,Ava,Miller,ava.miller430@example.com,Dallas,United States,Retail,2025-05-31T02:37:00,2025-06-18T02:37:00
+C00140,Ngozi,Nwosu,ngozi.nwosu576@example.com,Enugu,Nigeria,Retail,2025-05-16T08:16:00,2025-05-23T08:16:00
+C00141,Jose,Reyes,jose.reyes29@example.net,Abu Dhabi,United Arab Emirates,Loyalty,2024-07-29T07:55:00,2024-11-03T07:55:00
+C00142,Obinna,Okonkwo,obinna.okonkwo658@example.org,Port Harcourt,Nigeria,Loyalty,2024-04-26T08:19:00,2024-10-16T08:19:00
+C00143,Jose,Haddad,jose.haddad135@example.org,Sharjah,United Arab Emirates,Loyalty,2024-01-07T11:31:00,2024-07-15T11:31:00
+C00144,Musa,Okafor,musa.okafor127@example.org,Enugu,Nigeria,Retail,2024-06-19T17:25:00,2024-12-12T17:25:00
+C00145,Chioma,Okonkwo,chioma.okonkwo257@example.org,Kano,Nigeria,Retail,2024-09-04T03:15:00,2025-03-17T03:15:00
+C00146,Bola,Okafor,bola.okafor443@example.net,Enugu,Nigeria,Retail,2024-07-26T02:03:00,2024-08-28T02:03:00
+C00147,Omar,Al Hashimi,omar.alhashimi29@example.com,Sharjah,United Arab Emirates,Retail,2026-01-08T09:10:00,2026-04-27T09:10:00
+C00148,Bola,Adeyemi,bola.adeyemi632@example.com,Ibadan,Nigeria,Business,2026-04-22T03:58:00,2026-09-19T03:58:00
+C00149,Noah,Martin,noah.martin299@example.net,Montreal,Canada,Loyalty,2025-04-29T18:05:00,2025-10-02T18:05:00
+C00150,Segun,Nwosu,segun.nwosu106@example.net,Kano,Nigeria,Loyalty,2024-06-05T16:30:00,2024-07-23T16:30:00
+C00151,Bola,Umeh,bola.umeh540@example.net,Ibadan,Nigeria,Retail,2024-06-02T18:44:00,2024-09-25T18:44:00
+C00152,Kemi,Adebayo,kemi.adebayo327@example.org,Port Harcourt,Nigeria,Retail,2024-02-10T16:06:00,2024-04-24T16:06:00
+C00153,Mia,Martin,mia.martin92@example.org,Toronto,Canada,Retail,2024-09-28T19:53:00,2025-01-06T19:53:00
+C00154,Musa,Bello,musa.bello380@example.org,Enugu,Nigeria,Loyalty,2025-04-26T18:47:00,2025-08-17T18:47:00
+C00155,Saeed,Menon,saeed.menon332@example.org,Sharjah,United Arab Emirates,Retail,2024-07-16T17:26:00,2024-08-09T17:26:00
+C00156,Emeka,Nwosu,emeka.nwosu509@example.com,Lagos,Nigeria,Retail,2024-10-19T08:38:00,2024-11-18T08:38:00
+C00157,Zainab,Bello,zainab.bello496@example.com,Ibadan,Nigeria,Loyalty,2025-02-26T03:48:00,2025-05-03T03:48:00
+C00158,Daniel,Chen,daniel.chen127@example.org,Ottawa,Canada,Loyalty,2026-03-25T09:55:00,2026-04-23T09:55:00
+C00159,Ethan,Chen,ethan.chen801@example.org,Toronto,Canada,Loyalty,2025-07-20T17:27:00,2026-01-28T17:27:00
+C00160,Nia,Garcia,nia.garcia573@example.com,Houston,United States,Retail,2024-11-30T17:05:00,2025-03-09T17:05:00
+C00161,Arjun,Nair,arjun.nair512@example.net,Sharjah,United Arab Emirates,Loyalty,2025-02-25T19:58:00,2025-07-27T19:58:00
+C00162,Nia,Williams,nia.williams942@example.org,Houston,United States,Retail,2025-08-02T00:54:00,2025-08-08T00:54:00
+C00163,Bola,Bello,bola.bello958@example.org,Port Harcourt,Nigeria,Loyalty,2025-08-15T23:38:00,2026-02-03T23:38:00
+C00164,Amaka,Okonkwo,amaka.okonkwo534@example.org,Kano,Nigeria,Loyalty,2025-12-21T05:13:00,2026-06-15T05:13:00
+C00165,Grace,Johnson,grace.johnson205@example.net,Dallas,United States,Retail,2025-02-04T11:52:00,2025-04-30T11:52:00
+C00166,Noura,Reyes,noura.reyes898@example.com,Dubai,United Arab Emirates,Retail,2026-02-20T14:49:00,2026-08-22T14:49:00
+C00167,Layla,Nair,layla.nair552@example.com,Sharjah,United Arab Emirates,Business,2025-10-14T10:09:00,2025-11-10T10:09:00
+C00168,Emma,Smith,emma.smith766@example.com,Toronto,Canada,Business,2025-08-17T06:40:00,2025-11-20T06:40:00
+C00169,Saeed,Farouk,saeed.farouk814@example.net,Dubai,United Arab Emirates,Retail,2024-07-13T17:18:00,2024-12-02T17:18:00
+C00170,Arjun,Reyes,arjun.reyes419@example.org,Dubai,United Arab Emirates,Retail,2024-05-03T03:46:00,2024-05-28T03:46:00
+C00171,Obinna,Adebayo,obinna.adebayo89@example.net,Enugu,Nigeria,Loyalty,2024-01-19T12:41:00,2024-03-07T12:41:00
+C00172,Mia,Smith,mia.smith295@example.net,Vancouver,Canada,Retail,2025-03-16T15:46:00,2025-05-27T15:46:00
+C00173,Carlos,Lopez,carlos.lopez185@example.com,New York,United States,Retail,2024-07-28T02:23:00,2025-02-10T02:23:00
+C00174,Segun,Balogun,segun.balogun16@example.net,Abuja,Nigeria,Business,2025-06-13T15:48:00,2025-08-10T15:48:00
+C00175,Aisha,Ibrahim,aisha.ibrahim623@example.com,Lagos,Nigeria,Business,2024-03-24T13:45:00,2024-07-14T13:45:00
+C00176,Hannah,Moore,hannah.moore142@example.org,Chicago,United States,Retail,2025-10-31T04:40:00,2026-03-12T04:40:00
+C00177,Mia,Singh,mia.singh97@example.net,Vancouver,Canada,Loyalty,2025-05-03T15:18:00,2025-11-16T15:18:00
+C00178,David,Wilson,david.wilson147@example.org,Chicago,United States,Loyalty,2025-05-21T14:39:00,2025-06-16T14:39:00
+C00179,Musa,Bello,musa.bello40@example.org,Enugu,Nigeria,Loyalty,2025-01-09T15:54:00,2025-02-16T15:54:00
+C00180,Obinna,Balogun,obinna.balogun547@example.net,Ibadan,Nigeria,Retail,2025-11-04T02:31:00,2026-03-10T02:31:00
+C00181,Maria,Farouk,maria.farouk90@example.org,Abu Dhabi,United Arab Emirates,Retail,2024-09-06T11:15:00,2024-12-25T11:15:00
+C00182,Ifeoma,Adeyemi,ifeoma.adeyemi46@example.com,Enugu,Nigeria,Retail,2024-10-13T01:45:00,2024-12-21T01:45:00
+C00183,Sophia,Williams,sophia.williams289@example.net,Chicago,United States,Retail,2024-09-06T06:09:00,2024-11-04T06:09:00
+C00184,Lucas,Chen,lucas.chen517@example.org,Vancouver,Canada,Loyalty,2024-02-22T09:25:00,2024-04-17T09:25:00
+C00185,Emeka,Okonkwo,emeka.okonkwo979@example.org,Port Harcourt,Nigeria,Retail,2025-07-04T20:23:00,2025-12-02T20:23:00
+C00186,Ethan,Tremblay,ethan.tremblay607@example.net,Toronto,Canada,Retail,2024-04-13T11:22:00,2024-05-03T11:22:00
+C00187,Amaka,Okafor,amaka.okafor197@example.org,Enugu,Nigeria,Retail,2024-04-03T03:59:00,2024-08-22T03:59:00
+C00188,Musa,Ogunleye,musa.ogunleye22@example.net,Enugu,Nigeria,Loyalty,2024-05-28T00:50:00,2024-07-22T00:50:00
+C00189,Chioma,Okonkwo,chioma.okonkwo323@example.org,Kano,Nigeria,Loyalty,2024-09-27T19:11:00,2024-09-28T19:11:00
+C00190,Chloe,Gagnon,chloe.gagnon236@example.org,Calgary,Canada,Loyalty,2026-04-09T18:16:00,2026-09-02T18:16:00
+C00191,Sofia,Smith,sofia.smith668@example.net,Calgary,Canada,Retail,2024-12-28T17:10:00,2025-02-28T17:10:00
+C00192,Bola,Ibrahim,bola.ibrahim21@example.com,Ibadan,Nigeria,Loyalty,2025-05-15T07:32:00,2025-07-16T07:32:00
+C00193,Hannah,Wilson,hannah.wilson12@example.com,Chicago,United States,Business,2024-02-25T18:34:00,2024-08-27T18:34:00
+C00194,Isabella,Wilson,isabella.wilson835@example.com,Houston,United States,Retail,2024-07-11T08:44:00,2024-10-19T08:44:00
+C00195,Ngozi,Abubakar,ngozi.abubakar770@example.net,Abuja,Nigeria,Retail,2024-10-07T18:45:00,2024-10-17T18:45:00
+C00196,Liam,Martin,liam.martin557@example.org,Toronto,Canada,Retail,2025-09-25T05:37:00,2026-02-02T05:37:00
+C00197,Musa,Okafor,musa.okafor24@example.net,Port Harcourt,Nigeria,Retail,2025-01-08T04:52:00,2025-03-02T04:52:00
+C00198,Kemi,Abubakar,kemi.abubakar480@example.net,Abuja,Nigeria,Business,2026-03-16T19:47:00,2026-09-04T19:47:00
+C00199,Emeka,Okonkwo,emeka.okonkwo479@example.org,Abuja,Nigeria,Business,2024-08-30T13:47:00,2025-01-22T13:47:00
+C00200,Rashid,Reyes,rashid.reyes310@example.com,Dubai,United Arab Emirates,Retail,2024-08-25T06:26:00,2024-10-06T06:26:00
+C00201,David,Moore,david.moore172@example.net,New York,United States,Loyalty,2024-11-03T04:18:00,2025-05-22T04:18:00
+C00202,Maria,Al Mansoori,maria.almansoori690@example.com,Dubai,United Arab Emirates,Retail,2026-05-06T23:56:00,2026-11-22T23:56:00
+C00203,Huda,Menon,huda.menon356@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-10-28T23:40:00,2025-03-07T23:40:00
+C00204,Aisha,Adeyemi,aisha.adeyemi326@example.com,Abuja,Nigeria,Loyalty,2025-10-04T08:04:00,2025-12-13T08:04:00
+C00205,Ava,Davis,ava.davis868@example.org,Houston,United States,Loyalty,2024-02-29T05:55:00,2024-07-13T05:55:00
+C00206,Ava,Lopez,ava.lopez651@example.org,New York,United States,Retail,2025-05-27T02:18:00,2025-09-29T02:18:00
+C00207,Obinna,Ogunleye,obinna.ogunleye673@example.com,Lagos,Nigeria,Loyalty,2025-07-20T09:38:00,2025-08-28T09:38:00
+C00208,Bola,Nwosu,bola.nwosu843@example.org,Port Harcourt,Nigeria,Retail,2026-06-11T21:53:00,2026-11-01T21:53:00
+C00209,Emma,Singh,emma.singh273@example.com,Ottawa,Canada,Retail,2024-11-07T06:26:00,2025-01-10T06:26:00
+C00210,Ngozi,Umeh,ngozi.umeh330@example.org,Abuja,Nigeria,,2026-04-16T20:26:00,2026-07-02T20:26:00
+C00211,Chloe,Brown,chloe.brown760@example.net,Ottawa,Canada,Retail,2024-08-14T07:28:00,2024-09-10T07:28:00
+C00212,Tunde,Okonkwo,tunde.okonkwo447@example.org,Abuja,Nigeria,Loyalty,2026-01-20T08:34:00,2026-07-17T08:34:00
+C00213,Jose,Haddad,jose.haddad958@example.com,Dubai,United Arab Emirates,Business,2025-08-27T12:10:00,2026-02-25T12:10:00
+C00214,Chidi,Balogun,chidi.balogun357@example.net,Lagos,Nigeria,Business,2025-03-29T17:55:00,2025-08-25T17:55:00
+C00215,Chidi,Nwosu,chidi.nwosu395@example.org,Enugu,Nigeria,Retail,2024-08-07T18:39:00,2025-01-18T18:39:00
+C00216,David,Wilson,david.wilson612@example.com,Atlanta,United States,Business,2026-03-12T01:14:00,2026-09-21T01:14:00
+C00217,Priya,Al Mansoori,priya.almansoori226@example.com,Sharjah,United Arab Emirates,Retail,2025-04-27T20:33:00,2025-07-15T20:33:00
+C00218,Kemi,Eze,kemi.eze991@example.com,Kano,Nigeria,Retail,2026-06-11T20:02:00,2026-09-14T20:02:00
+C00219,Chioma,Balogun,chioma.balogun938@example.org,Abuja,Nigeria,Loyalty,2025-06-11T04:55:00,2025-09-14T04:55:00
+C00220,Priya,Al Mansoori,priya.almansoori894@example.com,Dubai,United Arab Emirates,Loyalty,2025-01-11T15:47:00,2025-04-22T15:47:00
+C00221,Fatima,Nwosu,fatima.nwosu879@example.net,Lagos,Nigeria,Loyalty,2024-07-30T06:35:00,2025-01-29T06:35:00
+C00222,Emeka,Adeyemi,emeka.adeyemi442@example.org,Ibadan,Nigeria,Business,2025-03-22T02:22:00,2025-04-09T02:22:00
+C00223,Kemi,Eze,kemi.eze581@example.net,Abuja,Nigeria,Loyalty,2024-04-10T09:51:00,2024-08-09T09:51:00
+C00224,Bola,Adebayo,bola.adebayo497@example.net,Enugu,Nigeria,Retail,2024-03-05T04:16:00,2024-04-21T04:16:00
+C00225,Amaka,Adebayo,amaka.adebayo726@example.org,Abuja,Nigeria,Loyalty,2025-06-14T01:19:00,2025-10-28T01:19:00
+C00226,Carlos,Lopez,carlos.lopez637@example.net,Atlanta,United States,,2026-04-29T23:00:00,2026-09-15T23:00:00
+C00227,Emeka,Ibrahim,emeka.ibrahim53@example.com,Enugu,Nigeria,Loyalty,2024-08-04T12:09:00,2024-08-24T12:09:00
+C00228,Sophia,Johnson,sophia.johnson342@example.com,Houston,United States,Loyalty,2026-04-15T11:44:00,2026-10-29T11:44:00
+C00229,Wei,Campbell,wei.campbell770@example.net,Ottawa,Canada,Retail,2024-10-07T21:20:00,2025-03-07T21:20:00
+C00230,Huda,Al Mansoori,huda.almansoori924@example.org,Sharjah,United Arab Emirates,Retail,2026-06-10T07:22:00,2026-12-20T07:22:00
+C00231,Chidi,Adebayo,chidi.adebayo417@example.org,Enugu,Nigeria,Retail,2025-12-08T13:45:00,2026-04-21T13:45:00
+C00232,Kwame,Johnson,kwame.johnson83@example.org,Chicago,United States,Retail,2025-02-15T08:45:00,2025-04-30T08:45:00
+C00233,Kemi,Ibrahim,kemi.ibrahim772@example.com,Kano,Nigeria,Retail,2026-04-25T19:31:00,2026-10-04T19:31:00
+C00234,Fatima,Ogunleye,fatima.ogunleye966@example.net,Enugu,Nigeria,Retail,2024-01-18T15:17:00,2024-02-16T15:17:00
+C00235,Priya,Santos,priya.santos267@example.net,Sharjah,United Arab Emirates,Retail,2026-04-07T15:27:00,2026-10-18T15:27:00
+C00236,Kemi,Bello,kemi.bello249@example.org,Lagos,Nigeria,Retail,2025-03-02T20:33:00,2025-06-02T20:33:00
+C00237,Mariam,Al Hashimi,mariam.alhashimi123@example.net,Dubai,United Arab Emirates,Loyalty,2026-03-17T05:27:00,2026-08-14T05:27:00
+C00238,Fatima,Okafor,fatima.okafor172@example.org,Enugu,Nigeria,Retail,2025-04-14T21:52:00,2025-08-07T21:52:00
+C00239,Musa,Eze,musa.eze8@example.org,Abuja,Nigeria,Loyalty,2024-10-02T21:41:00,2025-02-10T21:41:00
+C00240,Khalid,Santos,khalid.santos610@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2025-11-08T19:03:00,2025-11-18T19:03:00
+C00241,Yemi,Abubakar,yemi.abubakar777@example.net,Kano,Nigeria,Retail,2025-12-12T16:07:00,2026-04-25T16:07:00
+C00242,Adaeze,Roy,adaeze.roy743@example.net,Montreal,Canada,Retail,2024-07-26T12:04:00,2024-09-15T12:04:00
+C00243,Kemi,Ibrahim,kemi.ibrahim282@example.org,Port Harcourt,Nigeria,Loyalty,2024-09-14T04:12:00,2024-12-13T04:12:00
+C00244,Musa,Umeh,musa.umeh64@example.org,Kano,Nigeria,Loyalty,2025-01-31T05:42:00,2025-07-06T05:42:00
+C00245,Tunde,Adebayo,tunde.adebayo468@example.org,Lagos,Nigeria,Business,2024-01-29T10:15:00,2024-05-16T10:15:00
+C00246,Hannah,Davis,hannah.davis894@example.net,Houston,United States,Loyalty,2024-09-10T07:20:00,2024-09-20T07:20:00
+C00247,Layla,Farouk,layla.farouk928@example.net,Abu Dhabi,United Arab Emirates,Business,2025-09-22T08:27:00,2025-10-20T08:27:00
+C00248,Aisha,Balogun,aisha.balogun797@example.com,Ibadan,Nigeria,Retail,2024-08-24T18:14:00,2024-11-17T18:14:00
+C00249,Sofia,Martin,sofia.martin236@example.com,Vancouver,Canada,Retail,2024-07-27T01:24:00,2024-09-06T01:24:00
+C00250,Omar,Haddad,omar.haddad733@example.net,Dubai,United Arab Emirates,Loyalty,2024-03-10T15:32:00,2024-09-23T15:32:00
+C00251,Musa,Okafor,musa.okafor229@example.com,Port Harcourt,Nigeria,Loyalty,2025-10-06T04:49:00,2025-11-26T04:49:00
+C00252,Ngozi,Okafor,ngozi.okafor793@example.com,Port Harcourt,Nigeria,Retail,2025-04-18T11:21:00,2025-10-27T11:21:00
+C00253,Saeed,Rahman,saeed.rahman527@example.net,Sharjah,United Arab Emirates,Business,2026-06-18T18:39:00,2026-09-12T18:39:00
+C00254,Isabella,Moore,isabella.moore229@example.com,Houston,United States,Retail,2026-04-29T04:04:00,2026-09-25T04:04:00
+C00255,Arjun,Nair,arjun.nair439@example.com,Dubai,United Arab Emirates,Loyalty,2026-05-25T13:14:00,2026-11-29T13:14:00
+C00256,Liam,Martin,liam.martin225@example.org,Toronto,Canada,Retail,2025-03-05T05:09:00,2025-04-11T05:09:00
+C00257,Mariam,Khan,mariam.khan769@example.com,Sharjah,United Arab Emirates,Business,2025-03-11T16:35:00,2025-03-27T16:35:00
+C00258,Obinna,Ibrahim,obinna.ibrahim125@example.net,Lagos,Nigeria,,2025-10-13T03:55:00,2026-04-22T03:55:00
+C00259,Chioma,Okafor,chioma.okafor346@example.com,Ibadan,Nigeria,Loyalty,2024-05-29T20:35:00,2024-11-16T20:35:00
+C00260,Isabella,Williams,isabella.williams542@example.net,Atlanta,United States,Business,2025-06-30T10:01:00,2025-12-11T10:01:00
+C00261,Hannah,Moore,hannah.moore218@example.org,New York,United States,Retail,2024-12-15T16:42:00,2025-04-29T16:42:00
+C00262,David,Garcia,david.garcia112@example.net,Dallas,United States,Retail,2024-02-17T18:04:00,2024-03-28T18:04:00
+C00263,Zainab,Ibrahim,zainab.ibrahim27@example.com,Abuja,Nigeria,Loyalty,2026-04-06T22:48:00,2026-06-29T22:48:00
+C00264,Obinna,Adebayo,obinna.adebayo520@example.net,Ibadan,Nigeria,Loyalty,2024-11-11T17:09:00,2024-11-17T17:09:00
+C00265,Aisha,Okonkwo,aisha.okonkwo337@example.net,Ibadan,Nigeria,Retail,2025-06-14T09:37:00,2025-07-06T09:37:00
+C00266,Grace,Johnson,grace.johnson710@example.com,Chicago,United States,Retail,2026-02-19T01:33:00,2026-07-31T01:33:00
+C00267,Maria,Farouk,maria.farouk145@example.net,Sharjah,United Arab Emirates,Retail,2026-06-18T18:28:00,2026-08-22T18:28:00
+C00268,Priya,Reyes,priya.reyes471@example.org,Sharjah,United Arab Emirates,Retail,2025-09-23T18:53:00,2026-02-26T18:53:00
+C00269,Segun,Ibrahim,segun.ibrahim822@example.com,Kano,Nigeria,Retail,2025-07-18T22:29:00,2025-09-30T22:29:00
+C00270,Zainab,Ibrahim,zainab.ibrahim43@example.com,Port Harcourt,Nigeria,Business,2025-01-09T06:51:00,2025-04-06T06:51:00
+C00271,Rashid,Al Hashimi,rashid.alhashimi265@example.com,Sharjah,United Arab Emirates,Retail,2024-08-25T01:46:00,2024-10-06T01:46:00
+C00272,Lucas,Tremblay,lucas.tremblay257@example.com,Toronto,Canada,Retail,2025-06-17T04:20:00,2025-10-09T04:20:00
+C00273,Obinna,Umeh,obinna.umeh463@example.net,Abuja,Nigeria,Retail,2025-02-17T06:30:00,2025-04-24T06:30:00
+C00274,Rashid,Al Mansoori,rashid.almansoori79@example.net,Sharjah,United Arab Emirates,Loyalty,2024-09-08T20:22:00,2025-02-22T20:22:00
+C00275,Omar,Farouk,omar.farouk258@example.net,Dubai,United Arab Emirates,Loyalty,2025-03-11T21:36:00,2025-08-30T21:36:00
+C00276,Yemi,Okonkwo,yemi.okonkwo489@example.org,Abuja,Nigeria,Retail,2024-06-03T14:36:00,2024-11-19T14:36:00
+C00277,Fatima,Nwosu,fatima.nwosu608@example.com,Ibadan,Nigeria,Retail,2024-06-08T04:10:00,2024-09-29T04:10:00
+C00278,Chidi,Balogun,chidi.balogun565@example.org,Lagos,Nigeria,Retail,2025-05-25T02:03:00,2025-12-08T02:03:00
+C00279,Nia,Jackson,nia.jackson299@example.net,New York,United States,Retail,2024-07-12T04:14:00,2025-01-17T04:14:00
+C00280,Priya,Santos,priya.santos129@example.net,Abu Dhabi,United Arab Emirates,Retail,2024-02-12T02:11:00,2024-07-26T02:11:00
+C00281,Liam,Gagnon,liam.gagnon747@example.net,Ottawa,Canada,Loyalty,2025-06-05T01:15:00,2025-10-16T01:15:00
+C00282,Ngozi,Balogun,ngozi.balogun385@example.com,Port Harcourt,Nigeria,Retail,2024-08-16T05:57:00,2025-01-08T05:57:00
+C00283,Omar,Haddad,omar.haddad672@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2024-04-26T07:14:00,2024-07-10T07:14:00
+C00284,Amaka,Umeh,amaka.umeh885@example.com,Ibadan,Nigeria,Business,2025-03-03T15:14:00,2025-09-07T15:14:00
+C00285,Kwame,Lee,kwame.lee742@example.org,Houston,United States,Retail,2024-04-29T21:27:00,2024-10-18T21:27:00
+C00286,Mariam,Khan,mariam.khan646@example.net,Dubai,United Arab Emirates,Business,2026-01-19T12:30:00,2026-05-31T12:30:00
+C00287,Jose,Nair,jose.nair200@example.net,Dubai,United Arab Emirates,Loyalty,2024-01-06T04:03:00,2024-02-04T04:03:00
+C00288,Tunde,Balogun,tunde.balogun755@example.net,Abuja,Nigeria,Loyalty,2024-09-24T13:06:00,2024-11-24T13:06:00
+C00289,Ava,Davis,ava.davis214@example.org,Houston,United States,Retail,2025-09-28T09:48:00,2026-02-22T09:48:00
+C00290,Aisha,Okafor,aisha.okafor933@example.org,Enugu,Nigeria,Business,2024-02-02T14:00:00,2024-02-23T14:00:00
+C00291,Kemi,Abubakar,kemi.abubakar250@example.com,Enugu,Nigeria,Business,2025-06-02T14:23:00,2025-08-25T14:23:00
+C00292,Saeed,Farouk,saeed.farouk724@example.org,Abu Dhabi,United Arab Emirates,Retail,2025-04-24T18:27:00,2025-05-03T18:27:00
+C00293,Musa,Bello,musa.bello158@example.net,Kano,Nigeria,Loyalty,2025-04-17T22:49:00,2025-08-29T22:49:00
+C00294,Grace,Lopez,grace.lopez333@example.org,Houston,United States,Retail,2024-04-27T10:38:00,2024-05-22T10:38:00
+C00295,Amaka,Balogun,amaka.balogun874@example.net,Lagos,Nigeria,Loyalty,2025-02-24T08:50:00,2025-03-01T08:50:00
+C00296,Kemi,Ogunleye,kemi.ogunleye69@example.net,Enugu,Nigeria,Loyalty,2024-12-01T23:42:00,2025-06-17T23:42:00
+C00297,Chidi,Bello,chidi.bello42@example.net,Ibadan,Nigeria,Retail,2026-05-09T03:46:00,2026-11-07T03:46:00
+C00298,Priya,Al Hashimi,priya.alhashimi433@example.com,Dubai,United Arab Emirates,Retail,2024-03-07T08:26:00,2024-08-30T08:26:00
+C00299,Aisha,Okafor,aisha.okafor530@example.com,Ibadan,Nigeria,Loyalty,2026-02-09T16:52:00,2026-07-19T16:52:00
+C00300,Priya,Santos,priya.santos152@example.com,Sharjah,United Arab Emirates,Retail,2025-02-01T08:47:00,2025-07-26T08:47:00
+C00301,Ifeoma,Ogunleye,ifeoma.ogunleye143@example.org,Lagos,Nigeria,Retail,2026-06-06T17:26:00,2026-09-17T17:26:00
+C00302,Amaka,Ibrahim,amaka.ibrahim355@example.org,Lagos,Nigeria,Retail,2025-06-24T00:29:00,2025-06-27T00:29:00
+C00303,Lucas,Singh,lucas.singh702@example.com,Vancouver,Canada,Loyalty,2025-01-20T07:49:00,2025-02-23T07:49:00
+C00304,Ethan,Tremblay,ethan.tremblay902@example.net,Vancouver,Canada,Retail,2025-01-12T08:54:00,2025-03-06T08:54:00
+C00305,Chioma,Ibrahim,chioma.ibrahim385@example.com,Abuja,Nigeria,Retail,2024-07-01T22:05:00,2024-10-13T22:05:00
+C00306,Ethan,Tremblay,ethan.tremblay510@example.net,Ottawa,Canada,Loyalty,2025-01-22T13:48:00,2025-06-06T13:48:00
+C00307,Chidi,Okafor,chidi.okafor27@example.net,Abuja,Nigeria,Retail,2024-10-31T18:47:00,2024-12-07T18:47:00
+C00308,Hannah,Davis,hannah.davis945@example.org,Chicago,United States,Retail,2024-06-01T12:24:00,2024-11-20T12:24:00
+C00309,Rashid,Santos,rashid.santos428@example.net,Sharjah,United Arab Emirates,Loyalty,2024-08-30T06:07:00,2024-12-18T06:07:00
+C00310,Omar,Santos,omar.santos532@example.com,Dubai,United Arab Emirates,Retail,2025-09-22T09:57:00,2026-04-09T09:57:00
+C00311,Chidi,Balogun,chidi.balogun753@example.net,Port Harcourt,Nigeria,Retail,2025-05-21T15:09:00,2025-05-26T15:09:00
+C00312,Adaeze,Tremblay,adaeze.tremblay604@example.org,Calgary,Canada,Retail,2025-09-24T06:34:00,2026-03-26T06:34:00
+C00313,Obinna,Eze,obinna.eze69@example.org,Kano,Nigeria,Retail,2024-08-19T05:05:00,2025-03-03T05:05:00
+C00314,Ngozi,Adeyemi,ngozi.adeyemi189@example.com,Lagos,Nigeria,Retail,2024-01-13T19:28:00,2024-02-10T19:28:00
+C00315,Hannah,Garcia,hannah.garcia561@example.net,Atlanta,United States,Business,2025-10-22T11:11:00,2026-03-07T11:11:00
+C00316,Noah,Chen,noah.chen949@example.net,Toronto,Canada,Retail,2025-01-01T17:27:00,2025-04-27T17:27:00
+C00317,Zainab,Balogun,zainab.balogun820@example.org,Lagos,Nigeria,Retail,2025-06-19T10:04:00,2025-11-19T10:04:00
+C00318,Ngozi,Eze,ngozi.eze37@example.org,Ibadan,Nigeria,Loyalty,2025-12-11T09:15:00,2026-01-06T09:15:00
+C00319,Noura,Reyes,noura.reyes484@example.com,Sharjah,United Arab Emirates,Retail,2026-03-21T16:17:00,2026-10-06T16:17:00
+C00320,Priya,Haddad,priya.haddad156@example.org,Dubai,United Arab Emirates,Business,2025-12-26T15:44:00,2026-01-02T15:44:00
+C00321,Chidi,Eze,chidi.eze358@example.org,Ibadan,Nigeria,Loyalty,2025-09-18T04:43:00,2026-01-06T04:43:00
+C00322,Emeka,Eze,emeka.eze811@example.org,Enugu,Nigeria,Business,2025-12-02T17:59:00,2026-05-26T17:59:00
+C00323,Jose,Al Hashimi,jose.alhashimi696@example.org,Abu Dhabi,United Arab Emirates,Business,2025-06-17T14:41:00,2025-11-16T14:41:00
+C00324,Carlos,Lee,carlos.lee609@example.com,Houston,United States,Retail,2024-01-14T04:58:00,2024-07-02T04:58:00
+C00325,Emeka,Adebayo,emeka.adebayo311@example.net,Abuja,Nigeria,Retail,2024-10-24T10:15:00,2024-12-17T10:15:00
+C00326,Mariam,Reyes,mariam.reyes483@example.net,Sharjah,United Arab Emirates,Loyalty,2024-08-28T08:58:00,2024-12-10T08:58:00
+C00327,Amaka,Abubakar,amaka.abubakar953@example.com,Kano,Nigeria,Retail,2025-09-23T01:33:00,2026-02-08T01:33:00
+C00328,Mia,Martin,mia.martin961@example.org,Vancouver,Canada,Retail,2025-03-26T11:50:00,2025-04-13T11:50:00
+C00329,Ngozi,Umeh,ngozi.umeh659@example.org,Abuja,Nigeria,Loyalty,2026-02-20T01:46:00,2026-05-21T01:46:00
+C00330,Tunde,Nwosu,tunde.nwosu613@example.net,Enugu,Nigeria,Retail,2024-05-14T05:16:00,2024-05-22T05:16:00
+C00331,Fatima,Ogunleye,fatima.ogunleye671@example.com,Ibadan,Nigeria,Retail,2024-01-25T01:10:00,2024-03-03T01:10:00
+C00332,Amaka,Bello,amaka.bello393@example.org,Port Harcourt,Nigeria,Loyalty,2026-03-01T11:37:00,2026-07-22T11:37:00
+C00333,Yemi,Umeh,yemi.umeh432@example.com,Lagos,Nigeria,Loyalty,2024-10-08T14:46:00,2025-03-30T14:46:00
+C00334,Jose,Menon,jose.menon19@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2025-01-15T15:46:00,2025-02-16T15:46:00
+C00335,Omar,Khan,omar.khan803@example.org,Abu Dhabi,United Arab Emirates,Business,2026-01-07T11:30:00,2026-04-23T11:30:00
+C00336,Ngozi,Okonkwo,ngozi.okonkwo797@example.org,Port Harcourt,Nigeria,Retail,2026-05-21T06:41:00,2026-11-18T06:41:00
+C00337,Aisha,Bello,aisha.bello568@example.com,Ibadan,Nigeria,Loyalty,2025-07-10T16:59:00,2025-11-28T16:59:00
+C00338,Grace,Johnson,grace.johnson533@example.net,Chicago,United States,Retail,2024-02-08T01:46:00,2024-07-29T01:46:00
+C00339,Emma,Chen,emma.chen90@example.net,Calgary,Canada,Business,2025-11-26T08:02:00,2026-06-07T08:02:00
+C00340,David,Moore,david.moore964@example.net,Chicago,United States,Business,2026-01-14T00:58:00,2026-05-24T00:58:00
+C00341,Obinna,Okonkwo,obinna.okonkwo515@example.com,Ibadan,Nigeria,Retail,2025-09-06T15:30:00,2026-03-20T15:30:00
+C00342,Chioma,Eze,chioma.eze499@example.com,Enugu,Nigeria,Retail,2024-10-03T11:36:00,2025-03-27T11:36:00
+C00343,Musa,Eze,musa.eze753@example.com,Lagos,Nigeria,Loyalty,2024-08-01T20:18:00,2024-12-25T20:18:00
+C00344,Jose,Farouk,jose.farouk587@example.net,Sharjah,United Arab Emirates,Retail,2024-02-20T13:08:00,2024-05-26T13:08:00
+C00345,Bola,Okafor,bola.okafor663@example.com,Enugu,Nigeria,Business,2025-07-04T14:40:00,2025-09-05T14:40:00
+C00346,Amaka,Adebayo,amaka.adebayo122@example.org,Abuja,Nigeria,Loyalty,2024-11-03T06:20:00,2024-11-20T06:20:00
+C00347,Musa,Okafor,musa.okafor200@example.net,Port Harcourt,Nigeria,Loyalty,2025-02-25T09:40:00,2025-04-08T09:40:00
+C00348,Saeed,Rahman,saeed.rahman505@example.com,Sharjah,United Arab Emirates,Retail,2024-06-13T13:20:00,2024-07-12T13:20:00
+C00349,Bola,Ogunleye,bola.ogunleye911@example.net,Ibadan,Nigeria,Retail,2024-04-29T16:04:00,2024-08-05T16:04:00
+C00350,Saeed,Al Hashimi,saeed.alhashimi891@example.org,Dubai,United Arab Emirates,Business,2025-04-27T18:26:00,2025-10-18T18:26:00
+C00351,Liam,Brown,liam.brown476@example.org,Montreal,Canada,Retail,2024-10-05T22:04:00,2025-02-17T22:04:00
+C00352,Chidi,Adeyemi,chidi.adeyemi60@example.org,Abuja,Nigeria,Retail,2024-09-18T07:54:00,2024-12-13T07:54:00
+C00353,Michael,Davis,michael.davis336@example.net,Atlanta,United States,Retail,2024-10-31T11:01:00,2025-04-11T11:01:00
+C00354,Grace,Davis,grace.davis279@example.net,Houston,United States,Retail,2026-03-29T19:56:00,2026-09-17T19:56:00
+C00355,Fatima,Abubakar,fatima.abubakar800@example.net,Abuja,Nigeria,Retail,2024-02-10T17:28:00,2024-05-17T17:28:00
+C00356,Aisha,Abubakar,aisha.abubakar603@example.com,Ibadan,Nigeria,Loyalty,2024-08-28T09:18:00,2025-01-12T09:18:00
+C00357,Chidi,Balogun,chidi.balogun544@example.org,Abuja,Nigeria,Loyalty,2025-03-18T07:44:00,2025-08-30T07:44:00
+C00358,Zainab,Ogunleye,zainab.ogunleye677@example.net,Ibadan,Nigeria,Loyalty,2025-03-29T01:45:00,2025-04-01T01:45:00
+C00359,James,Garcia,james.garcia435@example.com,Dallas,United States,Retail,2024-09-13T20:09:00,2024-10-22T20:09:00
+C00360,Hannah,Lee,hannah.lee836@example.org,Dallas,United States,Business,2026-01-29T23:30:00,2026-03-07T23:30:00
+C00361,Emma,Martin,emma.martin77@example.org,Toronto,Canada,Retail,2024-01-10T02:44:00,2024-02-13T02:44:00
+C00362,Ngozi,Ogunleye,ngozi.ogunleye903@example.com,Lagos,Nigeria,Retail,2026-05-25T04:47:00,2026-08-11T04:47:00
+C00363,Amaka,Balogun,amaka.balogun661@example.com,Abuja,Nigeria,Business,2024-10-09T00:26:00,2025-03-25T00:26:00
+C00364,James,Williams,james.williams174@example.org,New York,United States,Business,2025-08-26T14:19:00,2025-12-03T14:19:00
+C00365,Zainab,Bello,zainab.bello20@example.net,Kano,Nigeria,Retail,2026-06-17T08:42:00,2026-11-26T08:42:00
+C00366,Chioma,Eze,chioma.eze359@example.org,Lagos,Nigeria,Retail,2025-10-11T11:14:00,2026-03-20T11:14:00
+C00367,James,Williams,james.williams977@example.com,Dallas,United States,Retail,2025-12-21T03:52:00,2026-06-20T03:52:00
+C00368,Aisha,Abubakar,aisha.abubakar177@example.net,Port Harcourt,Nigeria,Loyalty,2025-11-06T05:34:00,2026-04-07T05:34:00
+C00369,Chloe,Campbell,chloe.campbell449@example.org,Montreal,Canada,Retail,2025-11-17T23:13:00,2026-04-25T23:13:00
+C00370,Amaka,Balogun,amaka.balogun857@example.net,Enugu,Nigeria,Loyalty,2024-12-05T08:11:00,2025-04-02T08:11:00
+C00371,Tyler,Johnson,tyler.johnson176@example.org,Houston,United States,Retail,2026-03-01T16:54:00,2026-07-29T16:54:00
+C00372,Huda,Reyes,huda.reyes893@example.net,Dubai,United Arab Emirates,Loyalty,2024-05-31T12:36:00,2024-07-18T12:36:00
+C00373,Kemi,Okafor,kemi.okafor711@example.org,Lagos,Nigeria,Retail,2025-06-03T09:40:00,2025-10-18T09:40:00
+C00374,Daniel,Chen,daniel.chen850@example.com,Ottawa,Canada,Retail,2025-03-29T18:26:00,2025-06-01T18:26:00
+C00375,Daniel,Brown,daniel.brown851@example.net,Calgary,Canada,Loyalty,2025-04-03T05:00:00,2025-08-02T05:00:00
+C00376,Omar,Reyes,omar.reyes761@example.net,Dubai,United Arab Emirates,Loyalty,2024-05-25T19:00:00,2024-09-18T19:00:00
+C00377,Zainab,Okafor,zainab.okafor349@example.net,Enugu,Nigeria,Retail,2024-02-07T05:01:00,2024-03-13T05:01:00
+C00378,Segun,Abubakar,segun.abubakar46@example.org,Kano,Nigeria,Business,2024-07-26T15:43:00,2024-10-22T15:43:00
+C00379,Rashid,Al Mansoori,rashid.almansoori623@example.org,Dubai,United Arab Emirates,Business,2025-12-23T20:52:00,2026-03-03T20:52:00
+C00380,Mia,Gagnon,mia.gagnon361@example.org,Ottawa,Canada,Business,2024-09-12T13:45:00,2024-10-11T13:45:00
+C00381,Saeed,Farouk,saeed.farouk859@example.org,Dubai,United Arab Emirates,Retail,2024-10-13T05:02:00,2024-12-20T05:02:00
+C00382,Lucas,Gagnon,lucas.gagnon39@example.net,Calgary,Canada,Loyalty,2025-02-07T15:52:00,2025-03-10T15:52:00
+C00383,Obinna,Nwosu,obinna.nwosu833@example.org,Port Harcourt,Nigeria,Retail,2026-06-17T09:43:00,2026-12-20T09:43:00
+C00384,Obinna,Ibrahim,obinna.ibrahim290@example.net,Ibadan,Nigeria,Loyalty,2024-12-06T20:35:00,2025-05-28T20:35:00
+C00385,Ifeoma,Adebayo,ifeoma.adebayo567@example.net,Kano,Nigeria,Loyalty,2025-04-12T18:37:00,2025-08-25T18:37:00
+C00386,Huda,Khan,huda.khan820@example.org,Dubai,United Arab Emirates,Loyalty,2026-04-28T05:29:00,2026-07-31T05:29:00
+C00387,Aisha,Eze,aisha.eze846@example.com,,Nigeria,Retail,2024-04-30T08:54:00,2024-10-07T08:54:00
+C00388,Fatima,Adebayo,fatima.adebayo126@example.org,Port Harcourt,Nigeria,Retail,2026-05-13T11:08:00,2026-06-04T11:08:00
+C00389,Sophia,Moore,sophia.moore541@example.net,Houston,United States,Retail,2025-06-18T06:47:00,2025-12-16T06:47:00
+C00390,Yemi,Adebayo,yemi.adebayo304@example.org,Ibadan,Nigeria,Retail,2026-02-02T19:45:00,2026-05-01T19:45:00
+C00391,James,Garcia,james.garcia520@example.net,Atlanta,United States,Business,2025-09-24T09:03:00,2026-01-23T09:03:00
+C00392,Zainab,Ogunleye,zainab.ogunleye815@example.com,Enugu,Nigeria,Loyalty,2025-04-07T11:30:00,2025-08-29T11:30:00
+C00393,Sophia,Moore,sophia.moore246@example.com,Houston,United States,Retail,2026-01-30T11:39:00,2026-06-25T11:39:00
+C00394,Kwame,Johnson,kwame.johnson914@example.com,Dallas,United States,Retail,2025-07-16T11:02:00,2026-01-29T11:02:00
+C00395,Layla,Rahman,layla.rahman567@example.net,Sharjah,United Arab Emirates,Loyalty,2026-01-20T16:00:00,2026-07-03T16:00:00
+C00396,Chioma,Okonkwo,chioma.okonkwo239@example.com,Abuja,Nigeria,Loyalty,2025-08-08T01:19:00,2025-11-09T01:19:00
+C00397,James,Davis,james.davis591@example.org,Atlanta,United States,Retail,2024-09-15T13:48:00,2024-12-28T13:48:00
+C00398,Aisha,Bello,aisha.bello62@example.net,Abuja,Nigeria,Retail,2026-05-03T05:01:00,2026-10-17T05:01:00
+C00399,Ngozi,Ibrahim,ngozi.ibrahim610@example.com,Abuja,Nigeria,Business,2025-08-09T06:54:00,2025-10-17T06:54:00
+C00400,Daniel,Gagnon,daniel.gagnon190@example.com,Montreal,Canada,Loyalty,2026-04-18T19:09:00,2026-05-10T19:09:00
+C00401,Yemi,Umeh,yemi.umeh358@example.net,Enugu,Nigeria,Retail,2024-04-24T22:35:00,2024-09-10T22:35:00
+C00402,Jose,Farouk,jose.farouk429@example.com,Sharjah,United Arab Emirates,Loyalty,2026-03-05T23:55:00,2026-09-08T23:55:00
+C00403,Mariam,Al Mansoori,mariam.almansoori498@example.com,Sharjah,United Arab Emirates,Loyalty,2024-12-18T01:05:00,2025-01-24T01:05:00
+C00404,Ifeoma,Okafor,ifeoma.okafor658@example.net,Abuja,Nigeria,Loyalty,2025-02-12T02:42:00,2025-08-04T02:42:00
+C00405,Emeka,Nwosu,emeka.nwosu583@example.org,Lagos,Nigeria,Loyalty,2026-01-09T23:28:00,2026-01-12T23:28:00
+C00406,Amaka,Balogun,amaka.balogun856@example.org,Abuja,Nigeria,Loyalty,2024-07-10T11:51:00,2024-07-23T11:51:00
+C00407,Huda,Khan,huda.khan451@example.org,Dubai,United Arab Emirates,Retail,2025-11-19T06:37:00,2025-12-23T06:37:00
+C00408,Segun,Okafor,segun.okafor165@example.org,Ibadan,Nigeria,Loyalty,2025-04-08T03:11:00,2025-04-22T03:11:00
+C00409,Zainab,Balogun,zainab.balogun356@example.com,Lagos,Nigeria,Retail,2026-05-26T08:31:00,2026-09-13T08:31:00
+C00410,Ava,Moore,ava.moore75@example.org,Atlanta,United States,Retail,2025-07-19T05:58:00,2025-07-21T05:58:00
+C00411,Wei,Martin,wei.martin423@example.net,Toronto,Canada,Business,2025-04-24T16:09:00,2025-11-06T16:09:00
+C00412,Yemi,Adeyemi,yemi.adeyemi544@example.net,Abuja,Nigeria,Business,2025-12-12T23:47:00,2026-02-05T23:47:00
+C00413,Zainab,Okonkwo,zainab.okonkwo448@example.com,Kano,Nigeria,Loyalty,2024-10-07T05:10:00,2025-03-06T05:10:00
+C00414,Noah,Tremblay,noah.tremblay839@example.com,Ottawa,Canada,Retail,2024-03-26T19:49:00,2024-04-18T19:49:00
+C00415,Obinna,Okonkwo,obinna.okonkwo995@example.net,Lagos,Nigeria,Business,2026-06-12T06:02:00,2026-08-11T06:02:00
+C00416,Ethan,Singh,ethan.singh955@example.com,Ottawa,Canada,Retail,2024-06-04T10:06:00,2024-06-12T10:06:00
+C00417,Segun,Adeyemi,segun.adeyemi820@example.net,Lagos,Nigeria,Loyalty,2024-06-04T15:23:00,2024-11-28T15:23:00
+C00418,Aisha,Bello,aisha.bello185@example.com,Kano,Nigeria,Retail,2026-04-16T03:43:00,2026-04-22T03:43:00
+C00419,Emeka,Adebayo,emeka.adebayo807@example.net,Ibadan,Nigeria,Retail,2025-10-25T08:44:00,2026-02-18T08:44:00
+C00420,Liam,Martin,liam.martin71@example.org,Ottawa,Canada,Loyalty,2025-02-10T20:12:00,2025-08-29T20:12:00
+C00421,Omar,Reyes,omar.reyes525@example.com,Dubai,United Arab Emirates,Business,2024-08-25T20:45:00,2024-10-27T20:45:00
+C00422,Yemi,Adebayo,yemi.adebayo850@example.com,Ibadan,Nigeria,Loyalty,2026-03-12T11:42:00,2026-05-26T11:42:00
+C00423,Chidi,Nwosu,chidi.nwosu327@example.net,Abuja,Nigeria,Loyalty,2026-05-22T02:48:00,2026-11-04T02:48:00
+C00424,Bola,Okonkwo,bola.okonkwo76@example.com,Kano,Nigeria,Retail,2025-01-21T07:26:00,2025-06-24T07:26:00
+C00425,Sophia,Miller,sophia.miller577@example.com,Chicago,United States,Retail,2025-12-24T05:06:00,2026-01-09T05:06:00
+C00426,Nia,Williams,nia.williams148@example.com,New York,United States,Retail,2024-03-13T19:06:00,2024-03-23T19:06:00
+C00427,Layla,Menon,layla.menon597@example.org,Sharjah,United Arab Emirates,Business,2025-05-23T01:50:00,2025-07-07T01:50:00
+C00428,Khalid,Rahman,khalid.rahman132@example.com,Sharjah,United Arab Emirates,Loyalty,2025-03-03T15:41:00,2025-07-21T15:41:00
+C00429,Isabella,Garcia,isabella.garcia175@example.org,Houston,United States,Loyalty,2024-05-24T09:54:00,2024-09-15T09:54:00
+C00430,Ngozi,Bello,ngozi.bello731@example.org,Port Harcourt,Nigeria,Business,2026-03-04T22:12:00,2026-09-09T22:12:00
+C00431,Huda,Santos,huda.santos764@example.com,Dubai,United Arab Emirates,Loyalty,2024-09-10T08:42:00,2024-11-22T08:42:00
+C00432,Chloe,Campbell,chloe.campbell857@example.net,Vancouver,Canada,Business,2025-10-29T12:11:00,2026-05-06T12:11:00
+C00433,Segun,Balogun,segun.balogun203@example.org,Kano,Nigeria,Retail,2026-03-27T07:16:00,2026-07-12T07:16:00
+C00434,Aisha,Umeh,aisha.umeh201@example.org,Port Harcourt,Nigeria,Loyalty,2024-04-01T13:00:00,2024-06-30T13:00:00
+C00435,Ngozi,Balogun,ngozi.balogun702@example.net,Abuja,Nigeria,Retail,2025-05-21T18:16:00,2025-10-05T18:16:00
+C00436,Mia,Brown,mia.brown715@example.org,Ottawa,Canada,Retail,2025-05-13T03:21:00,2025-08-06T03:21:00
+C00437,Daniel,Wong,daniel.wong62@example.org,Calgary,Canada,Business,2026-01-03T01:27:00,2026-07-20T01:27:00
+C00438,Sophia,Williams,sophia.williams185@example.net,Houston,United States,Retail,2024-02-24T07:54:00,2024-04-06T07:54:00
+C00439,Zainab,Umeh,zainab.umeh482@example.com,Abuja,Nigeria,Business,2025-01-20T21:32:00,2025-01-21T21:32:00
+C00440,Carlos,Miller,carlos.miller730@example.net,Atlanta,United States,Retail,2025-04-08T19:51:00,2025-07-11T19:51:00
+C00441,Mia,Roy,mia.roy595@example.org,Calgary,Canada,Retail,2026-03-29T16:01:00,2026-08-09T16:01:00
+C00442,Bola,Adeyemi,bola.adeyemi898@example.org,Enugu,Nigeria,Business,2025-06-23T09:13:00,2025-11-05T09:13:00
+C00443,Aisha,Abubakar,aisha.abubakar491@example.org,Kano,Nigeria,Loyalty,2026-06-08T10:02:00,2026-08-17T10:02:00
+C00444,James,Jackson,james.jackson19@example.net,Dallas,United States,Retail,2025-01-31T10:56:00,2025-07-27T10:56:00
+C00445,Isabella,Miller,isabella.miller124@example.org,Atlanta,United States,Retail,2024-10-13T17:04:00,2025-01-30T17:04:00
+C00446,Sofia,Smith,sofia.smith995@example.org,Ottawa,Canada,Retail,2025-05-09T19:34:00,2025-06-13T19:34:00
+C00447,Chidi,Umeh,chidi.umeh804@example.org,Enugu,Nigeria,Retail,2026-06-17T04:45:00,2026-08-19T04:45:00
+C00448,Liam,Martin,liam.martin43@example.net,Ottawa,Canada,Business,2025-10-22T22:11:00,2026-01-04T22:11:00
+C00449,Daniel,Campbell,daniel.campbell419@example.com,Montreal,Canada,Retail,2024-06-08T18:31:00,2024-07-21T18:31:00
+C00450,Chioma,Adeyemi,chioma.adeyemi273@example.com,Abuja,Nigeria,Loyalty,2024-10-20T07:25:00,2025-03-29T07:25:00
+C00451,Yemi,Eze,yemi.eze55@example.net,Port Harcourt,Nigeria,Loyalty,2024-01-07T08:19:00,2024-01-07T08:19:00
+C00452,Emeka,Ogunleye,emeka.ogunleye153@example.com,Kano,Nigeria,Retail,2025-04-30T19:00:00,2025-10-10T19:00:00
+C00453,James,Wilson,james.wilson916@example.org,Dallas,United States,Loyalty,2026-04-29T18:32:00,2026-10-05T18:32:00
+C00454,Tunde,Abubakar,tunde.abubakar96@example.org,Abuja,Nigeria,Retail,2024-08-03T17:07:00,2024-10-22T17:07:00
+C00455,Priya,Farouk,priya.farouk405@example.org,Sharjah,United Arab Emirates,Business,2025-06-12T13:38:00,2025-10-02T13:38:00
+C00456,Huda,Rahman,huda.rahman617@example.org,Sharjah,United Arab Emirates,Business,2026-03-24T05:39:00,2026-07-08T05:39:00
+C00457,Chidi,Eze,chidi.eze768@example.com,Abuja,Nigeria,Loyalty,2025-10-18T15:57:00,2025-11-26T15:57:00
+C00458,Tyler,Lopez,tyler.lopez737@example.net,Atlanta,United States,Loyalty,2025-03-23T08:37:00,2025-06-13T08:37:00
+C00459,Ava,Moore,ava.moore76@example.org,Chicago,United States,Retail,2026-02-18T05:58:00,2026-08-09T05:58:00
+C00460,Emeka,Bello,emeka.bello49@example.org,Enugu,Nigeria,Loyalty,2024-10-11T02:31:00,2024-11-17T02:31:00
+C00461,Kwame,Johnson,kwame.johnson214@example.org,New York,United States,Business,2026-01-21T03:34:00,2026-05-27T03:34:00
+C00462,Amaka,Adebayo,amaka.adebayo970@example.net,Kano,Nigeria,Retail,2025-11-21T21:02:00,2026-03-13T21:02:00
+C00463,Amaka,Eze,amaka.eze877@example.com,Enugu,Nigeria,Loyalty,2024-04-10T11:29:00,2024-10-11T11:29:00
+C00464,Kwame,Wilson,kwame.wilson735@example.org,Chicago,United States,Business,2025-05-03T23:25:00,2025-08-09T23:25:00
+C00465,Grace,Lee,grace.lee840@example.net,Atlanta,United States,Retail,2025-04-29T21:47:00,2025-06-28T21:47:00
+C00466,Hannah,Johnson,hannah.johnson191@example.com,Dallas,United States,Loyalty,2025-11-25T16:34:00,2026-04-24T16:34:00
+C00467,Yemi,Ogunleye,yemi.ogunleye372@example.com,Abuja,Nigeria,Loyalty,2026-04-26T05:42:00,2026-09-05T05:42:00
+C00468,Rashid,Farouk,rashid.farouk96@example.net,Dubai,United Arab Emirates,Business,2024-10-19T19:38:00,2025-02-04T19:38:00
+C00469,Tyler,Jackson,tyler.jackson685@example.com,Chicago,United States,Business,2025-08-22T03:45:00,2025-09-30T03:45:00
+C00470,Saeed,Rahman,saeed.rahman70@example.net,Sharjah,United Arab Emirates,Loyalty,2025-01-24T11:41:00,2025-03-27T11:41:00
+C00471,Omar,Nair,omar.nair468@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-02-09T17:01:00,2024-03-22T17:01:00
+C00472,Kwame,Lopez,kwame.lopez392@example.net,Atlanta,United States,Retail,2025-02-21T20:03:00,2025-08-15T20:03:00
+C00473,Ethan,Martin,ethan.martin400@example.net,Ottawa,Canada,Retail,2024-04-17T21:33:00,2024-06-03T21:33:00
+C00474,Ethan,Singh,ethan.singh765@example.com,Montreal,Canada,Business,2026-02-24T01:50:00,2026-05-06T01:50:00
+C00475,Tunde,Okafor,tunde.okafor975@example.net,Abuja,Nigeria,Loyalty,2025-07-30T15:51:00,2025-10-05T15:51:00
+C00476,Ethan,Tremblay,ethan.tremblay647@example.com,Vancouver,Canada,Business,2025-11-25T11:06:00,2026-05-19T11:06:00
+C00477,Hannah,Moore,hannah.moore794@example.com,Dallas,United States,Retail,2026-03-13T03:55:00,2026-07-15T03:55:00
+C00478,Mariam,Menon,mariam.menon422@example.net,Abu Dhabi,United Arab Emirates,Retail,2026-06-17T10:09:00,2026-12-25T10:09:00
+C00479,Tunde,Okonkwo,tunde.okonkwo100@example.org,Port Harcourt,Nigeria,Retail,2025-12-10T20:15:00,2026-01-24T20:15:00
+C00480,Nia,Williams,nia.williams125@example.com,Houston,United States,Retail,2025-08-13T03:17:00,2025-11-12T03:17:00
+C00481,Amaka,Nwosu,amaka.nwosu218@example.com,Ibadan,Nigeria,Retail,2025-04-06T03:14:00,2025-04-28T03:14:00
+C00482,Tyler,Jackson,tyler.jackson417@example.net,Chicago,United States,Retail,2024-09-23T20:56:00,2024-10-11T20:56:00
+C00483,Yemi,Ogunleye,yemi.ogunleye583@example.net,Port Harcourt,Nigeria,Retail,2024-11-18T05:43:00,2024-12-29T05:43:00
+C00484,Yemi,Okafor,yemi.okafor216@example.net,Kano,Nigeria,Retail,2024-09-05T07:39:00,2024-10-19T07:39:00
+C00485,Hannah,Jackson,hannah.jackson87@example.com,Dallas,United States,Retail,2024-02-18T23:50:00,2024-04-26T23:50:00
+C00486,Wei,Chen,wei.chen608@example.org,Montreal,Canada,Retail,2025-08-18T13:32:00,2025-10-08T13:32:00
+C00487,Fatima,Eze,fatima.eze98@example.net,Abuja,Nigeria,Retail,2024-05-31T07:19:00,2024-10-31T07:19:00
+C00488,Adaeze,Roy,adaeze.roy455@example.net,Montreal,Canada,Loyalty,2024-11-10T13:33:00,2025-01-24T13:33:00
+C00489,Ifeoma,Adebayo,ifeoma.adebayo119@example.com,Kano,Nigeria,Business,2026-03-21T23:55:00,2026-09-25T23:55:00
+C00490,Yemi,Umeh,yemi.umeh862@example.com,Enugu,Nigeria,Loyalty,2024-05-17T14:01:00,2024-11-22T14:01:00
+C00491,Kwame,Moore,kwame.moore844@example.com,Houston,United States,Retail,2024-10-02T13:05:00,2024-11-28T13:05:00
+C00492,James,Wilson,james.wilson731@example.net,Houston,United States,Business,2026-03-10T13:18:00,2026-06-30T13:18:00
+C00493,Kemi,Abubakar,kemi.abubakar255@example.org,Abuja,Nigeria,Loyalty,2025-02-08T18:55:00,2025-07-06T18:55:00
+C00494,Segun,Abubakar,segun.abubakar86@example.net,Lagos,Nigeria,Loyalty,2025-03-15T01:11:00,2025-08-05T01:11:00
+C00495,Chloe,Gagnon,chloe.gagnon553@example.net,Vancouver,Canada,Retail,2024-01-16T06:26:00,2024-07-22T06:26:00
+C00496,Ngozi,Adebayo,ngozi.adebayo450@example.com,Port Harcourt,Nigeria,Retail,2025-06-12T18:44:00,2025-08-24T18:44:00
+C00497,Obinna,Okonkwo,obinna.okonkwo8@example.org,Enugu,Nigeria,Retail,2024-01-15T21:21:00,2024-01-31T21:21:00
+C00498,Sophia,Davis,sophia.davis484@example.net,New York,United States,Loyalty,2025-04-22T06:55:00,2025-11-06T06:55:00
+C00499,Maria,Santos,maria.santos267@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-10-14T20:14:00,2024-10-20T20:14:00
+C00500,Omar,Rahman,omar.rahman213@example.com,Dubai,United Arab Emirates,Business,2025-10-15T08:51:00,2026-01-04T08:51:00
+C00501,Fatima,Eze,fatima.eze480@example.net,Kano,Nigeria,Retail,2025-07-11T13:07:00,2025-08-19T13:07:00
+C00502,David,Miller,david.miller211@example.net,Atlanta,United States,Retail,2025-09-06T01:03:00,2026-03-18T01:03:00
+C00503,Tunde,Bello,tunde.bello255@example.com,Kano,Nigeria,Retail,2024-07-16T23:42:00,2025-01-31T23:42:00
+C00504,Maria,Farouk,maria.farouk697@example.org,Dubai,United Arab Emirates,Retail,2024-03-13T03:37:00,2024-05-26T03:37:00
+C00505,Daniel,Wong,daniel.wong609@example.org,Calgary,Canada,Loyalty,2024-04-04T03:59:00,2024-09-01T03:59:00
+C00506,Aisha,Nwosu,aisha.nwosu412@example.net,Abuja,Nigeria,Retail,2025-09-04T01:00:00,2025-10-27T01:00:00
+C00507,Chioma,Eze,chioma.eze405@example.org,Abuja,Nigeria,Retail,2024-12-13T15:52:00,2025-03-26T15:52:00
+C00508,Jose,Nair,jose.nair941@example.org,Dubai,United Arab Emirates,Retail,2024-11-08T00:30:00,2025-01-26T00:30:00
+C00509,Ngozi,Adebayo,ngozi.adebayo307@example.net,Abuja,Nigeria,Loyalty,2024-06-11T06:40:00,2024-12-20T06:40:00
+C00510,Chioma,Bello,chioma.bello773@example.org,Enugu,Nigeria,Retail,2025-06-24T02:25:00,2025-11-09T02:25:00
+C00511,Kemi,Umeh,kemi.umeh444@example.com,Abuja,Nigeria,Retail,2025-03-20T06:09:00,2025-09-13T06:09:00
+C00512,Bola,Abubakar,bola.abubakar150@example.com,Kano,Nigeria,Business,2024-02-26T13:38:00,2024-03-30T13:38:00
+C00513,David,Davis,david.davis808@example.org,Atlanta,United States,Loyalty,2025-09-12T04:11:00,2025-09-13T04:11:00
+C00514,Ava,Lopez,ava.lopez977@example.net,Dallas,United States,Business,2024-06-08T02:33:00,2024-06-12T02:33:00
+C00515,Michael,Davis,michael.davis98@example.com,Atlanta,United States,Retail,2024-04-05T00:18:00,2024-05-01T00:18:00
+C00516,James,Wilson,james.wilson995@example.org,New York,United States,Retail,2024-11-07T09:44:00,2025-05-08T09:44:00
+C00517,Isabella,Davis,isabella.davis575@example.net,Atlanta,United States,Retail,2026-01-03T12:33:00,2026-07-01T12:33:00
+C00518,Arjun,Haddad,arjun.haddad535@example.com,Dubai,United Arab Emirates,Business,2026-01-09T13:41:00,2026-04-11T13:41:00
+C00519,Chioma,Eze,chioma.eze740@example.org,Kano,Nigeria,Business,2024-08-27T23:21:00,2024-10-18T23:21:00
+C00520,Tunde,Eze,tunde.eze311@example.org,Lagos,Nigeria,Business,2025-04-21T17:27:00,2025-09-07T17:27:00
+C00521,Tunde,Adeyemi,tunde.adeyemi968@example.net,Lagos,Nigeria,Retail,2025-10-16T15:02:00,2026-01-05T15:02:00
+C00522,David,Garcia,david.garcia377@example.org,Dallas,United States,Business,2024-01-19T23:03:00,2024-02-08T23:03:00
+C00523,Omar,Rahman,omar.rahman721@example.org,Abu Dhabi,United Arab Emirates,Business,2024-09-02T03:02:00,2025-02-08T03:02:00
+C00524,Layla,Khan,layla.khan40@example.com,Sharjah,United Arab Emirates,Loyalty,2026-03-22T00:10:00,2026-06-02T00:10:00
+C00525,Bola,Abubakar,bola.abubakar469@example.net,Ibadan,Nigeria,Loyalty,2025-08-08T09:28:00,2025-12-08T09:28:00
+C00526,Ngozi,Eze,ngozi.eze974@example.com,Port Harcourt,Nigeria,Loyalty,2026-02-07T19:43:00,2026-06-14T19:43:00
+C00527,Noura,Menon,noura.menon165@example.org,Sharjah,United Arab Emirates,Retail,2024-10-31T00:23:00,2025-05-18T00:23:00
+C00528,Musa,Bello,musa.bello372@example.org,Kano,Nigeria,Retail,2024-03-31T03:43:00,2024-09-04T03:43:00
+C00529,Zainab,Umeh,zainab.umeh625@example.org,Abuja,Nigeria,Business,2026-06-10T00:02:00,2026-12-24T00:02:00
+C00530,Ethan,Wong,ethan.wong469@example.com,Toronto,Canada,Retail,2025-05-17T03:44:00,2025-10-21T03:44:00
+C00531,Sofia,Smith,sofia.smith248@example.com,Montreal,Canada,Retail,2026-03-17T18:00:00,2026-03-23T18:00:00
+C00532,Chidi,Eze,chidi.eze694@example.net,Lagos,Nigeria,Retail,2025-02-12T16:33:00,2025-08-31T16:33:00
+C00533,Kemi,Balogun,kemi.balogun294@example.net,Port Harcourt,Nigeria,Retail,2024-11-29T09:37:00,2025-03-31T09:37:00
+C00534,Chioma,Balogun,chioma.balogun705@example.org,Port Harcourt,Nigeria,Loyalty,2024-03-21T18:53:00,2024-04-03T18:53:00
+C00535,Tunde,Eze,tunde.eze94@example.org,Port Harcourt,Nigeria,Retail,2024-05-26T02:20:00,2024-06-21T02:20:00
+C00536,Kwame,Miller,kwame.miller998@example.net,Houston,United States,Retail,2024-09-02T09:05:00,2024-09-23T09:05:00
+C00537,Chioma,Ibrahim,chioma.ibrahim717@example.net,Lagos,Nigeria,Retail,2024-06-25T23:29:00,2024-07-26T23:29:00
+C00538,Ifeoma,Adeyemi,ifeoma.adeyemi341@example.org,Enugu,Nigeria,Business,2024-06-15T18:01:00,2024-07-20T18:01:00
+C00539,Khalid,Farouk,khalid.farouk982@example.com,Dubai,United Arab Emirates,Retail,2024-05-28T07:10:00,2024-09-07T07:10:00
+C00540,Huda,Rahman,huda.rahman58@example.org,Dubai,United Arab Emirates,Retail,2025-07-07T04:09:00,2025-08-25T04:09:00
+C00541,David,Miller,david.miller279@example.com,Atlanta,United States,Loyalty,2025-08-18T13:20:00,2025-11-17T13:20:00
+C00542,Ifeoma,Nwosu,ifeoma.nwosu633@example.net,Kano,Nigeria,Retail,2026-05-05T19:30:00,2026-10-08T19:30:00
+C00543,Fatima,Nwosu,fatima.nwosu346@example.net,Port Harcourt,Nigeria,Loyalty,2026-04-23T20:48:00,2026-08-07T20:48:00
+C00544,Rashid,Khan,rashid.khan704@example.net,Abu Dhabi,United Arab Emirates,Loyalty,2025-08-13T12:24:00,2025-11-30T12:24:00
+C00545,Arjun,Rahman,arjun.rahman19@example.org,Dubai,United Arab Emirates,Retail,2025-07-14T01:12:00,2025-12-28T01:12:00
+C00546,Tunde,Bello,tunde.bello506@example.org,Ibadan,Nigeria,Retail,2025-02-12T12:17:00,2025-08-14T12:17:00
+C00547,Michael,Davis,michael.davis822@example.com,Houston,United States,Retail,2025-05-18T23:48:00,2025-09-24T23:48:00
+C00548,Chidi,Okonkwo,chidi.okonkwo390@example.org,Lagos,Nigeria,Retail,2026-06-04T23:52:00,2026-11-17T23:52:00
+C00549,Huda,Rahman,huda.rahman752@example.com,Abu Dhabi,United Arab Emirates,Business,2024-12-28T00:42:00,2025-01-24T00:42:00
+C00550,Tyler,Williams,tyler.williams478@example.org,Dallas,United States,Loyalty,2026-01-19T03:21:00,2026-07-27T03:21:00
+C00551,Kwame,Davis,kwame.davis520@example.net,Chicago,United States,Loyalty,2024-04-11T21:37:00,2024-05-24T21:37:00
+C00552,David,Lee,david.lee609@example.org,Atlanta,United States,Business,2026-03-27T23:00:00,2026-08-29T23:00:00
+C00553,Sophia,Jackson,sophia.jackson886@example.com,Houston,United States,Retail,2025-07-09T19:24:00,2025-07-29T19:24:00
+C00554,Bola,Eze,bola.eze97@example.com,Port Harcourt,Nigeria,Business,2025-01-11T18:50:00,2025-01-18T18:50:00
+C00555,Amaka,Ibrahim,amaka.ibrahim583@example.net,Port Harcourt,Nigeria,Retail,2025-10-14T20:46:00,2026-02-17T20:46:00
+C00556,Fatima,Abubakar,fatima.abubakar426@example.com,Abuja,Nigeria,Loyalty,2025-12-04T08:08:00,2026-02-26T08:08:00
+C00557,Ifeoma,Balogun,ifeoma.balogun186@example.org,Port Harcourt,Nigeria,Loyalty,2024-05-03T13:33:00,2024-10-29T13:33:00
+C00558,Lucas,Gagnon,lucas.gagnon119@example.net,Ottawa,Canada,Retail,2024-03-09T01:27:00,2024-07-24T01:27:00
+C00559,Zainab,Umeh,zainab.umeh123@example.com,Lagos,Nigeria,Retail,2025-08-24T05:52:00,2026-01-05T05:52:00
+C00560,Chioma,Bello,chioma.bello859@example.net,Kano,Nigeria,Loyalty,2025-12-31T00:20:00,2026-02-24T00:20:00
+C00561,Chioma,Okonkwo,chioma.okonkwo408@example.net,Lagos,Nigeria,Business,2025-11-29T02:11:00,2026-04-02T02:11:00
+C00562,Fatima,Bello,fatima.bello488@example.org,Abuja,Nigeria,Retail,2026-03-13T21:06:00,2026-06-16T21:06:00
+C00563,Isabella,Miller,isabella.miller672@example.com,Dallas,United States,Loyalty,2024-05-06T00:41:00,2024-11-12T00:41:00
+C00564,David,Lee,david.lee170@example.com,Chicago,United States,Business,2024-11-22T20:54:00,2024-12-27T20:54:00
+C00565,Amaka,Umeh,amaka.umeh410@example.com,Enugu,Nigeria,Retail,2025-08-19T02:47:00,2026-01-04T02:47:00
+C00566,Isabella,Jackson,isabella.jackson44@example.org,Atlanta,United States,Retail,2025-12-01T10:59:00,2026-06-09T10:59:00
+C00567,Maria,Menon,maria.menon61@example.org,Dubai,United Arab Emirates,Retail,2026-03-21T00:07:00,2026-08-02T00:07:00
+C00568,Chioma,Bello,chioma.bello207@example.com,Ibadan,Nigeria,Loyalty,2026-03-31T15:13:00,2026-05-06T15:13:00
+C00569,Hannah,Jackson,hannah.jackson432@example.org,Dallas,United States,Loyalty,2025-06-10T14:54:00,2025-12-12T14:54:00
+C00570,Mariam,Farouk,mariam.farouk796@example.net,Dubai,United Arab Emirates,Retail,2024-05-04T09:18:00,2024-05-15T09:18:00
+C00571,Kemi,Adeyemi,kemi.adeyemi234@example.org,Ibadan,Nigeria,Retail,2025-07-03T22:33:00,2025-07-11T22:33:00
+C00572,Emeka,Adeyemi,emeka.adeyemi222@example.org,Enugu,Nigeria,Retail,2025-09-18T15:16:00,2026-01-06T15:16:00
+C00573,Yemi,Okafor,yemi.okafor479@example.com,Lagos,Nigeria,Retail,2025-06-01T10:22:00,2025-08-21T10:22:00
+C00574,Layla,Rahman,layla.rahman13@example.org,Dubai,United Arab Emirates,Loyalty,2025-03-10T17:53:00,2025-09-21T17:53:00
+C00575,David,Moore,david.moore454@example.org,Chicago,United States,Business,2025-03-10T07:19:00,2025-04-10T07:19:00
+C00576,Ifeoma,Nwosu,ifeoma.nwosu293@example.com,Kano,Nigeria,Loyalty,2024-09-20T14:07:00,2025-01-25T14:07:00
+C00577,Jose,Nair,jose.nair335@example.net,Dubai,United Arab Emirates,Business,2026-05-22T16:53:00,2026-05-24T16:53:00
+C00578,Tunde,Bello,tunde.bello772@example.org,Abuja,Nigeria,Retail,2024-11-11T08:58:00,2025-05-23T08:58:00
+C00579,Kemi,Adebayo,kemi.adebayo935@example.org,Lagos,Nigeria,Retail,2025-12-05T21:12:00,2026-02-17T21:12:00
+C00580,Chioma,Okonkwo,chioma.okonkwo315@example.net,Ibadan,Nigeria,Retail,2025-10-23T11:24:00,2026-03-08T11:24:00
+C00581,Noura,Haddad,noura.haddad725@example.org,Dubai,United Arab Emirates,Loyalty,2024-04-21T23:38:00,2024-05-12T23:38:00
+C00582,Yemi,Eze,yemi.eze973@example.com,Lagos,Nigeria,Retail,2024-01-12T05:55:00,2024-07-10T05:55:00
+C00583,Segun,Bello,segun.bello815@example.net,Lagos,Nigeria,Loyalty,2024-05-26T16:28:00,2024-10-18T16:28:00
+C00584,Saeed,Khan,saeed.khan512@example.com,Sharjah,United Arab Emirates,Retail,2024-09-13T23:29:00,2025-03-16T23:29:00
+C00585,Mariam,Rahman,mariam.rahman168@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2026-03-15T19:48:00,2026-09-10T19:48:00
+C00586,Tunde,Ibrahim,tunde.ibrahim872@example.org,Kano,Nigeria,Retail,2025-04-16T05:48:00,2025-08-31T05:48:00
+C00587,Adaeze,Tremblay,adaeze.tremblay643@example.com,Calgary,Canada,Retail,2026-03-29T17:28:00,2026-04-11T17:28:00
+C00588,Emeka,Bello,emeka.bello178@example.org,Enugu,Nigeria,Loyalty,2025-02-12T08:25:00,2025-03-20T08:25:00
+C00589,Rashid,Nair,rashid.nair706@example.com,Sharjah,United Arab Emirates,Retail,2026-06-10T09:00:00,2026-07-22T09:00:00
+C00590,Amaka,Ibrahim,amaka.ibrahim533@example.net,Kano,Nigeria,Loyalty,2024-06-28T09:59:00,2025-01-02T09:59:00
+C00591,Arjun,Rahman,arjun.rahman355@example.org,Abu Dhabi,United Arab Emirates,Retail,2026-04-30T06:22:00,2026-06-29T06:22:00
+C00592,Fatima,Ibrahim,fatima.ibrahim661@example.com,Kano,Nigeria,Loyalty,2025-10-06T12:39:00,2025-10-11T12:39:00
+C00593,Chidi,Okonkwo,chidi.okonkwo156@example.org,Port Harcourt,Nigeria,Loyalty,2026-05-19T23:42:00,2026-05-26T23:42:00
+C00594,Chloe,Singh,chloe.singh153@example.com,Montreal,Canada,Loyalty,2024-03-26T14:19:00,2024-09-05T14:19:00
+C00595,Jose,Al Mansoori,jose.almansoori840@example.net,Abu Dhabi,United Arab Emirates,Retail,2025-12-04T17:16:00,2026-03-13T17:16:00
+C00596,David,Lopez,david.lopez684@example.org,Chicago,United States,Retail,2025-01-26T13:57:00,2025-03-03T13:57:00
+C00597,Layla,Nair,layla.nair767@example.org,Sharjah,United Arab Emirates,Loyalty,2025-08-22T02:08:00,2025-09-12T02:08:00
+C00598,Ava,Garcia,ava.garcia595@example.com,Dallas,United States,Retail,2025-09-19T04:28:00,2026-01-10T04:28:00
+C00599,Ava,Williams,ava.williams76@example.net,New York,United States,Retail,2025-05-21T22:10:00,2025-09-03T22:10:00
+C00600,Chidi,Abubakar,chidi.abubakar358@example.org,Kano,Nigeria,Loyalty,2025-04-17T15:47:00,2025-10-28T15:47:00
+C00601,Kwame,Jackson,kwame.jackson757@example.org,Dallas,United States,Retail,2025-10-15T20:57:00,2026-03-11T20:57:00
+C00602,Mia,Campbell,mia.campbell248@example.net,Vancouver,Canada,Business,2025-08-01T23:43:00,2025-09-06T23:43:00
+C00603,Noah,Campbell,noah.campbell321@example.org,Toronto,Canada,Loyalty,2024-10-08T10:01:00,2025-01-23T10:01:00
+C00604,Chloe,Gagnon,chloe.gagnon322@example.net,Calgary,Canada,Loyalty,2025-06-27T19:12:00,2025-07-17T19:12:00
+C00605,Aisha,Adebayo,aisha.adebayo292@example.com,Port Harcourt,Nigeria,Retail,2024-06-30T19:49:00,2024-10-17T19:49:00
+C00606,Ngozi,Ogunleye,ngozi.ogunleye333@example.org,Ibadan,Nigeria,Loyalty,2026-04-04T23:51:00,2026-09-27T23:51:00
+C00607,Tyler,Moore,tyler.moore817@example.com,Atlanta,United States,Retail,2024-11-19T05:59:00,2025-04-14T05:59:00
+C00608,Layla,Al Hashimi,layla.alhashimi338@example.net,Sharjah,United Arab Emirates,Retail,2025-08-14T14:24:00,2025-09-08T14:24:00
+C00609,Wei,Smith,wei.smith244@example.net,Calgary,Canada,Retail,2026-05-16T08:19:00,2026-05-19T08:19:00
+C00610,Nia,Johnson,nia.johnson784@example.org,Dallas,United States,Loyalty,2026-03-08T12:34:00,2026-09-06T12:34:00
+C00611,Zainab,Ibrahim,zainab.ibrahim646@example.com,Enugu,Nigeria,Retail,2026-04-25T19:52:00,2026-08-16T19:52:00
+C00612,Olivia,Smith,olivia.smith885@example.org,Calgary,Canada,Loyalty,2025-03-17T17:28:00,2025-04-04T17:28:00
+C00613,Michael,Miller,michael.miller111@example.net,Dallas,United States,Retail,2026-05-08T07:15:00,2026-11-10T07:15:00
+C00614,Lucas,Brown,lucas.brown166@example.org,Calgary,Canada,Retail,2025-02-03T09:42:00,2025-05-27T09:42:00
+C00615,David,Miller,david.miller888@example.net,Atlanta,United States,Retail,2026-05-27T04:42:00,2026-10-12T04:42:00
+C00616,Musa,Adeyemi,musa.adeyemi237@example.org,Port Harcourt,Nigeria,Loyalty,2025-05-08T18:35:00,2025-08-18T18:35:00
+C00617,Layla,Rahman,layla.rahman129@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-12-25T01:20:00,2025-03-27T01:20:00
+C00618,Amaka,Bello,amaka.bello333@example.org,Enugu,Nigeria,Retail,2024-06-06T04:27:00,2024-12-14T04:27:00
+C00619,Saeed,Nair,saeed.nair539@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-12-18T17:10:00,2025-04-21T17:10:00
+C00620,Kwame,Lee,kwame.lee899@example.net,Houston,United States,Loyalty,2026-03-06T15:27:00,2026-09-05T15:27:00
+C00621,Tunde,Nwosu,tunde.nwosu546@example.net,Abuja,Nigeria,Retail,2024-01-16T13:26:00,2024-03-25T13:26:00
+C00622,Yemi,Okonkwo,yemi.okonkwo129@example.net,Ibadan,Nigeria,Retail,2024-07-23T13:01:00,2024-08-27T13:01:00
+C00623,Arjun,Khan,arjun.khan413@example.net,Abu Dhabi,United Arab Emirates,Business,2024-09-22T17:49:00,2024-11-29T17:49:00
+C00624,Chioma,Balogun,chioma.balogun68@example.com,Port Harcourt,Nigeria,Retail,2025-02-03T05:49:00,2025-07-30T05:49:00
+C00625,Khalid,Al Hashimi,khalid.alhashimi84@example.org,Sharjah,United Arab Emirates,Retail,2024-11-19T14:16:00,2025-04-29T14:16:00
+C00626,Yemi,Ibrahim,yemi.ibrahim925@example.org,Kano,Nigeria,Business,2024-07-06T13:27:00,2024-12-05T13:27:00
+C00627,Jose,Santos,jose.santos864@example.com,Abu Dhabi,United Arab Emirates,Business,2026-05-05T17:30:00,2026-06-15T17:30:00
+C00628,Amaka,Bello,amaka.bello291@example.net,Port Harcourt,Nigeria,Loyalty,2025-04-09T06:32:00,2025-09-23T06:32:00
+C00629,Olivia,Smith,olivia.smith486@example.net,Toronto,Canada,Retail,2026-06-06T11:40:00,2026-08-09T11:40:00
+C00630,Chidi,Adeyemi,chidi.adeyemi628@example.com,Abuja,Nigeria,Retail,2024-07-06T22:04:00,2024-08-07T22:04:00
+C00631,Bola,Ibrahim,bola.ibrahim805@example.org,Ibadan,Nigeria,Retail,2024-04-29T05:03:00,2024-09-11T05:03:00
+C00632,Lucas,Tremblay,lucas.tremblay260@example.net,Vancouver,Canada,Retail,2024-07-13T11:52:00,2024-08-27T11:52:00
+C00633,Sophia,Miller,sophia.miller607@example.com,Atlanta,United States,Loyalty,2026-01-12T03:40:00,2026-06-06T03:40:00
+C00634,Bola,Eze,bola.eze470@example.org,Kano,Nigeria,Retail,2024-01-11T22:45:00,2024-05-13T22:45:00
+C00635,Maria,Rahman,maria.rahman545@example.net,Sharjah,United Arab Emirates,Retail,2024-05-25T01:01:00,2024-09-08T01:01:00
+C00636,Kwame,Lopez,kwame.lopez252@example.net,New York,United States,Retail,2025-03-19T01:20:00,2025-06-12T01:20:00
+C00637,Layla,Menon,layla.menon226@example.com,Dubai,United Arab Emirates,Retail,2025-01-05T19:32:00,2025-01-19T19:32:00
+C00638,James,Miller,james.miller393@example.com,Houston,United States,Loyalty,2025-05-22T14:13:00,2025-09-23T14:13:00
+C00639,Musa,Abubakar,musa.abubakar79@example.net,Abuja,Nigeria,Business,2026-03-10T01:39:00,2026-03-19T01:39:00
+C00640,Olivia,Roy,olivia.roy265@example.org,Vancouver,Canada,Loyalty,2026-03-20T15:07:00,2026-04-17T15:07:00
+C00641,Aisha,Nwosu,aisha.nwosu336@example.net,Enugu,Nigeria,Retail,2026-06-05T04:05:00,2026-07-09T04:05:00
+C00642,Rashid,Rahman,rashid.rahman370@example.net,Abu Dhabi,United Arab Emirates,Loyalty,2024-08-19T23:04:00,2025-01-02T23:04:00
+C00643,Kemi,Okonkwo,kemi.okonkwo205@example.org,Ibadan,Nigeria,Retail,2025-05-20T13:51:00,2025-11-29T13:51:00
+C00644,Amaka,Nwosu,amaka.nwosu99@example.net,Enugu,Nigeria,Loyalty,2024-10-28T01:09:00,2024-12-26T01:09:00
+C00645,Zainab,Eze,zainab.eze817@example.org,Abuja,Nigeria,Loyalty,2024-05-21T08:27:00,2024-10-05T08:27:00
+C00646,Aisha,Abubakar,aisha.abubakar823@example.org,Port Harcourt,Nigeria,Loyalty,2024-07-22T13:18:00,2024-11-02T13:18:00
+C00647,Zainab,Okonkwo,zainab.okonkwo329@example.net,Lagos,Nigeria,Retail,2024-05-17T08:40:00,2024-07-06T08:40:00
+C00648,Kwame,Jackson,kwame.jackson211@example.org,Houston,United States,Loyalty,2025-02-15T10:11:00,2025-04-27T10:11:00
+C00649,Noura,Haddad,noura.haddad615@example.net,Dubai,United Arab Emirates,Retail,2025-09-13T16:26:00,2026-02-16T16:26:00
+C00650,Isabella,Garcia,isabella.garcia195@example.com,New York,United States,Retail,2026-03-03T12:09:00,2026-07-18T12:09:00
+C00651,Zainab,Umeh,zainab.umeh968@example.net,Port Harcourt,Nigeria,Retail,2025-01-04T01:56:00,2025-06-04T01:56:00
+C00652,Aisha,Okafor,aisha.okafor193@example.org,Lagos,Nigeria,Retail,2025-11-15T21:24:00,2025-12-18T21:24:00
+C00653,Arjun,Santos,arjun.santos454@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2026-03-27T11:20:00,2026-04-15T11:20:00
+C00654,Mia,Tremblay,mia.tremblay193@example.com,Calgary,Canada,Business,2026-01-20T14:19:00,2026-03-23T14:19:00
+C00655,Saeed,Reyes,saeed.reyes898@example.net,Dubai,United Arab Emirates,Loyalty,2024-08-21T02:16:00,2024-12-08T02:16:00
+C00656,Yemi,Ibrahim,yemi.ibrahim75@example.net,Ibadan,Nigeria,Loyalty,2025-02-23T06:01:00,2025-08-17T06:01:00
+C00657,Emeka,Balogun,emeka.balogun778@example.org,Abuja,Nigeria,Loyalty,2024-05-12T08:12:00,2024-07-15T08:12:00
+C00658,Segun,Abubakar,segun.abubakar131@example.com,Abuja,Nigeria,Loyalty,2024-01-25T17:53:00,2024-02-03T17:53:00
+C00659,Bola,Eze,bola.eze84@example.net,Port Harcourt,Nigeria,Retail,2024-03-25T22:22:00,2024-07-17T22:22:00
+C00660,Michael,Miller,michael.miller409@example.org,Chicago,United States,Business,2025-06-01T14:22:00,2025-11-08T14:22:00
+C00661,Mia,Gagnon,mia.gagnon428@example.com,Calgary,Canada,Retail,2025-12-18T13:14:00,2025-12-31T13:14:00
+C00662,Amaka,Okonkwo,amaka.okonkwo476@example.net,Lagos,Nigeria,Loyalty,2024-12-31T04:22:00,2025-05-19T04:22:00
+C00663,Tyler,Lee,tyler.lee538@example.net,Chicago,United States,Retail,2025-02-20T18:48:00,2025-08-05T18:48:00
+C00664,Fatima,Okafor,fatima.okafor93@example.org,Ibadan,Nigeria,Loyalty,2024-01-23T23:56:00,2024-04-21T23:56:00
+C00665,Saeed,Al Hashimi,saeed.alhashimi250@example.org,Dubai,United Arab Emirates,Retail,2024-02-21T05:19:00,2024-03-14T05:19:00
+C00666,Adaeze,Campbell,adaeze.campbell278@example.com,Ottawa,Canada,Business,2024-10-12T20:57:00,2025-02-26T20:57:00
+C00667,Kwame,Johnson,kwame.johnson322@example.com,Dallas,United States,Business,2025-03-06T01:46:00,2025-08-01T01:46:00
+C00668,Sophia,Moore,sophia.moore731@example.org,Houston,United States,Retail,2025-08-12T12:20:00,2025-08-31T12:20:00
+C00669,Hannah,Lee,hannah.lee855@example.org,Chicago,United States,Retail,2026-03-17T07:36:00,2026-04-15T07:36:00
+C00670,James,Jackson,james.jackson907@example.org,Houston,United States,Retail,2025-07-22T20:54:00,2025-10-28T20:54:00
+C00671,Zainab,Ibrahim,zainab.ibrahim428@example.org,Kano,Nigeria,Loyalty,2026-03-12T20:35:00,2026-03-19T20:35:00
+C00672,Nia,Davis,nia.davis411@example.net,Houston,United States,Retail,2025-09-24T10:07:00,2026-02-07T10:07:00
+C00673,Jose,Al Hashimi,jose.alhashimi775@example.org,Dubai,United Arab Emirates,Loyalty,2024-10-23T05:51:00,2025-03-29T05:51:00
+C00674,Fatima,Ogunleye,fatima.ogunleye921@example.org,Ibadan,Nigeria,Business,2026-02-22T02:17:00,2026-07-30T02:17:00
+C00675,Mariam,Haddad,mariam.haddad431@example.net,Dubai,United Arab Emirates,Loyalty,2025-04-01T05:12:00,2025-04-21T05:12:00
+C00676,Chidi,Ibrahim,chidi.ibrahim934@example.net,Lagos,Nigeria,Retail,2025-08-03T22:13:00,2025-12-11T22:13:00
+C00677,Jose,Al Mansoori,jose.almansoori132@example.net,Dubai,United Arab Emirates,Loyalty,2025-04-21T08:10:00,2025-08-16T08:10:00
+C00678,Hannah,Lee,hannah.lee471@example.com,Atlanta,United States,Loyalty,2025-01-05T17:04:00,2025-03-14T17:04:00
+C00679,Layla,Reyes,layla.reyes680@example.com,Dubai,United Arab Emirates,Retail,2024-04-08T00:36:00,2024-10-20T00:36:00
+C00680,Saeed,Nair,saeed.nair599@example.net,Abu Dhabi,United Arab Emirates,,2024-12-28T16:11:00,2025-05-07T16:11:00
+C00681,Huda,Al Mansoori,huda.almansoori127@example.net,Abu Dhabi,United Arab Emirates,Business,2025-05-11T04:12:00,2025-11-13T04:12:00
+C00682,Amaka,Bello,amaka.bello945@example.org,Abuja,Nigeria,Retail,2024-08-20T09:20:00,2025-02-08T09:20:00
+C00683,Yemi,Bello,yemi.bello296@example.com,Lagos,Nigeria,Retail,2024-02-27T16:05:00,2024-07-07T16:05:00
+C00684,Bola,Nwosu,bola.nwosu477@example.org,Enugu,Nigeria,Business,2024-08-22T10:45:00,2025-02-26T10:45:00
+C00685,Khalid,Reyes,khalid.reyes185@example.net,,United Arab Emirates,Loyalty,2025-01-29T09:43:00,2025-06-30T09:43:00
+C00686,Jose,Khan,jose.khan313@example.com,Abu Dhabi,United Arab Emirates,Retail,2026-03-30T13:47:00,2026-06-24T13:47:00
+C00687,Layla,Al Mansoori,layla.almansoori873@example.org,Sharjah,United Arab Emirates,Business,2026-03-26T08:06:00,2026-05-25T08:06:00
+C00688,Aisha,Umeh,aisha.umeh22@example.com,Lagos,Nigeria,Retail,2025-11-06T01:32:00,2026-01-21T01:32:00
+C00689,Tunde,Nwosu,tunde.nwosu47@example.org,Abuja,Nigeria,Loyalty,2025-05-11T02:30:00,2025-08-15T02:30:00
+C00690,Kemi,Abubakar,kemi.abubakar180@example.net,Enugu,Nigeria,Loyalty,2025-10-20T08:42:00,2026-02-13T08:42:00
+C00691,Olivia,Chen,olivia.chen126@example.org,Montreal,Canada,Loyalty,2025-05-31T01:50:00,2025-06-08T01:50:00
+C00692,Khalid,Haddad,khalid.haddad85@example.org,Sharjah,United Arab Emirates,Business,2024-02-05T11:19:00,2024-08-22T11:19:00
+C00693,Yemi,Bello,yemi.bello188@example.net,Port Harcourt,Nigeria,Business,2024-11-24T09:57:00,2025-02-03T09:57:00
+C00694,David,Miller,david.miller647@example.org,Atlanta,United States,Loyalty,2025-05-26T09:35:00,2025-10-02T09:35:00
+C00695,Yemi,Adebayo,yemi.adebayo540@example.net,Kano,Nigeria,Business,2025-11-07T09:01:00,2026-05-14T09:01:00
+C00696,Zainab,Adebayo,zainab.adebayo769@example.net,Ibadan,Nigeria,Loyalty,2025-04-24T20:24:00,2025-09-22T20:24:00
+C00697,Sophia,Moore,sophia.moore43@example.com,New York,United States,Retail,2024-08-25T23:15:00,2025-02-01T23:15:00
+C00698,Michael,Lopez,michael.lopez806@example.net,New York,United States,Loyalty,2025-05-08T20:27:00,2025-09-23T20:27:00
+C00699,Noura,Nair,noura.nair889@example.org,Dubai,United Arab Emirates,Retail,2024-01-03T06:03:00,2024-01-04T06:03:00
+C00700,Obinna,Nwosu,obinna.nwosu504@example.org,Enugu,Nigeria,Retail,2026-01-04T20:05:00,2026-04-16T20:05:00
+C00701,Noura,Menon,noura.menon537@example.org,Sharjah,United Arab Emirates,Retail,2025-12-23T01:06:00,2026-06-05T01:06:00
+C00702,James,Garcia,james.garcia679@example.org,New York,United States,Loyalty,2024-01-08T07:55:00,2024-04-24T07:55:00
+C00703,James,Davis,james.davis240@example.com,Dallas,United States,Retail,2024-07-02T19:00:00,2025-01-12T19:00:00
+C00704,Tunde,Ogunleye,tunde.ogunleye887@example.com,Abuja,Nigeria,Loyalty,2024-10-07T20:28:00,2024-10-21T20:28:00
+C00705,Hannah,Lopez,hannah.lopez226@example.net,New York,United States,Retail,2026-01-05T11:00:00,2026-07-15T11:00:00
+C00706,Emeka,Adeyemi,emeka.adeyemi947@example.net,Abuja,Nigeria,Loyalty,2025-12-24T17:20:00,2026-03-25T17:20:00
+C00707,Ethan,Wong,ethan.wong531@example.net,Toronto,Canada,Business,2024-02-08T13:07:00,2024-04-08T13:07:00
+C00708,Jose,Santos,jose.santos761@example.net,Sharjah,United Arab Emirates,Retail,2024-07-23T10:23:00,2024-10-28T10:23:00
+C00709,Priya,Farouk,priya.farouk855@example.net,Abu Dhabi,United Arab Emirates,Retail,2025-01-31T13:57:00,2025-06-02T13:57:00
+C00710,Nia,Jackson,nia.jackson537@example.com,New York,United States,Business,2026-04-20T03:25:00,2026-07-19T03:25:00
+C00711,Zainab,Okafor,zainab.okafor449@example.com,Kano,Nigeria,Business,2025-05-17T19:32:00,2025-07-18T19:32:00
+C00712,Mariam,Al Hashimi,mariam.alhashimi390@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2025-10-21T12:57:00,2025-11-23T12:57:00
+C00713,Sophia,Garcia,sophia.garcia308@example.org,Dallas,United States,Business,2024-09-11T17:06:00,2025-01-06T17:06:00
+C00714,Hannah,Wilson,hannah.wilson611@example.net,Chicago,United States,Retail,2026-06-07T19:57:00,2026-12-20T19:57:00
+C00715,Ethan,Campbell,ethan.campbell122@example.net,Ottawa,Canada,Retail,2024-04-19T11:14:00,2024-05-04T11:14:00
+C00716,Ngozi,Okafor,ngozi.okafor244@example.com,Ibadan,Nigeria,Retail,2025-02-26T18:27:00,2025-04-04T18:27:00
+C00717,Yemi,Abubakar,yemi.abubakar528@example.com,Ibadan,Nigeria,Retail,2025-06-04T21:47:00,2025-10-28T21:47:00
+C00718,Isabella,Lopez,isabella.lopez28@example.net,New York,United States,Loyalty,2024-04-11T08:32:00,2024-09-16T08:32:00
+C00719,Saeed,Menon,saeed.menon758@example.org,Abu Dhabi,United Arab Emirates,Business,2025-06-24T14:25:00,2025-08-11T14:25:00
+C00720,Saeed,Reyes,saeed.reyes336@example.net,Abu Dhabi,United Arab Emirates,Business,2025-11-03T15:40:00,2026-04-08T15:40:00
+C00721,Amaka,Abubakar,amaka.abubakar939@example.org,Kano,Nigeria,Retail,2026-05-16T07:40:00,2026-09-15T07:40:00
+C00722,Chioma,Ibrahim,chioma.ibrahim60@example.net,Ibadan,Nigeria,Business,2024-02-03T05:00:00,2024-04-30T05:00:00
+C00723,Emeka,Okonkwo,emeka.okonkwo34@example.net,Enugu,Nigeria,Business,2025-08-23T23:12:00,2025-12-22T23:12:00
+C00724,Layla,Rahman,layla.rahman903@example.net,Dubai,United Arab Emirates,Retail,2024-04-07T11:47:00,2024-07-17T11:47:00
+C00725,Ava,Johnson,ava.johnson319@example.org,Chicago,United States,Loyalty,2025-06-22T15:16:00,2025-08-23T15:16:00
+C00726,Ethan,Smith,ethan.smith590@example.net,Toronto,Canada,Loyalty,2024-12-13T12:54:00,2025-06-02T12:54:00
+C00727,Olivia,Wong,olivia.wong394@example.net,Calgary,Canada,Loyalty,2026-03-17T11:41:00,2026-09-06T11:41:00
+C00728,Kemi,Balogun,kemi.balogun409@example.org,Lagos,Nigeria,Retail,2025-08-09T16:06:00,2026-01-11T16:06:00
+C00729,Hannah,Lopez,hannah.lopez698@example.com,Dallas,United States,Retail,2026-06-19T10:57:00,2026-12-06T10:57:00
+C00730,Ngozi,Adeyemi,ngozi.adeyemi456@example.net,Abuja,Nigeria,Business,2024-12-15T14:33:00,2024-12-26T14:33:00
+C00731,Rashid,Rahman,rashid.rahman106@example.com,Sharjah,United Arab Emirates,Retail,2025-08-04T22:49:00,2026-01-15T22:49:00
+C00732,Rashid,Nair,rashid.nair934@example.org,Dubai,United Arab Emirates,Retail,2025-07-07T23:23:00,2026-01-17T23:23:00
+C00733,Khalid,Al Hashimi,khalid.alhashimi816@example.org,Dubai,United Arab Emirates,Loyalty,2024-04-16T03:42:00,2024-10-16T03:42:00
+C00734,Olivia,Gagnon,olivia.gagnon334@example.org,Vancouver,Canada,Loyalty,2025-08-01T10:15:00,2025-09-06T10:15:00
+C00735,Carlos,Jackson,carlos.jackson678@example.com,Atlanta,United States,Retail,2025-05-19T14:48:00,2025-06-11T14:48:00
+C00736,Musa,Eze,musa.eze530@example.net,Kano,Nigeria,Retail,2026-04-30T21:27:00,2026-09-20T21:27:00
+C00737,Michael,Moore,michael.moore925@example.com,Atlanta,United States,Retail,2025-07-31T22:29:00,2026-01-02T22:29:00
+C00738,Sofia,Smith,sofia.smith870@example.org,Toronto,Canada,Retail,2026-02-12T22:22:00,2026-05-04T22:22:00
+C00739,Ngozi,Okonkwo,ngozi.okonkwo282@example.com,Ibadan,Nigeria,Retail,2024-05-06T06:36:00,2024-06-15T06:36:00
+C00740,Emeka,Balogun,emeka.balogun57@example.com,Enugu,Nigeria,Business,2025-08-29T19:26:00,2026-02-23T19:26:00
+C00741,Mariam,Khan,mariam.khan272@example.org,Abu Dhabi,United Arab Emirates,Retail,2024-10-23T04:07:00,2025-01-02T04:07:00
+C00742,Adaeze,Brown,adaeze.brown251@example.net,Montreal,Canada,Retail,2025-08-29T10:08:00,2025-10-09T10:08:00
+C00743,Saeed,Menon,saeed.menon373@example.com,Dubai,United Arab Emirates,Business,2025-01-07T09:18:00,2025-02-23T09:18:00
+C00744,Sophia,Williams,sophia.williams357@example.net,New York,United States,Retail,2024-01-09T15:06:00,2024-06-28T15:06:00
+C00745,Grace,Johnson,grace.johnson386@example.org,Houston,United States,Retail,2026-04-01T14:05:00,2026-04-23T14:05:00
+C00746,Segun,Adeyemi,segun.adeyemi659@example.net,Enugu,Nigeria,Loyalty,2026-01-17T12:38:00,2026-06-03T12:38:00
+C00747,Nia,Jackson,nia.jackson789@example.org,New York,United States,Retail,2025-06-20T18:39:00,2025-07-08T18:39:00
+C00748,Ngozi,Nwosu,ngozi.nwosu326@example.com,Port Harcourt,Nigeria,Business,2024-02-03T12:02:00,2024-08-08T12:02:00
+C00749,James,Lopez,james.lopez505@example.net,Dallas,United States,Retail,2026-03-13T13:13:00,2026-08-12T13:13:00
+C00750,Kwame,Lee,kwame.lee891@example.org,Dallas,United States,Loyalty,2024-04-29T17:19:00,2024-09-04T17:19:00
+C00751,Obinna,Balogun,obinna.balogun322@example.org,Enugu,Nigeria,Retail,2025-12-13T04:30:00,2026-04-11T04:30:00
+C00752,Ava,Miller,ava.miller28@example.org,Chicago,United States,Retail,2024-07-08T20:11:00,2024-10-17T20:11:00
+C00753,Chioma,Ogunleye,chioma.ogunleye798@example.org,Ibadan,Nigeria,Retail,2024-08-06T12:58:00,2025-01-06T12:58:00
+C00754,Daniel,Chen,daniel.chen942@example.net,Vancouver,Canada,Retail,2025-10-23T10:32:00,2026-04-12T10:32:00
+C00755,Daniel,Martin,daniel.martin888@example.com,Calgary,Canada,Retail,2026-02-17T09:19:00,2026-05-13T09:19:00
+C00756,Hannah,Garcia,hannah.garcia40@example.org,Houston,United States,Retail,2025-11-05T16:20:00,2026-04-19T16:20:00
+C00757,Emeka,Balogun,emeka.balogun130@example.com,Kano,Nigeria,Loyalty,2024-02-11T19:40:00,2024-07-21T19:40:00
+C00758,Isabella,Davis,isabella.davis959@example.net,Houston,United States,Retail,2024-08-04T12:41:00,2024-11-16T12:41:00
+C00759,Chioma,Bello,chioma.bello277@example.org,Ibadan,Nigeria,Loyalty,2026-05-07T02:43:00,2026-10-21T02:43:00
+C00760,Noah,Gagnon,noah.gagnon446@example.com,Ottawa,Canada,Retail,2026-03-18T11:24:00,2026-08-15T11:24:00
+C00761,Obinna,Ibrahim,obinna.ibrahim327@example.net,Kano,Nigeria,Loyalty,2024-04-25T19:52:00,2024-09-01T19:52:00
+C00762,Chidi,Abubakar,chidi.abubakar1@example.org,Abuja,Nigeria,Retail,2024-12-12T04:39:00,2025-03-05T04:39:00
+C00763,Noura,Menon,noura.menon957@example.org,Abu Dhabi,United Arab Emirates,Business,2024-05-30T01:59:00,2024-08-15T01:59:00
+C00764,Rashid,Nair,rashid.nair258@example.com,Sharjah,United Arab Emirates,Retail,2025-10-06T07:01:00,2026-03-14T07:01:00
+C00765,Adaeze,Wong,adaeze.wong205@example.org,Montreal,Canada,Business,2026-06-16T18:21:00,2026-12-08T18:21:00
+C00766,James,Lee,james.lee285@example.com,Atlanta,United States,Business,2026-02-17T14:58:00,2026-03-09T14:58:00
+C00767,Tunde,Balogun,tunde.balogun520@example.com,Ibadan,Nigeria,Retail,2024-09-18T14:33:00,2024-09-28T14:33:00
+C00768,Tyler,Johnson,tyler.johnson314@example.com,Chicago,United States,Business,2024-05-27T21:31:00,2024-09-12T21:31:00
+C00769,Huda,Al Mansoori,huda.almansoori223@example.com,Sharjah,United Arab Emirates,Retail,2024-05-23T16:22:00,2024-10-30T16:22:00
+C00770,Noah,Gagnon,noah.gagnon565@example.com,Calgary,Canada,Business,2025-03-22T01:10:00,2025-08-07T01:10:00
+C00771,Kemi,Okafor,kemi.okafor103@example.net,Enugu,Nigeria,Retail,2024-07-08T02:58:00,2024-10-29T02:58:00
+C00772,Aisha,Adeyemi,aisha.adeyemi176@example.org,Port Harcourt,Nigeria,Retail,2025-03-05T08:25:00,2025-04-11T08:25:00
+C00773,Amaka,Balogun,amaka.balogun795@example.com,Kano,Nigeria,Business,2025-10-15T02:24:00,2025-11-19T02:24:00
+C00774,Arjun,Al Mansoori,arjun.almansoori506@example.net,Abu Dhabi,United Arab Emirates,Retail,2025-01-25T06:50:00,2025-03-17T06:50:00
+C00775,Yemi,Adebayo,yemi.adebayo884@example.org,Enugu,Nigeria,Business,2025-09-27T09:58:00,2025-10-13T09:58:00
+C00776,Jose,Menon,jose.menon630@example.com,Abu Dhabi,United Arab Emirates,Retail,2026-03-23T21:36:00,2026-09-29T21:36:00
+C00777,Khalid,Santos,khalid.santos660@example.net,Dubai,United Arab Emirates,Retail,2025-02-16T22:49:00,2025-03-15T22:49:00
+C00778,Nia,Davis,nia.davis548@example.com,Chicago,United States,Business,2024-05-12T03:58:00,2024-10-03T03:58:00
+C00779,Aisha,Nwosu,aisha.nwosu159@example.org,Ibadan,Nigeria,Retail,2026-06-11T01:48:00,2026-06-20T01:48:00
+C00780,Noura,Nair,noura.nair476@example.com,Dubai,United Arab Emirates,Retail,2024-03-18T15:00:00,2024-08-01T15:00:00
+C00781,Hannah,Lopez,hannah.lopez367@example.org,Atlanta,United States,Loyalty,2026-04-29T21:13:00,2026-06-25T21:13:00
+C00782,Nia,Williams,nia.williams881@example.com,Dallas,United States,Retail,2025-05-25T15:40:00,2025-10-11T15:40:00
+C00783,Ava,Johnson,ava.johnson869@example.net,Houston,United States,Loyalty,2024-02-18T15:37:00,2024-05-22T15:37:00
+C00784,Rashid,Reyes,rashid.reyes289@example.org,Dubai,United Arab Emirates,Retail,2026-05-21T14:39:00,2026-08-02T14:39:00
+C00785,Amaka,Ibrahim,amaka.ibrahim491@example.net,Ibadan,Nigeria,Business,2024-11-28T08:49:00,2025-01-25T08:49:00
+C00786,Michael,Moore,michael.moore700@example.net,,United States,Loyalty,2024-10-02T18:21:00,2025-03-31T18:21:00
+C00787,Sophia,Miller,sophia.miller527@example.org,Dallas,United States,Business,2026-03-16T09:07:00,2026-07-23T09:07:00
+C00788,Tunde,Ogunleye,tunde.ogunleye2@example.net,Enugu,Nigeria,Loyalty,2024-12-13T20:58:00,2025-04-04T20:58:00
+C00789,Yemi,Balogun,yemi.balogun756@example.org,Enugu,Nigeria,Loyalty,2024-10-14T23:58:00,2024-12-04T23:58:00
+C00790,Khalid,Haddad,khalid.haddad25@example.org,Abu Dhabi,United Arab Emirates,Retail,2025-04-29T23:12:00,2025-05-08T23:12:00
+C00791,Sophia,Jackson,sophia.jackson807@example.com,Dallas,United States,Loyalty,2025-07-17T14:18:00,2025-09-16T14:18:00
+C00792,Amaka,Bello,amaka.bello150@example.net,Abuja,Nigeria,Retail,2025-10-11T06:23:00,2025-10-27T06:23:00
+C00793,Omar,Al Hashimi,omar.alhashimi638@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2026-05-06T06:19:00,2026-10-14T06:19:00
+C00794,Wei,Martin,wei.martin718@example.net,Montreal,Canada,Loyalty,2025-01-06T06:30:00,2025-02-09T06:30:00
+C00795,Sophia,Wilson,sophia.wilson874@example.org,New York,United States,Loyalty,2025-02-19T02:00:00,2025-03-28T02:00:00
+C00796,Obinna,Eze,obinna.eze534@example.net,Ibadan,Nigeria,Loyalty,2024-02-27T02:48:00,2024-06-13T02:48:00
+C00797,Jose,Farouk,jose.farouk80@example.org,Sharjah,United Arab Emirates,Retail,2024-01-10T14:17:00,2024-01-27T14:17:00
+C00798,Ngozi,Nwosu,ngozi.nwosu668@example.com,Kano,Nigeria,Retail,2025-04-13T07:53:00,2025-05-13T07:53:00
+C00799,Hannah,Moore,hannah.moore201@example.com,Chicago,United States,Loyalty,2024-03-08T23:24:00,2024-05-07T23:24:00
+C00800,Wei,Singh,wei.singh299@example.org,Vancouver,Canada,Retail,2025-04-09T16:30:00,2025-09-08T16:30:00
+C00801,Bola,Ogunleye,bola.ogunleye591@example.net,Port Harcourt,Nigeria,Retail,2024-04-23T16:15:00,2024-10-31T16:15:00
+C00802,Ifeoma,Okafor,ifeoma.okafor726@example.com,Abuja,Nigeria,Retail,2024-11-06T11:46:00,2025-04-19T11:46:00
+C00803,Aisha,Adebayo,aisha.adebayo632@example.net,Port Harcourt,Nigeria,Business,2024-12-12T02:38:00,2025-02-02T02:38:00
+C00804,Ethan,Gagnon,ethan.gagnon767@example.net,Montreal,Canada,Loyalty,2024-07-08T03:49:00,2024-12-05T03:49:00
+C00805,Ngozi,Ogunleye,ngozi.ogunleye998@example.net,Ibadan,Nigeria,Retail,2026-01-23T01:25:00,2026-02-04T01:25:00
+C00806,Mia,Tremblay,mia.tremblay99@example.net,Calgary,Canada,Business,2025-07-28T21:50:00,2025-09-21T21:50:00
+C00807,Jose,Al Hashimi,jose.alhashimi86@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-08-29T11:39:00,2024-10-03T11:39:00
+C00808,Musa,Okonkwo,musa.okonkwo146@example.com,Ibadan,Nigeria,Retail,2026-01-24T11:29:00,2026-05-18T11:29:00
+C00809,Ava,Garcia,ava.garcia62@example.org,Houston,United States,Retail,2024-09-25T08:07:00,2024-10-14T08:07:00
+C00810,Emeka,Abubakar,emeka.abubakar4@example.org,Kano,Nigeria,Retail,2025-12-24T17:49:00,2026-02-12T17:49:00
+C00811,Segun,Ibrahim,segun.ibrahim358@example.net,Port Harcourt,Nigeria,Retail,2024-10-27T06:16:00,2025-02-24T06:16:00
+C00812,Carlos,Lee,carlos.lee857@example.org,New York,United States,Retail,2025-08-09T01:13:00,2025-10-08T01:13:00
+C00813,Bola,Adebayo,bola.adebayo457@example.com,Port Harcourt,Nigeria,Retail,2024-11-24T18:19:00,2025-05-12T18:19:00
+C00814,Huda,Nair,huda.nair170@example.com,Abu Dhabi,United Arab Emirates,Retail,2025-01-22T12:12:00,2025-07-23T12:12:00
+C00815,Bola,Ogunleye,bola.ogunleye742@example.net,Kano,Nigeria,Loyalty,2025-05-28T19:23:00,2025-10-18T19:23:00
+C00816,Chidi,Okonkwo,chidi.okonkwo224@example.com,Abuja,Nigeria,Loyalty,2025-04-12T23:48:00,2025-09-11T23:48:00
+C00817,Priya,Reyes,priya.reyes891@example.net,Dubai,United Arab Emirates,Retail,2026-01-30T06:56:00,2026-07-08T06:56:00
+C00818,Tunde,Adeyemi,tunde.adeyemi827@example.org,Lagos,Nigeria,Business,2024-01-08T10:14:00,2024-02-02T10:14:00
+C00819,Aisha,Abubakar,aisha.abubakar490@example.org,Kano,Nigeria,Loyalty,2024-11-23T14:23:00,2025-05-27T14:23:00
+C00820,Ava,Lopez,ava.lopez711@example.net,Houston,United States,Business,2024-11-23T06:28:00,2025-01-09T06:28:00
+C00821,Kwame,Lopez,kwame.lopez437@example.net,Atlanta,United States,Loyalty,2024-09-18T13:57:00,2025-01-07T13:57:00
+C00822,Carlos,Moore,carlos.moore97@example.net,Dallas,United States,Loyalty,2025-07-25T03:46:00,2025-12-18T03:46:00
+C00823,Kemi,Okafor,kemi.okafor900@example.net,Ibadan,Nigeria,Loyalty,2024-09-23T11:46:00,2025-02-15T11:46:00
+C00824,Ngozi,Okonkwo,ngozi.okonkwo182@example.net,Lagos,Nigeria,Retail,2025-12-25T08:06:00,2026-01-09T08:06:00
+C00825,Michael,Moore,michael.moore111@example.com,Dallas,United States,Loyalty,2025-01-22T22:33:00,2025-06-04T22:33:00
+C00826,Saeed,Haddad,saeed.haddad922@example.net,Dubai,United Arab Emirates,Retail,2024-09-02T07:22:00,2025-02-21T07:22:00
+C00827,Kemi,Umeh,kemi.umeh558@example.org,Ibadan,Nigeria,Retail,2026-02-11T08:00:00,2026-03-07T08:00:00
+C00828,Michael,Williams,michael.williams186@example.com,Chicago,United States,Retail,2024-10-13T07:55:00,2025-04-19T07:55:00
+C00829,Amaka,Nwosu,amaka.nwosu601@example.org,Port Harcourt,Nigeria,Retail,2024-02-09T14:57:00,2024-06-13T14:57:00
+C00830,Sofia,Tremblay,sofia.tremblay295@example.org,Toronto,Canada,Retail,2024-07-18T05:53:00,2025-01-04T05:53:00
+C00831,David,Lee,david.lee801@example.net,Dallas,United States,Retail,2025-02-27T06:36:00,2025-09-14T06:36:00
+C00832,Obinna,Ogunleye,obinna.ogunleye716@example.org,Lagos,Nigeria,Retail,2026-05-12T00:40:00,2026-06-14T00:40:00
+C00833,Chioma,Okonkwo,chioma.okonkwo218@example.org,Kano,Nigeria,Retail,2024-05-12T10:46:00,2024-08-10T10:46:00
+C00834,Mia,Brown,mia.brown58@example.net,Calgary,Canada,Retail,2024-01-07T05:10:00,2024-03-23T05:10:00
+C00835,Michael,Davis,michael.davis212@example.net,Dallas,United States,Loyalty,2025-04-29T14:37:00,2025-10-31T14:37:00
+C00836,Hannah,Miller,hannah.miller703@example.net,New York,United States,Loyalty,2025-06-14T16:03:00,2025-11-01T16:03:00
+C00837,Michael,Jackson,michael.jackson794@example.org,Dallas,United States,Retail,2026-06-13T21:13:00,2026-08-27T21:13:00
+C00838,Arjun,Santos,arjun.santos49@example.org,Sharjah,United Arab Emirates,Business,2024-01-28T10:39:00,2024-03-26T10:39:00
+C00839,Olivia,Gagnon,olivia.gagnon278@example.org,Ottawa,Canada,Retail,2024-07-07T04:38:00,2025-01-21T04:38:00
+C00840,Aisha,Okafor,aisha.okafor759@example.net,Ibadan,Nigeria,Retail,2025-07-23T06:55:00,2025-12-03T06:55:00
+C00841,Yemi,Balogun,yemi.balogun122@example.org,Enugu,Nigeria,Loyalty,2026-02-24T10:28:00,2026-04-02T10:28:00
+C00842,Ngozi,Okafor,ngozi.okafor374@example.org,Port Harcourt,Nigeria,Retail,2025-11-15T11:14:00,2026-01-08T11:14:00
+C00843,Wei,Smith,wei.smith911@example.net,Toronto,Canada,Loyalty,2024-07-17T22:06:00,2024-12-29T22:06:00
+C00844,Ifeoma,Adebayo,ifeoma.adebayo802@example.com,Lagos,Nigeria,Retail,2025-06-26T02:11:00,2025-09-18T02:11:00
+C00845,Lucas,Brown,lucas.brown689@example.org,Vancouver,Canada,Retail,2024-12-02T05:29:00,2025-05-08T05:29:00
+C00846,Michael,Johnson,michael.johnson258@example.org,Houston,United States,Loyalty,2024-06-24T15:27:00,2024-09-11T15:27:00
+C00847,Aisha,Balogun,aisha.balogun770@example.org,Ibadan,Nigeria,Loyalty,2025-03-20T00:31:00,2025-05-26T00:31:00
+C00848,Aisha,Adebayo,aisha.adebayo547@example.org,Enugu,Nigeria,Retail,2025-08-26T15:35:00,2025-12-21T15:35:00
+C00849,Segun,Eze,segun.eze247@example.org,Port Harcourt,Nigeria,Business,2025-04-19T15:05:00,2025-05-29T15:05:00
+C00850,Noura,Haddad,noura.haddad705@example.net,Sharjah,United Arab Emirates,Retail,2026-02-13T06:59:00,2026-06-23T06:59:00
+C00851,Mia,Brown,mia.brown826@example.org,Toronto,Canada,Retail,2026-04-14T14:43:00,2026-05-04T14:43:00
+C00852,Noah,Wong,noah.wong818@example.org,Toronto,Canada,Retail,2024-04-28T02:25:00,2024-05-23T02:25:00
+C00853,Fatima,Abubakar,fatima.abubakar51@example.org,Ibadan,Nigeria,Loyalty,2025-10-30T07:41:00,2026-04-04T07:41:00
+C00854,Chidi,Umeh,chidi.umeh228@example.net,Ibadan,Nigeria,Retail,2024-01-04T00:59:00,2024-04-23T00:59:00
+C00855,Huda,Khan,huda.khan419@example.net,Sharjah,United Arab Emirates,Retail,2024-11-05T23:17:00,2024-12-03T23:17:00
+C00856,Hannah,Miller,hannah.miller111@example.net,Atlanta,United States,Retail,2025-06-05T03:41:00,2025-06-17T03:41:00
+C00857,Obinna,Abubakar,obinna.abubakar84@example.com,Ibadan,Nigeria,Retail,2025-04-05T03:27:00,2025-09-01T03:27:00
+C00858,Lucas,Smith,lucas.smith546@example.net,Vancouver,Canada,Loyalty,2026-05-17T05:31:00,2026-09-09T05:31:00
+C00859,Jose,Al Mansoori,jose.almansoori605@example.org,Dubai,United Arab Emirates,Loyalty,2025-03-25T16:45:00,2025-09-28T16:45:00
+C00860,Maria,Khan,maria.khan485@example.com,Sharjah,United Arab Emirates,Loyalty,2026-03-16T03:49:00,2026-05-10T03:49:00
+C00861,Kwame,Garcia,kwame.garcia236@example.org,New York,United States,Loyalty,2024-07-26T06:16:00,2024-10-03T06:16:00
+C00862,Saeed,Farouk,saeed.farouk586@example.net,Abu Dhabi,United Arab Emirates,Retail,2025-03-02T07:56:00,2025-04-03T07:56:00
+C00863,Priya,Al Mansoori,priya.almansoori714@example.org,Dubai,United Arab Emirates,Retail,2025-06-15T12:50:00,2025-12-29T12:50:00
+C00864,Obinna,Adebayo,obinna.adebayo605@example.com,Enugu,Nigeria,Business,2025-03-19T12:47:00,2025-09-13T12:47:00
+C00865,Chidi,Adebayo,chidi.adebayo698@example.com,Abuja,Nigeria,Retail,2026-06-03T08:13:00,2026-06-05T08:13:00
+C00866,Ifeoma,Adebayo,ifeoma.adebayo888@example.com,Enugu,Nigeria,Retail,2025-06-22T08:35:00,2025-12-29T08:35:00
+C00867,James,Wilson,james.wilson584@example.com,Dallas,United States,Loyalty,2024-12-20T18:46:00,2025-01-15T18:46:00
+C00868,Fatima,Bello,fatima.bello603@example.com,Kano,Nigeria,Retail,2026-05-17T00:41:00,2026-06-29T00:41:00
+C00869,Maria,Farouk,maria.farouk628@example.net,Sharjah,United Arab Emirates,Business,2025-05-29T08:32:00,2025-05-30T08:32:00
+C00870,Kwame,Miller,kwame.miller265@example.com,Atlanta,United States,Retail,2025-08-23T11:10:00,2025-09-13T11:10:00
+C00871,Mia,Martin,mia.martin764@example.org,Calgary,Canada,Retail,2024-10-28T15:45:00,2025-04-29T15:45:00
+C00872,Grace,Davis,grace.davis453@example.com,Chicago,United States,Retail,2024-02-13T06:59:00,2024-08-15T06:59:00
+C00873,David,Miller,david.miller882@example.com,Dallas,United States,Retail,2024-08-21T04:06:00,2024-11-10T04:06:00
+C00874,Priya,Khan,priya.khan531@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2025-03-06T00:56:00,2025-07-23T00:56:00
+C00875,Tyler,Williams,tyler.williams346@example.org,Atlanta,United States,Loyalty,2024-12-02T08:02:00,2025-01-26T08:02:00
+C00876,Ngozi,Umeh,ngozi.umeh960@example.com,Enugu,Nigeria,Retail,2025-10-29T19:46:00,2026-03-29T19:46:00
+C00877,Omar,Khan,omar.khan450@example.net,Sharjah,United Arab Emirates,Loyalty,2025-10-07T18:26:00,2026-02-11T18:26:00
+C00878,Segun,Okafor,segun.okafor569@example.org,Enugu,Nigeria,Loyalty,2024-12-17T04:27:00,2025-01-21T04:27:00
+C00879,Omar,Haddad,omar.haddad685@example.net,Dubai,United Arab Emirates,Business,2024-01-31T00:19:00,2024-03-04T00:19:00
+C00880,Aisha,Ibrahim,aisha.ibrahim712@example.com,Enugu,Nigeria,Retail,2024-07-17T23:04:00,2025-01-05T23:04:00
+C00881,Chidi,Bello,chidi.bello938@example.org,Lagos,Nigeria,Loyalty,2024-04-22T18:18:00,2024-05-30T18:18:00
+C00882,Saeed,Farouk,saeed.farouk286@example.org,Abu Dhabi,United Arab Emirates,Retail,2024-07-02T15:05:00,2024-07-23T15:05:00
+C00883,Tunde,Bello,tunde.bello874@example.net,Ibadan,Nigeria,Business,2024-01-15T08:58:00,2024-05-08T08:58:00
+C00884,Adaeze,Wong,adaeze.wong766@example.org,Toronto,Canada,Loyalty,2024-09-17T18:54:00,2024-11-04T18:54:00
+C00885,Noah,Tremblay,noah.tremblay789@example.net,Ottawa,Canada,Retail,2024-01-06T07:23:00,2024-01-24T07:23:00
+C00886,James,Johnson,james.johnson952@example.com,Dallas,United States,Loyalty,2025-09-13T14:17:00,2025-12-06T14:17:00
+C00887,Mariam,Haddad,mariam.haddad909@example.net,Abu Dhabi,United Arab Emirates,Loyalty,2025-07-14T15:46:00,2025-10-16T15:46:00
+C00888,Sofia,Smith,sofia.smith813@example.org,Ottawa,Canada,Retail,2025-06-01T03:44:00,2025-08-15T03:44:00
+C00889,Sophia,Johnson,sophia.johnson685@example.net,Chicago,United States,Retail,2025-10-31T20:22:00,2025-12-23T20:22:00
+C00890,Musa,Ogunleye,musa.ogunleye449@example.net,Abuja,Nigeria,Retail,2025-06-07T14:37:00,2025-06-28T14:37:00
+C00891,Zainab,Umeh,zainab.umeh304@example.org,Kano,Nigeria,Business,2025-06-24T11:22:00,2025-10-06T11:22:00
+C00892,Huda,Nair,huda.nair306@example.org,Dubai,United Arab Emirates,Loyalty,2024-01-18T13:41:00,2024-05-14T13:41:00
+C00893,Liam,Singh,liam.singh572@example.com,Montreal,Canada,Retail,2025-09-16T21:32:00,2026-02-16T21:32:00
+C00894,Michael,Garcia,michael.garcia577@example.org,Houston,United States,Loyalty,2024-01-07T04:01:00,2024-03-20T04:01:00
+C00895,James,Lee,james.lee312@example.org,Houston,United States,Loyalty,2025-09-18T23:38:00,2025-10-11T23:38:00
+C00896,Carlos,Wilson,carlos.wilson63@example.com,Dallas,United States,Loyalty,2024-01-17T22:32:00,2024-03-31T22:32:00
+C00897,Michael,Garcia,michael.garcia61@example.net,Chicago,United States,Business,2024-12-05T10:49:00,2025-05-11T10:49:00
+C00898,Obinna,Umeh,obinna.umeh591@example.org,Lagos,Nigeria,Loyalty,2026-01-13T13:13:00,2026-01-15T13:13:00
+C00899,Isabella,Miller,isabella.miller424@example.org,Chicago,United States,Retail,2025-04-05T11:47:00,2025-05-11T11:47:00
+C00900,Obinna,Abubakar,obinna.abubakar246@example.com,Enugu,Nigeria,Loyalty,2024-01-27T17:24:00,2024-02-25T17:24:00
+C00901,Fatima,Okafor,fatima.okafor206@example.org,Enugu,Nigeria,Loyalty,2024-05-16T00:30:00,2024-07-12T00:30:00
+C00902,Arjun,Farouk,arjun.farouk551@example.net,Abu Dhabi,United Arab Emirates,Retail,2026-04-05T21:53:00,2026-08-19T21:53:00
+C00903,Obinna,Balogun,obinna.balogun157@example.com,Port Harcourt,Nigeria,Business,2024-08-21T11:22:00,2024-12-28T11:22:00
+C00904,Chioma,Adeyemi,chioma.adeyemi360@example.net,Abuja,Nigeria,Retail,2024-05-16T17:17:00,2024-07-24T17:17:00
+C00905,Aisha,Abubakar,aisha.abubakar40@example.net,Lagos,Nigeria,Loyalty,2024-09-14T13:03:00,2025-01-25T13:03:00
+C00906,Lucas,Martin,lucas.martin317@example.org,Calgary,Canada,Retail,2024-09-08T10:14:00,2025-01-11T10:14:00
+C00907,Obinna,Ogunleye,obinna.ogunleye966@example.net,Kano,Nigeria,Retail,2024-05-26T00:58:00,2024-08-08T00:58:00
+C00908,Hannah,Miller,hannah.miller480@example.com,Chicago,United States,Business,2024-07-15T22:11:00,2025-01-25T22:11:00
+C00909,Segun,Ibrahim,segun.ibrahim29@example.com,Ibadan,Nigeria,Loyalty,2026-06-11T01:44:00,2026-06-23T01:44:00
+C00910,Huda,Al Hashimi,huda.alhashimi176@example.net,Dubai,United Arab Emirates,Retail,2025-12-18T05:36:00,2026-06-26T05:36:00
+C00911,Musa,Eze,musa.eze314@example.org,Ibadan,Nigeria,Loyalty,2025-07-11T11:56:00,2025-12-17T11:56:00
+C00912,Jose,Khan,jose.khan473@example.com,Sharjah,United Arab Emirates,Retail,2024-09-13T06:32:00,2025-01-16T06:32:00
+C00913,Chidi,Okafor,chidi.okafor417@example.org,Ibadan,Nigeria,Loyalty,2024-03-18T19:42:00,2024-10-04T19:42:00
+C00914,Mia,Campbell,mia.campbell665@example.org,Toronto,Canada,Business,2025-05-19T19:24:00,2025-07-26T19:24:00
+C00915,Lucas,Chen,lucas.chen734@example.com,Toronto,Canada,Loyalty,2025-06-30T19:22:00,2025-12-27T19:22:00
+C00916,Isabella,Wilson,isabella.wilson22@example.com,Houston,United States,Retail,2024-07-31T16:39:00,2024-12-02T16:39:00
+C00917,Ava,Johnson,ava.johnson913@example.com,Houston,United States,Retail,2025-07-08T20:13:00,2025-08-05T20:13:00
+C00918,Bola,Adeyemi,bola.adeyemi355@example.net,Enugu,Nigeria,Retail,2025-10-11T22:42:00,2026-04-14T22:42:00
+C00919,Noura,Farouk,noura.farouk479@example.org,Sharjah,United Arab Emirates,Loyalty,2026-02-22T00:40:00,2026-04-29T00:40:00
+C00920,Rashid,Farouk,rashid.farouk480@example.net,Dubai,United Arab Emirates,Retail,2025-10-21T19:34:00,2026-01-07T19:34:00
+C00921,Maria,Farouk,maria.farouk650@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-07-13T05:25:00,2024-09-10T05:25:00
+C00922,Tunde,Adeyemi,tunde.adeyemi222@example.net,Lagos,Nigeria,Business,2026-03-21T18:58:00,2026-04-27T18:58:00
+C00923,Khalid,Khan,khalid.khan831@example.com,Abu Dhabi,United Arab Emirates,Retail,2026-04-27T00:18:00,2026-11-04T00:18:00
+C00924,Huda,Nair,huda.nair727@example.com,Sharjah,United Arab Emirates,Retail,2025-06-23T12:52:00,2025-11-28T12:52:00
+C00925,Sophia,Lee,sophia.lee761@example.net,Atlanta,United States,Retail,2025-01-10T04:33:00,2025-06-03T04:33:00
+C00926,Zainab,Okonkwo,zainab.okonkwo42@example.org,Ibadan,Nigeria,Loyalty,2024-06-02T16:22:00,2024-08-09T16:22:00
+C00927,Priya,Reyes,priya.reyes816@example.org,Abu Dhabi,United Arab Emirates,Retail,2026-03-15T22:12:00,2026-09-01T22:12:00
+C00928,Omar,Al Mansoori,omar.almansoori544@example.net,Abu Dhabi,United Arab Emirates,Retail,2024-03-24T10:07:00,2024-06-15T10:07:00
+C00929,Zainab,Ogunleye,zainab.ogunleye472@example.org,Abuja,Nigeria,Retail,2024-03-25T09:16:00,2024-07-31T09:16:00
+C00930,Jose,Menon,jose.menon223@example.org,Dubai,United Arab Emirates,Retail,2024-11-18T13:35:00,2025-05-21T13:35:00
+C00931,Fatima,Okafor,fatima.okafor345@example.net,Abuja,Nigeria,Business,2024-09-20T22:28:00,2024-10-17T22:28:00
+C00932,Khalid,Reyes,khalid.reyes579@example.org,Dubai,United Arab Emirates,Retail,2026-05-18T14:13:00,2026-10-20T14:13:00
+C00933,Ifeoma,Eze,ifeoma.eze91@example.net,Kano,Nigeria,Retail,2024-11-15T03:06:00,2024-11-22T03:06:00
+C00934,Yemi,Eze,yemi.eze988@example.org,Ibadan,Nigeria,Retail,2026-03-16T19:35:00,2026-08-20T19:35:00
+C00935,Nia,Johnson,nia.johnson705@example.org,New York,United States,Loyalty,2024-06-25T21:27:00,2024-07-28T21:27:00
+C00936,Ngozi,Bello,ngozi.bello1@example.org,Ibadan,Nigeria,Retail,2025-03-02T13:43:00,2025-07-09T13:43:00
+C00937,Huda,Haddad,huda.haddad683@example.org,Abu Dhabi,United Arab Emirates,Retail,2024-10-09T20:13:00,2025-01-13T20:13:00
+C00938,Layla,Santos,layla.santos376@example.org,Dubai,United Arab Emirates,Loyalty,2024-07-13T00:47:00,2024-11-21T00:47:00
+C00939,Chioma,Bello,chioma.bello759@example.org,Port Harcourt,Nigeria,Loyalty,2025-08-04T21:57:00,2026-01-22T21:57:00
+C00940,Saeed,Al Mansoori,saeed.almansoori348@example.com,Dubai,United Arab Emirates,Loyalty,2026-03-11T13:26:00,2026-04-06T13:26:00
+C00941,Segun,Nwosu,segun.nwosu879@example.org,Port Harcourt,Nigeria,Loyalty,2024-09-19T23:17:00,2025-01-09T23:17:00
+C00942,Michael,Williams,michael.williams523@example.net,Dallas,United States,Business,2024-06-05T15:53:00,2024-12-04T15:53:00
+C00943,Bola,Eze,bola.eze710@example.org,Kano,Nigeria,Retail,2024-05-20T22:44:00,2024-12-05T22:44:00
+C00944,Noura,Al Hashimi,noura.alhashimi682@example.com,Sharjah,United Arab Emirates,Retail,2025-05-25T19:46:00,2025-07-31T19:46:00
+C00945,Sophia,Johnson,sophia.johnson584@example.com,New York,United States,Loyalty,2025-01-10T08:32:00,2025-06-16T08:32:00
+C00946,Amaka,Nwosu,amaka.nwosu581@example.org,Abuja,Nigeria,Loyalty,2026-01-22T11:18:00,2026-04-20T11:18:00
+C00947,Emeka,Eze,emeka.eze138@example.org,Lagos,Nigeria,Retail,2025-05-02T02:58:00,2025-05-15T02:58:00
+C00948,Jose,Nair,jose.nair910@example.com,Abu Dhabi,United Arab Emirates,Retail,2025-09-24T10:15:00,2026-01-16T10:15:00
+C00949,Obinna,Nwosu,obinna.nwosu52@example.net,Kano,Nigeria,Retail,2025-08-08T07:48:00,2026-01-06T07:48:00
+C00950,David,Garcia,david.garcia789@example.com,Houston,United States,Loyalty,2024-02-13T18:24:00,2024-05-25T18:24:00
+C00951,Mia,Gagnon,mia.gagnon448@example.com,Vancouver,Canada,Loyalty,2025-05-19T21:01:00,2025-06-28T21:01:00
+C00952,Chioma,Abubakar,chioma.abubakar999@example.net,Port Harcourt,Nigeria,Retail,2025-01-26T05:02:00,2025-01-26T05:02:00
+C00953,Maria,Al Hashimi,maria.alhashimi499@example.net,Abu Dhabi,United Arab Emirates,Loyalty,2025-01-19T12:47:00,2025-07-28T12:47:00
+C00954,Omar,Farouk,omar.farouk769@example.net,Dubai,United Arab Emirates,Business,2025-10-15T12:19:00,2025-10-22T12:19:00
+C00955,Chidi,Bello,chidi.bello763@example.org,Abuja,Nigeria,Retail,2025-12-06T01:01:00,2026-05-20T01:01:00
+C00956,Bola,Eze,bola.eze750@example.org,Enugu,Nigeria,Loyalty,2024-04-06T07:24:00,2024-07-24T07:24:00
+C00957,Bola,Bello,bola.bello672@example.net,Kano,Nigeria,Retail,2024-10-27T14:28:00,2024-12-25T14:28:00
+C00958,Chidi,Ibrahim,chidi.ibrahim560@example.com,Ibadan,Nigeria,Loyalty,2024-10-28T14:15:00,2025-03-19T14:15:00
+C00959,Ifeoma,Adebayo,ifeoma.adebayo138@example.net,Kano,Nigeria,Retail,2026-03-20T04:48:00,2026-06-15T04:48:00
+C00960,Ifeoma,Adeyemi,ifeoma.adeyemi436@example.net,Abuja,Nigeria,Loyalty,2024-06-04T11:58:00,2024-09-07T11:58:00
+C00961,Nia,Lopez,nia.lopez10@example.com,Houston,United States,Loyalty,2025-03-25T10:18:00,2025-06-19T10:18:00
+C00962,Obinna,Umeh,obinna.umeh627@example.com,Abuja,Nigeria,Business,2026-05-05T16:03:00,2026-10-07T16:03:00
+C00963,Bola,Ogunleye,bola.ogunleye351@example.com,Enugu,Nigeria,Retail,2025-02-01T08:18:00,2025-06-14T08:18:00
+C00964,Nia,Garcia,nia.garcia67@example.com,Houston,United States,Loyalty,2025-05-30T08:05:00,2025-12-13T08:05:00
+C00965,Chidi,Abubakar,chidi.abubakar250@example.net,Port Harcourt,Nigeria,Loyalty,2024-04-05T09:10:00,2024-08-29T09:10:00
+C00966,Rashid,Khan,rashid.khan644@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2026-02-22T00:53:00,2026-07-04T00:53:00
+C00967,Chidi,Ogunleye,chidi.ogunleye795@example.net,Enugu,Nigeria,Loyalty,2026-04-14T13:28:00,2026-08-10T13:28:00
+C00968,Olivia,Martin,olivia.martin226@example.net,Montreal,Canada,Retail,2025-11-16T18:23:00,2026-02-24T18:23:00
+C00969,Ngozi,Nwosu,ngozi.nwosu240@example.com,Ibadan,Nigeria,Loyalty,2025-11-11T06:09:00,2025-11-22T06:09:00
+C00970,Ethan,Wong,ethan.wong618@example.com,Vancouver,Canada,Loyalty,2025-08-08T10:52:00,2025-11-12T10:52:00
+C00971,Chidi,Eze,chidi.eze21@example.org,Ibadan,Nigeria,Retail,2025-04-08T16:23:00,2025-04-16T16:23:00
+C00972,James,Williams,james.williams962@example.com,Chicago,United States,Loyalty,2026-01-12T11:19:00,2026-06-03T11:19:00
+C00973,Chloe,Smith,chloe.smith944@example.org,Calgary,Canada,Loyalty,2025-03-01T22:16:00,2025-03-29T22:16:00
+C00974,Zainab,Balogun,zainab.balogun112@example.org,Ibadan,Nigeria,Retail,2024-04-10T14:54:00,2024-08-17T14:54:00
+C00975,Adaeze,Chen,adaeze.chen49@example.net,Montreal,Canada,Business,2025-11-08T23:49:00,2026-03-23T23:49:00
+C00976,Amaka,Ibrahim,amaka.ibrahim504@example.net,Lagos,Nigeria,Retail,2024-07-19T02:15:00,2024-08-11T02:15:00
+C00977,Chidi,Ibrahim,chidi.ibrahim205@example.org,Port Harcourt,Nigeria,Loyalty,2024-04-27T03:17:00,2024-06-05T03:17:00
+C00978,Bola,Bello,bola.bello762@example.net,Kano,Nigeria,Business,2025-08-14T15:52:00,2026-02-23T15:52:00
+C00979,Nia,Moore,nia.moore645@example.org,Chicago,United States,Retail,2025-11-24T07:02:00,2026-05-03T07:02:00
+C00980,James,Davis,james.davis465@example.net,Houston,United States,Business,2025-07-05T14:09:00,2025-10-09T14:09:00
+C00981,Grace,Davis,grace.davis342@example.net,New York,United States,Loyalty,2025-04-09T23:56:00,2025-08-30T23:56:00
+C00982,James,Lopez,james.lopez928@example.org,New York,United States,Retail,2024-10-26T13:26:00,2025-01-15T13:26:00
+C00983,Jose,Reyes,jose.reyes341@example.com,Dubai,United Arab Emirates,Retail,2024-08-17T04:15:00,2025-01-15T04:15:00
+C00984,Tyler,Lee,tyler.lee749@example.net,New York,United States,Loyalty,2026-01-19T06:11:00,2026-03-02T06:11:00
+C00985,Sofia,Tremblay,sofia.tremblay908@example.org,Calgary,Canada,Loyalty,2024-10-09T18:09:00,2024-11-22T18:09:00
+C00986,Tunde,Eze,tunde.eze859@example.com,Lagos,Nigeria,Loyalty,2024-06-28T06:51:00,2024-09-24T06:51:00
+C00987,Hannah,Moore,hannah.moore234@example.net,Houston,United States,Loyalty,2024-10-13T20:24:00,2024-11-06T20:24:00
+C00988,Emeka,Okafor,emeka.okafor506@example.org,Abuja,Nigeria,Retail,2025-10-26T15:30:00,2026-01-18T15:30:00
+C00989,Emeka,Umeh,emeka.umeh191@example.net,Lagos,Nigeria,Retail,2025-10-02T02:02:00,2026-02-11T02:02:00
+C00990,Ethan,Brown,ethan.brown880@example.com,Calgary,Canada,Loyalty,2025-11-06T01:28:00,2026-01-23T01:28:00
+C00991,Layla,Santos,layla.santos465@example.com,Sharjah,United Arab Emirates,Loyalty,2026-02-05T17:09:00,2026-05-05T17:09:00
+C00992,Tunde,Ogunleye,tunde.ogunleye6@example.org,Port Harcourt,Nigeria,Loyalty,2026-02-26T12:22:00,2026-05-30T12:22:00
+C00993,David,Miller,david.miller256@example.org,Chicago,United States,Loyalty,2026-01-14T18:05:00,2026-05-16T18:05:00
+C00994,Ngozi,Umeh,ngozi.umeh475@example.com,Ibadan,Nigeria,Retail,2025-11-23T03:26:00,2026-03-18T03:26:00
+C00995,Emeka,Umeh,emeka.umeh830@example.net,Kano,Nigeria,Loyalty,2025-09-20T10:54:00,2025-11-02T10:54:00
+C00996,Nia,Miller,nia.miller111@example.com,Houston,United States,Retail,2024-05-15T03:00:00,2024-08-03T03:00:00
+C00997,Musa,Abubakar,musa.abubakar733@example.net,Enugu,Nigeria,Loyalty,2025-01-24T00:52:00,2025-08-03T00:52:00
+C00998,Emeka,Eze,emeka.eze222@example.net,Kano,Nigeria,Loyalty,2026-01-30T19:32:00,2026-03-03T19:32:00
+C00999,Lucas,Martin,lucas.martin42@example.net,Vancouver,Canada,Retail,2026-02-07T04:19:00,2026-06-24T04:19:00
+C01000,Ngozi,Abubakar,ngozi.abubakar474@example.org,Port Harcourt,Nigeria,Retail,2024-06-19T08:52:00,2024-07-30T08:52:00
+C01001,Chidi,Adebayo,chidi.adebayo930@example.com,Lagos,Nigeria,Retail,2025-05-28T12:12:00,2025-11-07T12:12:00
+C01002,Tunde,Eze,tunde.eze592@example.com,Port Harcourt,Nigeria,Loyalty,2026-01-17T12:13:00,2026-04-09T12:13:00
+C01003,Noura,Al Mansoori,noura.almansoori861@example.org,Abu Dhabi,United Arab Emirates,Business,2024-10-07T23:48:00,2025-03-18T23:48:00
+C01004,Grace,Jackson,grace.jackson979@example.net,Chicago,United States,Loyalty,2026-06-10T02:38:00,2026-10-14T02:38:00
+C01005,Bola,Eze,bola.eze563@example.org,Kano,Nigeria,Loyalty,2025-03-11T17:18:00,2025-03-22T17:18:00
+C01006,Lucas,Singh,lucas.singh786@example.org,Ottawa,Canada,Business,2024-09-20T05:32:00,2025-01-15T05:32:00
+C01007,Nia,Davis,nia.davis441@example.org,Chicago,United States,Retail,2025-06-09T11:48:00,2025-09-27T11:48:00
+C01008,Arjun,Al Hashimi,arjun.alhashimi568@example.org,Abu Dhabi,United Arab Emirates,Retail,2025-12-10T01:54:00,2025-12-24T01:54:00
+C01009,Arjun,Al Hashimi,arjun.alhashimi236@example.net,Dubai,United Arab Emirates,Retail,2024-04-22T21:07:00,2024-09-15T21:07:00
+C01010,Aisha,Umeh,aisha.umeh263@example.net,Ibadan,Nigeria,Business,2025-02-12T20:23:00,2025-07-10T20:23:00
+C01011,James,Wilson,james.wilson774@example.org,Atlanta,United States,Retail,2024-12-10T15:59:00,2024-12-16T15:59:00
+C01012,Musa,Eze,musa.eze161@example.net,Abuja,Nigeria,Retail,2024-09-14T16:11:00,2025-02-14T16:11:00
+C01013,Hannah,Jackson,hannah.jackson688@example.org,Houston,United States,Retail,2025-03-11T23:28:00,2025-06-30T23:28:00
+C01014,Emma,Wong,emma.wong903@example.net,Calgary,Canada,Retail,2024-04-03T03:49:00,2024-07-16T03:49:00
+C01015,Mariam,Haddad,mariam.haddad530@example.net,Abu Dhabi,United Arab Emirates,Retail,2025-09-03T12:01:00,2026-01-28T12:01:00
+C01016,Kemi,Ogunleye,kemi.ogunleye868@example.net,Enugu,Nigeria,Retail,2024-08-18T08:02:00,2025-01-07T08:02:00
+C01017,Bola,Balogun,bola.balogun382@example.com,Lagos,Nigeria,Loyalty,2025-12-19T01:02:00,2025-12-30T01:02:00
+C01018,Emeka,Ibrahim,emeka.ibrahim758@example.com,Kano,Nigeria,Business,2026-05-19T00:20:00,2026-08-26T00:20:00
+C01019,Chidi,Ibrahim,chidi.ibrahim91@example.net,Port Harcourt,Nigeria,Retail,2025-01-24T01:09:00,2025-08-12T01:09:00
+C01020,Segun,Eze,segun.eze814@example.org,Port Harcourt,Nigeria,Retail,2024-02-25T13:01:00,2024-08-19T13:01:00
+C01021,Tunde,Adeyemi,tunde.adeyemi156@example.com,Kano,Nigeria,Retail,2024-08-18T22:26:00,2024-12-19T22:26:00
+C01022,Rashid,Rahman,rashid.rahman754@example.com,Dubai,United Arab Emirates,Business,2025-07-16T03:54:00,2025-10-26T03:54:00
+C01023,Michael,Lopez,michael.lopez213@example.org,Houston,United States,Retail,2024-01-14T07:12:00,2024-04-23T07:12:00
+C01024,James,Lopez,james.lopez876@example.com,Dallas,United States,Retail,2026-04-18T21:41:00,2026-10-01T21:41:00
+C01025,Nia,Garcia,nia.garcia738@example.net,Chicago,United States,Loyalty,2024-02-20T06:28:00,2024-04-26T06:28:00
+C01026,Bola,Okafor,bola.okafor813@example.org,Port Harcourt,Nigeria,Loyalty,2024-05-09T16:26:00,2024-07-21T16:26:00
+C01027,Layla,Santos,layla.santos215@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2026-04-11T02:02:00,2026-08-14T02:02:00
+C01028,Hannah,Davis,hannah.davis373@example.net,Atlanta,United States,Loyalty,2024-10-07T15:20:00,2024-12-04T15:20:00
+C01029,Obinna,Okonkwo,obinna.okonkwo787@example.net,Abuja,Nigeria,Retail,2026-04-22T15:04:00,2026-05-03T15:04:00
+C01030,Layla,Haddad,layla.haddad760@example.org,Abu Dhabi,United Arab Emirates,Retail,2026-01-19T15:07:00,2026-06-19T15:07:00
+C01031,Omar,Menon,omar.menon703@example.net,Dubai,United Arab Emirates,Retail,2024-08-06T19:21:00,2025-01-27T19:21:00
+C01032,Zainab,Abubakar,zainab.abubakar238@example.org,Lagos,Nigeria,Retail,2024-07-28T12:08:00,2025-01-27T12:08:00
+C01033,Tunde,Umeh,tunde.umeh193@example.com,Port Harcourt,Nigeria,Loyalty,2025-06-21T06:05:00,2025-11-27T06:05:00
+C01034,Huda,Menon,huda.menon798@example.net,Sharjah,United Arab Emirates,Loyalty,2024-01-12T15:59:00,2024-02-18T15:59:00
+C01035,Layla,Al Hashimi,layla.alhashimi198@example.com,,United Arab Emirates,Business,2026-01-13T10:28:00,2026-05-18T10:28:00
+C01036,Aisha,Ogunleye,aisha.ogunleye332@example.org,Ibadan,Nigeria,Retail,2025-03-26T17:09:00,2025-04-02T17:09:00
+C01037,Arjun,Rahman,arjun.rahman788@example.net,Sharjah,United Arab Emirates,Retail,2026-03-16T13:20:00,2026-05-18T13:20:00
+C01038,David,Garcia,david.garcia799@example.net,New York,United States,Retail,2024-07-21T07:04:00,2024-09-22T07:04:00
+C01039,Amaka,Ogunleye,amaka.ogunleye33@example.net,Port Harcourt,Nigeria,Retail,2026-05-13T21:06:00,2026-11-11T21:06:00
+C01040,Ngozi,Bello,ngozi.bello45@example.net,Abuja,Nigeria,Retail,2025-08-10T01:22:00,2025-11-30T01:22:00
+C01041,Omar,Santos,omar.santos25@example.org,Dubai,United Arab Emirates,Loyalty,2025-06-22T16:57:00,2025-08-23T16:57:00
+C01042,Chioma,Ogunleye,chioma.ogunleye414@example.net,Kano,Nigeria,Retail,2025-02-05T23:35:00,2025-02-06T23:35:00
+C01043,Musa,Ogunleye,musa.ogunleye690@example.net,Enugu,Nigeria,Business,2025-01-18T08:48:00,2025-02-17T08:48:00
+C01044,Noah,Smith,noah.smith151@example.org,Vancouver,Canada,Loyalty,2025-08-16T18:44:00,2025-09-10T18:44:00
+C01045,Priya,Reyes,priya.reyes218@example.com,Abu Dhabi,United Arab Emirates,Retail,2025-01-18T11:40:00,2025-01-23T11:40:00
+C01046,Tyler,Davis,tyler.davis280@example.net,Chicago,United States,Retail,2026-03-21T04:14:00,2026-08-25T04:14:00
+C01047,Segun,Umeh,segun.umeh732@example.net,Ibadan,Nigeria,Business,2024-11-09T05:04:00,2025-03-29T05:04:00
+C01048,Saeed,Santos,saeed.santos267@example.org,Sharjah,United Arab Emirates,Loyalty,2026-04-29T21:20:00,2026-05-18T21:20:00
+C01049,Chidi,Balogun,chidi.balogun664@example.com,Enugu,Nigeria,Business,2025-04-16T14:37:00,2025-06-09T14:37:00
+C01050,Emma,Chen,emma.chen766@example.com,Vancouver,Canada,Retail,2024-06-06T11:17:00,2024-07-17T11:17:00
+C01051,Adaeze,Martin,adaeze.martin352@example.com,Ottawa,Canada,Retail,2024-07-15T04:48:00,2024-08-26T04:48:00
+C01052,Tunde,Adeyemi,tunde.adeyemi624@example.org,Kano,Nigeria,Retail,2025-09-30T06:40:00,2025-12-14T06:40:00
+C01053,Amaka,Okafor,amaka.okafor658@example.net,Abuja,Nigeria,Loyalty,2025-01-19T14:31:00,2025-02-04T14:31:00
+C01054,Khalid,Al Mansoori,khalid.almansoori791@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2024-03-19T05:20:00,2024-03-21T05:20:00
+C01055,Ngozi,Eze,ngozi.eze895@example.net,Abuja,Nigeria,Retail,2024-03-20T05:29:00,2024-04-13T05:29:00
+C01056,Sophia,Garcia,sophia.garcia934@example.com,Atlanta,United States,Retail,2026-04-21T08:32:00,2026-06-07T08:32:00
+C01057,Noah,Roy,noah.roy483@example.net,Vancouver,Canada,Retail,2024-02-24T15:24:00,2024-05-28T15:24:00
+C01058,Fatima,Umeh,fatima.umeh201@example.net,Lagos,Nigeria,Retail,2024-06-28T08:05:00,2024-11-03T08:05:00
+C01059,Noah,Tremblay,noah.tremblay674@example.org,Ottawa,Canada,Loyalty,2026-01-20T06:28:00,2026-02-13T06:28:00
+C01060,Ngozi,Bello,ngozi.bello916@example.net,Enugu,Nigeria,Loyalty,2026-02-12T16:03:00,2026-07-12T16:03:00
+C01061,Chloe,Singh,chloe.singh816@example.net,Montreal,Canada,Retail,2024-05-29T23:23:00,2024-10-01T23:23:00
+C01062,Nia,Johnson,nia.johnson810@example.org,New York,United States,Loyalty,2025-01-20T13:56:00,2025-04-12T13:56:00
+C01063,Chidi,Adebayo,chidi.adebayo726@example.net,Kano,Nigeria,Loyalty,2025-10-25T17:04:00,2026-02-15T17:04:00
+C01064,Adaeze,Chen,adaeze.chen770@example.org,Toronto,Canada,Business,2024-05-05T12:32:00,2024-10-24T12:32:00
+C01065,Saeed,Al Mansoori,saeed.almansoori567@example.net,Abu Dhabi,United Arab Emirates,Business,2026-02-20T16:23:00,2026-03-28T16:23:00
+C01066,Yemi,Okafor,yemi.okafor752@example.com,Lagos,Nigeria,Loyalty,2025-03-07T10:07:00,2025-09-10T10:07:00
+C01067,Emeka,Ibrahim,emeka.ibrahim298@example.net,Abuja,Nigeria,Business,2024-08-24T11:06:00,2024-12-12T11:06:00
+C01068,Ethan,Roy,ethan.roy635@example.org,Ottawa,Canada,Retail,2024-06-04T04:37:00,2024-11-27T04:37:00
+C01069,Noah,Martin,noah.martin45@example.net,Vancouver,Canada,Retail,2024-09-08T03:33:00,2025-03-22T03:33:00
+C01070,Lucas,Roy,lucas.roy318@example.org,Toronto,Canada,Loyalty,2025-09-17T05:53:00,2026-02-11T05:53:00
+C01071,Lucas,Campbell,lucas.campbell126@example.com,Vancouver,Canada,Business,2025-04-09T02:11:00,2025-07-20T02:11:00
+C01072,Emeka,Nwosu,emeka.nwosu856@example.net,Abuja,Nigeria,Loyalty,2025-10-23T23:48:00,2026-03-16T23:48:00
+C01073,Sofia,Smith,sofia.smith214@example.net,Montreal,Canada,Loyalty,2024-02-05T19:15:00,2024-08-12T19:15:00
+C01074,Musa,Adeyemi,musa.adeyemi301@example.net,Lagos,Nigeria,Retail,2026-04-05T20:28:00,2026-08-31T20:28:00
+C01075,Tunde,Adeyemi,tunde.adeyemi76@example.com,Lagos,Nigeria,Retail,2024-02-15T00:21:00,2024-06-11T00:21:00
+C01076,Maria,Al Hashimi,maria.alhashimi727@example.com,Dubai,United Arab Emirates,Business,2024-09-04T22:59:00,2025-01-02T22:59:00
+C01077,Omar,Reyes,omar.reyes397@example.com,Sharjah,United Arab Emirates,Retail,2026-02-05T04:34:00,2026-06-01T04:34:00
+C01078,Tyler,Jackson,tyler.jackson951@example.com,Chicago,United States,Loyalty,2026-06-18T05:04:00,2026-11-16T05:04:00
+C01079,Kemi,Ogunleye,kemi.ogunleye808@example.org,Lagos,Nigeria,Business,2024-03-02T02:37:00,2024-07-06T02:37:00
+C01080,Aisha,Balogun,aisha.balogun302@example.net,Port Harcourt,Nigeria,Retail,2024-09-04T17:17:00,2024-10-27T17:17:00
+C01081,Noura,Al Mansoori,noura.almansoori271@example.org,Dubai,United Arab Emirates,Loyalty,2024-05-11T15:51:00,2024-06-22T15:51:00
+C01082,Aisha,Nwosu,aisha.nwosu761@example.org,Port Harcourt,Nigeria,Loyalty,2026-02-02T00:06:00,2026-04-21T00:06:00
+C01083,Fatima,Balogun,fatima.balogun880@example.org,Kano,Nigeria,Retail,2024-08-16T06:04:00,2025-01-04T06:04:00
+C01084,Khalid,Al Mansoori,khalid.almansoori538@example.com,Abu Dhabi,United Arab Emirates,Retail,2026-04-27T07:56:00,2026-10-07T07:56:00
+C01085,Chioma,Nwosu,chioma.nwosu872@example.net,Kano,Nigeria,Loyalty,2025-08-05T14:47:00,2025-12-11T14:47:00
+C01086,Bola,Nwosu,bola.nwosu150@example.com,Kano,Nigeria,Loyalty,2024-03-25T14:21:00,2024-07-21T14:21:00
+C01087,Tunde,Adeyemi,tunde.adeyemi257@example.com,Abuja,Nigeria,Loyalty,2024-11-12T11:25:00,2024-12-14T11:25:00
+C01088,Grace,Moore,grace.moore519@example.org,Houston,United States,Business,2025-09-28T10:29:00,2025-11-16T10:29:00
+C01089,Amaka,Adebayo,amaka.adebayo189@example.net,Enugu,Nigeria,Retail,2025-04-02T18:17:00,2025-09-05T18:17:00
+C01090,Chioma,Adebayo,chioma.adebayo896@example.net,Lagos,Nigeria,Loyalty,2025-05-11T03:01:00,2025-10-18T03:01:00
+C01091,Carlos,Davis,carlos.davis994@example.com,New York,United States,Business,2024-03-10T05:21:00,2024-06-14T05:21:00
+C01092,Kemi,Balogun,kemi.balogun635@example.com,Kano,Nigeria,Loyalty,2025-09-15T09:18:00,2025-12-11T09:18:00
+C01093,Obinna,Adebayo,obinna.adebayo994@example.com,Ibadan,Nigeria,Business,2025-08-29T05:07:00,2026-02-28T05:07:00
+C01094,Grace,Garcia,grace.garcia801@example.com,Atlanta,United States,Business,2025-03-19T19:53:00,2025-06-04T19:53:00
+C01095,Arjun,Khan,arjun.khan744@example.net,Abu Dhabi,United Arab Emirates,Business,2024-10-31T15:28:00,2025-02-14T15:28:00
+C01096,Isabella,Moore,isabella.moore952@example.net,Dallas,United States,Loyalty,2024-02-20T22:02:00,2024-02-27T22:02:00
+C01097,Musa,Nwosu,musa.nwosu908@example.org,Kano,Nigeria,Retail,2025-04-19T11:39:00,2025-09-30T11:39:00
+C01098,Hannah,Lopez,hannah.lopez699@example.com,Dallas,United States,Loyalty,2024-10-19T10:14:00,2025-04-21T10:14:00
+C01099,Bola,Ogunleye,bola.ogunleye209@example.com,Lagos,Nigeria,Retail,2024-05-26T23:06:00,2024-11-21T23:06:00
+C01100,Sofia,Wong,sofia.wong230@example.net,Vancouver,Canada,Loyalty,2024-07-05T00:50:00,2024-09-15T00:50:00
+C01101,Tyler,Miller,tyler.miller752@example.net,New York,United States,Business,2025-02-20T04:44:00,2025-08-26T04:44:00
+C01102,Liam,Smith,liam.smith135@example.org,Montreal,Canada,Retail,2025-03-26T11:45:00,2025-09-27T11:45:00
+C01103,Saeed,Menon,saeed.menon113@example.com,Dubai,United Arab Emirates,Retail,2024-03-07T05:59:00,2024-09-04T05:59:00
+C01104,Chidi,Adebayo,chidi.adebayo612@example.com,Ibadan,Nigeria,Retail,2024-08-25T15:39:00,2024-12-30T15:39:00
+C01105,Chidi,Ibrahim,chidi.ibrahim388@example.com,Abuja,Nigeria,Loyalty,2025-05-28T03:55:00,2025-07-28T03:55:00
+C01106,Obinna,Adebayo,obinna.adebayo653@example.org,Lagos,Nigeria,Retail,2024-04-01T23:31:00,2024-05-28T23:31:00
+C01107,Mariam,Rahman,mariam.rahman358@example.org,Sharjah,United Arab Emirates,Loyalty,2025-04-26T09:42:00,2025-08-30T09:42:00
+C01108,Nia,Moore,nia.moore185@example.net,Chicago,United States,Retail,2025-02-26T09:11:00,2025-07-13T09:11:00
+C01109,Hannah,Moore,hannah.moore182@example.net,Houston,United States,Retail,2025-10-12T01:06:00,2025-11-08T01:06:00
+C01110,Emeka,Bello,emeka.bello810@example.com,Abuja,Nigeria,Loyalty,2026-04-02T09:35:00,2026-08-17T09:35:00
+C01111,Maria,Al Hashimi,maria.alhashimi383@example.net,Dubai,United Arab Emirates,Retail,2025-10-31T02:49:00,2026-03-22T02:49:00
+C01112,Kemi,Okafor,kemi.okafor366@example.net,Lagos,Nigeria,Business,2024-07-22T03:19:00,2024-10-10T03:19:00
+C01113,Maria,Al Mansoori,maria.almansoori882@example.net,Sharjah,United Arab Emirates,Retail,2024-05-12T03:59:00,2024-08-10T03:59:00
+C01114,Michael,Williams,michael.williams260@example.net,Chicago,United States,Loyalty,2025-07-03T03:22:00,2025-12-07T03:22:00
+C01115,Kemi,Ibrahim,kemi.ibrahim17@example.net,Kano,Nigeria,Retail,2024-06-19T14:58:00,2024-06-25T14:58:00
+C01116,Amaka,Balogun,amaka.balogun885@example.net,Ibadan,Nigeria,Loyalty,2024-09-06T18:02:00,2025-03-10T18:02:00
+C01117,Bola,Bello,bola.bello757@example.com,Lagos,Nigeria,Retail,2024-07-03T02:15:00,2024-12-24T02:15:00
+C01118,Hannah,Jackson,hannah.jackson818@example.org,Chicago,United States,Retail,2025-07-10T00:17:00,2025-08-22T00:17:00
+C01119,Rashid,Khan,rashid.khan160@example.net,Dubai,United Arab Emirates,Retail,2024-08-02T18:56:00,2024-12-25T18:56:00
+C01120,Obinna,Bello,obinna.bello905@example.org,Abuja,Nigeria,Loyalty,2025-01-07T16:53:00,2025-03-08T16:53:00
+C01121,Fatima,Balogun,fatima.balogun299@example.org,Lagos,Nigeria,Retail,2025-12-06T22:08:00,2026-03-09T22:08:00
+C01122,Aisha,Okafor,aisha.okafor896@example.net,Ibadan,Nigeria,Retail,2024-03-30T22:23:00,2024-09-17T22:23:00
+C01123,Tunde,Eze,tunde.eze52@example.net,Lagos,Nigeria,Loyalty,2025-04-19T13:00:00,2025-07-28T13:00:00
+C01124,Saeed,Nair,saeed.nair36@example.net,Dubai,United Arab Emirates,Business,2024-12-10T05:01:00,2025-02-19T05:01:00
+C01125,Amaka,Ogunleye,amaka.ogunleye776@example.org,Abuja,Nigeria,Loyalty,2025-12-29T04:24:00,2026-06-25T04:24:00
+C01126,Daniel,Campbell,daniel.campbell480@example.net,Calgary,Canada,Retail,2024-06-22T13:08:00,2024-12-02T13:08:00
+C01127,Ifeoma,Balogun,ifeoma.balogun636@example.com,Abuja,Nigeria,Retail,2025-02-24T00:58:00,2025-04-30T00:58:00
+C01128,Kemi,Abubakar,kemi.abubakar767@example.com,Enugu,Nigeria,Retail,2025-10-31T22:04:00,2026-04-22T22:04:00
+C01129,David,Williams,david.williams547@example.net,Atlanta,United States,Retail,2026-05-14T00:18:00,2026-08-13T00:18:00
+C01130,Tunde,Ibrahim,tunde.ibrahim582@example.org,Ibadan,Nigeria,Loyalty,2026-05-30T09:53:00,2026-06-19T09:53:00
+C01131,Khalid,Nair,khalid.nair197@example.net,Dubai,United Arab Emirates,Loyalty,2024-10-26T14:40:00,2025-05-01T14:40:00
+C01132,Aisha,Umeh,aisha.umeh312@example.com,Ibadan,Nigeria,Loyalty,2024-05-06T08:35:00,2024-06-07T08:35:00
+C01133,Ethan,Tremblay,ethan.tremblay209@example.com,Montreal,Canada,Business,2024-01-14T02:42:00,2024-05-19T02:42:00
+C01134,Segun,Eze,segun.eze334@example.com,Lagos,Nigeria,Loyalty,2025-06-02T21:53:00,2025-06-29T21:53:00
+C01135,Yemi,Ibrahim,yemi.ibrahim890@example.org,Ibadan,Nigeria,Loyalty,2025-06-05T22:26:00,2025-08-03T22:26:00
+C01136,Obinna,Ibrahim,obinna.ibrahim983@example.org,Ibadan,Nigeria,Retail,2024-04-07T23:23:00,2024-08-16T23:23:00
+C01137,Obinna,Balogun,obinna.balogun891@example.net,Ibadan,Nigeria,Retail,2025-02-16T15:04:00,2025-02-28T15:04:00
+C01138,Chidi,Eze,chidi.eze423@example.org,Kano,Nigeria,Retail,2024-03-16T00:10:00,2024-08-18T00:10:00
+C01139,James,Garcia,james.garcia734@example.net,Dallas,United States,Retail,2024-01-24T16:10:00,2024-04-26T16:10:00
+C01140,Segun,Nwosu,segun.nwosu197@example.net,Abuja,Nigeria,Retail,2026-01-20T07:58:00,2026-02-09T07:58:00
+C01141,Michael,Miller,michael.miller322@example.org,New York,United States,Loyalty,2025-09-22T08:17:00,2025-10-07T08:17:00
+C01142,Lucas,Martin,lucas.martin807@example.net,Toronto,Canada,Business,2024-12-15T06:51:00,2025-01-04T06:51:00
+C01143,Arjun,Farouk,arjun.farouk215@example.com,Sharjah,United Arab Emirates,Retail,2026-05-15T20:19:00,2026-05-25T20:19:00
+C01144,Michael,Moore,michael.moore24@example.com,Atlanta,United States,Retail,2025-11-25T19:28:00,2026-04-26T19:28:00
+C01145,Musa,Balogun,musa.balogun206@example.com,Port Harcourt,Nigeria,Loyalty,2026-04-30T08:43:00,2026-06-15T08:43:00
+C01146,David,Lopez,david.lopez522@example.net,Dallas,United States,Retail,2026-01-04T14:46:00,2026-03-04T14:46:00
+C01147,Noah,Gagnon,noah.gagnon408@example.org,Montreal,Canada,Retail,2025-04-03T19:08:00,2025-05-01T19:08:00
+C01148,Ifeoma,Nwosu,ifeoma.nwosu797@example.net,Abuja,Nigeria,Business,2025-04-24T08:01:00,2025-06-24T08:01:00
+C01149,Isabella,Williams,isabella.williams168@example.org,Dallas,United States,Loyalty,2026-05-22T03:57:00,2026-10-24T03:57:00
+C01150,Ethan,Roy,ethan.roy73@example.com,Ottawa,Canada,Loyalty,2024-12-22T10:44:00,2025-01-04T10:44:00
+C01151,David,Lopez,david.lopez768@example.org,Houston,United States,Retail,2025-07-06T20:16:00,2025-10-30T20:16:00
+C01152,David,Jackson,david.jackson696@example.net,Houston,United States,Loyalty,2025-04-18T01:41:00,2025-07-10T01:41:00
+C01153,Nia,Lopez,nia.lopez185@example.com,Atlanta,United States,Loyalty,2025-05-15T14:13:00,2025-11-16T14:13:00
+C01154,David,Moore,david.moore840@example.com,Atlanta,United States,Loyalty,2026-01-01T17:34:00,2026-05-15T17:34:00
+C01155,Ngozi,Adeyemi,ngozi.adeyemi827@example.org,Kano,Nigeria,Business,2024-03-09T22:06:00,2024-06-05T22:06:00
+C01156,Daniel,Campbell,daniel.campbell796@example.net,Vancouver,Canada,Business,2024-08-01T15:58:00,2025-01-25T15:58:00
+C01157,Obinna,Ogunleye,obinna.ogunleye826@example.net,Port Harcourt,Nigeria,Retail,2025-01-22T23:54:00,2025-08-10T23:54:00
+C01158,Rashid,Rahman,rashid.rahman760@example.com,Sharjah,United Arab Emirates,Loyalty,2024-11-19T17:40:00,2025-05-22T17:40:00
+C01159,Ethan,Roy,ethan.roy55@example.net,Toronto,Canada,Retail,2024-05-27T11:59:00,2024-08-20T11:59:00
+C01160,Kemi,Okafor,kemi.okafor63@example.org,Abuja,Nigeria,Business,2024-09-22T08:56:00,2024-11-03T08:56:00
+C01161,Emeka,Abubakar,emeka.abubakar400@example.net,Lagos,Nigeria,Loyalty,2025-03-06T13:30:00,2025-05-28T13:30:00
+C01162,Bola,Adebayo,bola.adebayo179@example.net,Enugu,Nigeria,Retail,2024-09-02T05:25:00,2025-01-26T05:25:00
+C01163,Fatima,Okafor,fatima.okafor904@example.com,Enugu,Nigeria,Loyalty,2025-12-12T05:32:00,2026-01-29T05:32:00
+C01164,Lucas,Smith,lucas.smith6@example.org,Ottawa,Canada,Loyalty,2025-03-03T19:50:00,2025-05-26T19:50:00
+C01165,Liam,Chen,liam.chen717@example.org,Ottawa,Canada,Business,2025-06-02T21:58:00,2025-10-16T21:58:00
+C01166,Liam,Chen,liam.chen398@example.net,Ottawa,Canada,Loyalty,2026-02-26T08:56:00,2026-08-07T08:56:00
+C01167,Adaeze,Brown,adaeze.brown957@example.com,Montreal,Canada,Retail,2025-03-01T10:23:00,2025-05-17T10:23:00
+C01168,Emma,Wong,emma.wong420@example.org,Ottawa,Canada,Loyalty,2024-03-11T03:00:00,2024-07-28T03:00:00
+C01169,Mariam,Haddad,mariam.haddad498@example.org,,United Arab Emirates,Loyalty,2025-04-12T21:25:00,2025-10-04T21:25:00
+C01170,Aisha,Okonkwo,aisha.okonkwo215@example.com,Abuja,Nigeria,Loyalty,2026-03-20T14:16:00,2026-05-01T14:16:00
+C01171,Olivia,Campbell,olivia.campbell107@example.net,Calgary,Canada,Retail,2024-01-25T13:32:00,2024-02-22T13:32:00
+C01172,Segun,Ibrahim,segun.ibrahim811@example.com,Abuja,Nigeria,Business,2024-12-07T09:15:00,2024-12-08T09:15:00
+C01173,Amaka,Okonkwo,amaka.okonkwo532@example.com,Port Harcourt,Nigeria,Loyalty,2024-02-15T18:13:00,2024-03-18T18:13:00
+C01174,Aisha,Okonkwo,aisha.okonkwo390@example.com,Abuja,Nigeria,Retail,2025-09-06T00:12:00,2025-11-13T00:12:00
+C01175,Huda,Khan,huda.khan583@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2024-06-01T12:29:00,2024-08-19T12:29:00
+C01176,Maria,Reyes,maria.reyes732@example.org,Dubai,United Arab Emirates,Business,2025-09-19T12:52:00,2025-09-20T12:52:00
+C01177,Amaka,Nwosu,amaka.nwosu490@example.org,Lagos,Nigeria,Retail,2024-09-11T13:36:00,2024-10-16T13:36:00
+C01178,Segun,Balogun,segun.balogun518@example.com,Abuja,Nigeria,Retail,2026-01-31T10:01:00,2026-08-01T10:01:00
+C01179,Grace,Wilson,grace.wilson709@example.org,Chicago,United States,Retail,2025-09-14T07:05:00,2025-11-22T07:05:00
+C01180,Bola,Okafor,bola.okafor695@example.net,Lagos,Nigeria,Business,2024-03-15T06:14:00,2024-07-24T06:14:00
+C01181,Maria,Menon,maria.menon74@example.net,Sharjah,United Arab Emirates,Retail,2025-06-27T00:46:00,2025-12-21T00:46:00
+C01182,Amaka,Okonkwo,amaka.okonkwo752@example.com,Enugu,Nigeria,Retail,2024-02-09T15:53:00,2024-08-14T15:53:00
+C01183,Obinna,Okonkwo,obinna.okonkwo834@example.com,Lagos,Nigeria,Loyalty,2024-11-06T13:50:00,2024-12-02T13:50:00
+C01184,Chidi,Okonkwo,chidi.okonkwo18@example.org,Lagos,Nigeria,Business,2025-10-09T08:19:00,2026-02-16T08:19:00
+C01185,Amaka,Balogun,amaka.balogun886@example.org,Abuja,Nigeria,Business,2024-01-26T10:46:00,2024-02-19T10:46:00
+C01186,Layla,Santos,layla.santos651@example.com,Sharjah,United Arab Emirates,Retail,2026-03-28T05:41:00,2026-07-08T05:41:00
+C01187,Maria,Al Hashimi,maria.alhashimi419@example.com,Abu Dhabi,United Arab Emirates,Loyalty,2024-11-26T21:14:00,2025-02-06T21:14:00
+C01188,Bola,Okonkwo,bola.okonkwo291@example.org,Enugu,Nigeria,Loyalty,2024-09-09T18:26:00,2025-03-11T18:26:00
+C01189,Emeka,Ibrahim,emeka.ibrahim456@example.org,Enugu,Nigeria,Retail,2024-01-03T15:38:00,2024-02-07T15:38:00
+C01190,Chidi,Okonkwo,chidi.okonkwo266@example.net,Ibadan,Nigeria,Loyalty,2025-11-11T13:49:00,2026-02-01T13:49:00
+C01191,Ngozi,Ogunleye,ngozi.ogunleye617@example.com,Kano,Nigeria,Retail,2026-03-18T17:53:00,2026-09-09T17:53:00
+C01192,Emeka,Adeyemi,emeka.adeyemi833@example.net,Kano,Nigeria,Loyalty,2024-09-28T22:53:00,2025-02-23T22:53:00
+C01193,Michael,Miller,michael.miller815@example.com,Chicago,United States,Retail,2026-03-07T07:16:00,2026-03-19T07:16:00
+C01194,Rashid,Al Mansoori,rashid.almansoori915@example.com,Abu Dhabi,United Arab Emirates,Retail,2024-09-11T04:40:00,2025-03-01T04:40:00
+C01195,Amaka,Okonkwo,amaka.okonkwo892@example.net,Abuja,Nigeria,Retail,2025-08-20T11:42:00,2026-01-11T11:42:00
+C01196,Kemi,Nwosu,kemi.nwosu134@example.com,Port Harcourt,Nigeria,Business,2026-01-20T18:17:00,2026-04-03T18:17:00
+C01197,Chioma,Adebayo,chioma.adebayo485@example.com,Port Harcourt,Nigeria,Retail,2024-07-31T17:32:00,2024-09-19T17:32:00
+C01198,Chidi,Eze,chidi.eze190@example.net,Lagos,Nigeria,Loyalty,2024-03-31T18:06:00,2024-09-20T18:06:00
+C01199,Priya,Al Mansoori,priya.almansoori193@example.com,Dubai,United Arab Emirates,Loyalty,2025-08-14T22:28:00,2025-12-07T22:28:00
+C01200,Segun,Nwosu,segun.nwosu271@example.org,Abuja,Nigeria,Loyalty,2024-01-08T12:27:00,2024-07-15T12:27:00
+C01201,Lucas,Chen, lucas.chen517@example.org ,Vancouver,Canada,Loyalty,2024-02-22T09:25:00,2024-05-28T09:25:00
+C01202,James,Wilson,james.wilson916@example.org,Dallas,United States,Loyalty,2026-04-29T18:32:00,2026-10-05T18:32:00
+C01203,Aisha,Abubakar,aisha.abubakar468@example.org,Kano,Nigeria,Retail,2025-02-26T12:06:00,2025-08-15T12:06:00
+C01204,Saeed,Khan,saeed.khan900@example.com,Sharjah,United Arab Emirates,Loyalty,2026-04-17T06:46:00,2026-09-15T06:46:00
+C01205,Michael,Miller,michael.miller409@example.org,Chicago,United States,Business,2025-06-01T14:22:00,2025-11-29T14:22:00
+C01206,Ngozi,Nwosu,ngozi.nwosu668@example.com,Kano,Nigeria,Retail,2025-04-13T07:53:00,2025-06-12T07:53:00
+C01207,Ethan,Singh,ethan.singh14@example.com,Montreal,Canada,Retail,2025-06-09T09:41:00,2025-09-18T09:41:00
+C01208,Layla,Reyes,LAYLA.REYES474@EXAMPLE.COM,Abu Dhabi,United Arab Emirates,Loyalty,2025-05-20T09:25:00,2025-08-08T09:25:00
+C01209,Zainab,Ogunleye,zainab.ogunleye815@example.com,Enugu,Nigeria,Loyalty,2025-04-07T11:30:00,2025-10-28T11:30:00
+C01210,Priya,Al Mansoori,priya.almansoori714@example.org,Dubai,United Arab Emirates,Retail,2025-06-15T12:50:00,2025-12-29T12:50:00
+C01211,Saeed,Santos,SAEED.SANTOS267@EXAMPLE.ORG,Sharjah,United Arab Emirates,Loyalty,2026-04-29T21:20:00,2026-05-18T21:20:00
+C01212,Adaeze,Singh, adaeze.singh554@example.net ,Vancouver,Canada,Loyalty,2025-10-03T11:44:00,2026-02-23T11:44:00
+C01213,Rashid,Khan, rashid.khan644@example.org ,Abu Dhabi,United Arab Emirates,Loyalty,2026-02-22T00:53:00,2026-07-07T00:53:00
+C01214,Lucas,Martin,lucas.martin246@example.org,Calgary,Canada,Loyalty,2024-02-25T13:40:00,2024-08-27T13:40:00
+C01215,Lucas,Tremblay,lucas.tremblay257@example.com,Toronto,Canada,Retail,2025-06-17T04:20:00,2025-11-06T04:20:00
+C01216,Arjun,Nair, arjun.nair439@example.com ,Dubai,United Arab Emirates,Loyalty,2026-05-25T13:14:00,2027-01-18T13:14:00
+C01217,Ngozi,Ogunleye,ngozi.ogunleye333@example.org,Ibadan,Nigeria,Loyalty,2026-04-04T23:51:00,2026-11-03T23:51:00
+C01218,Jose,Santos,jose.santos761@example.net,Sharjah,United Arab Emirates,Retail,2024-07-23T10:23:00,2024-12-09T10:23:00
+C01219,Emeka,Ibrahim,emeka.ibrahim53@example.com,Enugu,Nigeria,Loyalty,2024-08-04T12:09:00,2024-09-07T12:09:00
+C01220,Bola,Nwosu, bola.nwosu477@example.org ,Enugu,Nigeria,Business,2024-08-22T10:45:00,2025-03-20T10:45:00
+C01221,Saeed,Reyes, saeed.reyes898@example.net ,Dubai,United Arab Emirates,Loyalty,2024-08-21T02:16:00,2024-12-08T02:16:00
+C01222,Bola,Eze,bola.eze97@example.com,Port Harcourt,Nigeria,Business,2025-01-11T18:50:00,2025-01-18T18:50:00
+C01223,Kwame,Lopez, kwame.lopez392@example.net ,Atlanta,United States,Retail,2025-02-21T20:03:00,2025-09-12T20:03:00
+C01224,Zainab,Okonkwo,zainab.okonkwo42@example.org,Abuja,Nigeria,Loyalty,2024-06-02T16:22:00,2024-08-24T16:22:00
+C01225,Aisha,Ogunleye,aisha.ogunleye57@example.com,Kano,Nigeria,Retail,2026-01-25T03:45:00,2026-04-03T03:45:00
+C01226,Adaeze,Martin, adaeze.martin352@example.com ,Ottawa,Canada,Retail,2024-07-15T04:48:00,2024-10-02T04:48:00
+C01227,David,Moore,david.moore172@example.net,New York,United States,Loyalty,2024-11-03T04:18:00,2025-07-08T04:18:00
+C01228,Amaka,Ibrahim, amaka.ibrahim504@example.net ,Lagos,Nigeria,Retail,2024-07-19T02:15:00,2024-10-10T02:15:00
+C01229,Khalid,Santos,khalid.santos610@example.org,Abu Dhabi,United Arab Emirates,Loyalty,2025-11-08T19:03:00,2025-12-15T19:03:00
+C01230,Khalid,Reyes,KHALID.REYES185@EXAMPLE.NET,Abu Dhabi,United Arab Emirates,Loyalty,2025-01-29T09:43:00,2025-08-08T09:43:00
+C01231,Obinna,Balogun, obinna.balogun547@example.net ,Ibadan,Nigeria,Retail,2025-11-04T02:31:00,2026-03-21T02:31:00
+C01232,Bola,Okonkwo,bola.okonkwo76@example.com,Ibadan,Nigeria,Retail,2025-01-21T07:26:00,2025-06-24T07:26:00
+C01233,Amaka,Nwosu,amaka.nwosu581@example.org,Abuja,Nigeria,Loyalty,2026-01-22T11:18:00,2026-06-05T11:18:00
+C01234,Kwame,Lee,KWAME.LEE162@EXAMPLE.ORG,Chicago,United States,Loyalty,2026-02-01T14:35:00,2026-07-25T14:35:00
+C01235,Ava,Miller, ava.miller28@example.org ,Chicago,United States,Retail,2024-07-08T20:11:00,2024-10-19T20:11:00
+C01236,Kwame,Miller,kwame.miller998@example.net,Houston,United States,Retail,2024-09-02T09:05:00,2024-09-23T09:05:00
+C01237,James,Williams,james.williams977@example.com,Atlanta,United States,Retail,2025-12-21T03:52:00,2026-06-29T03:52:00
+C01238,Grace,Johnson,grace.johnson710@example.com,Dallas,United States,Retail,2026-02-19T01:33:00,2026-08-17T01:33:00
+C01239,Chidi,Okafor,chidi.okafor27@example.net,Abuja,Nigeria,Retail,2024-10-31T18:47:00,2024-12-07T18:47:00
+C01240,Priya,Haddad,priya.haddad156@example.org,Sharjah,United Arab Emirates,Business,2025-12-26T15:44:00,2026-02-02T15:44:00
+C01241,Hannah,Miller, hannah.miller561@example.com ,Dallas,United States,Retail,2025-06-12T00:11:00,2025-09-18T00:11:00
+C01242,Obinna,Ibrahim,obinna.ibrahim327@example.net,Ibadan,Nigeria,Loyalty,2024-04-25T19:52:00,2024-09-22T19:52:00
+C01243,James,Williams,james.williams174@example.org,Houston,United States,Business,2025-08-26T14:19:00,2025-12-03T14:19:00
+C01244,Sofia,Smith,sofia.smith214@example.net,Toronto,Canada,Loyalty,2024-02-05T19:15:00,2024-09-07T19:15:00
+C01245,Yemi,Ibrahim,yemi.ibrahim925@example.org,Abuja,Nigeria,Business,2024-07-06T13:27:00,2025-01-10T13:27:00
+C01246,David,Lopez,david.lopez522@example.net,Dallas,United States,Retail,2026-01-04T14:46:00,2026-03-17T14:46:00
+C01247,Zainab,Umeh,ZAINAB.UMEH482@EXAMPLE.COM,Abuja,Nigeria,Business,2025-01-20T21:32:00,2025-03-08T21:32:00
+C01248,Huda,Al Hashimi,huda.alhashimi176@example.net,Dubai,United Arab Emirates,Retail,2025-12-18T05:36:00,2026-07-10T05:36:00
